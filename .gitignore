@@ -1,0 +1,23 @@
+# Downloaded raw datasets and intermediate pipeline artifacts
+data/raw/
+data/partial/
+
+# Raw data and media artifacts
+*.zip
+*.csv
+*.xlsx
+*.mp4
+*.mp3
+*.ogg
+
+# Secrets and local environment
+.env*
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.DS_Store

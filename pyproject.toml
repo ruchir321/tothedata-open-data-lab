@@ -1,0 +1,12 @@
+[project]
+name = "tothedata-open-data-lab"
+version = "0.1.0"
+description = "Reproducible City of Toronto Open Data pipelines and verified row-level findings for @TOtheData."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "openpyxl>=3.1",
+    "pandas>=2.0",
+    "requests>=2.31",
+]

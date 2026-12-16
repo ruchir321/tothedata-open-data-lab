@@ -1,0 +1,1411 @@
+{
+  "schema_version": "1.0",
+  "episode": "ep01-311-wrapped",
+  "title": "Toronto 311 Per-Capita Ward Map (2026 YTD Evidence)",
+  "pull_timestamp_utc": "2026-12-10T17:52:17Z",
+  "sources": {
+    "service_requests_2026": {
+      "dataset_slug": "311-service-requests-customer-initiated",
+      "package_id": "2e54bc0e-4399-4076-b717-351df5918ae7",
+      "resource_id": "99b7f283-7345-4f5a-a126-d078ed4f3419",
+      "resource_name": "311 Service Requests 2026",
+      "last_modified": "2026-12-08T21:00:18",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/2e54bc0e-4399-4076-b717-351df5918ae7/resource/99b7f283-7345-4f5a-a126-d078ed4f3419/download/sr2026.zip",
+      "local_path": "data/raw/ep01_311_wrapped/sr2026.zip",
+      "csv_filename": "SR2026.csv",
+      "sha256": "4aaaf3a739e16fce7a7fee629b74724802db6bf81059c67d948bc6df0b1f7cce",
+      "size_bytes": 7436827
+    },
+    "ward_profiles_2021": {
+      "dataset_slug": "ward-profiles-25-ward-model",
+      "package_id": "6678e1a6-d25f-4dff-b2b7-aa8f042bc2eb",
+      "resource_id": "16a31e1d-b4d9-4cf0-b5b3-2e3937cb4121",
+      "resource_name": "2023-WardProfiles-2011-2021-CensusData",
+      "last_modified": "2024-07-22T19:13:51.799851",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/6678e1a6-d25f-4dff-b2b7-aa8f042bc2eb/resource/16a31e1d-b4d9-4cf0-b5b3-2e3937cb4121/download/2023-wardprofiles-2011-2021-censusdata_rev0719.xlsx",
+      "local_path": "data/raw/ep01_311_wrapped/ward_profiles_2021.xlsx",
+      "sheet_used": "2021 One Variable",
+      "metric_used": "Total - Age (2021 Census population in private households)",
+      "sha256": "2e01e86c0be60a1198c928a9b21ea466841f3544d9de6a90113f44b0230545fb",
+      "size_bytes": 540936
+    },
+    "ward_names_25": {
+      "dataset_slug": "ward-profiles-25-ward-model",
+      "package_id": "6678e1a6-d25f-4dff-b2b7-aa8f042bc2eb",
+      "resource_id": "ea4cc466-bd4d-40c6-a616-7abfa9d7398f",
+      "resource_name": "25-WardNames-Numbers",
+      "last_modified": "2024-01-03T16:17:20.250793",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/6678e1a6-d25f-4dff-b2b7-aa8f042bc2eb/resource/ea4cc466-bd4d-40c6-a616-7abfa9d7398f/download/25-wardnames-numbers.xlsx",
+      "local_path": "data/raw/ep01_311_wrapped/ward_names_numbers.xlsx",
+      "sha256": "607e50ce67532853e47c1ce793c7310dcd348c7d5fb013e963668994f03f2d5b",
+      "size_bytes": 10675
+    }
+  },
+  "coverage": {
+    "min_creation_timestamp": "2026-01-01 00:21:51.0000000",
+    "max_creation_timestamp": "2026-11-30 23:56:01.0000000",
+    "date_range_label": "2026-01-01 to 2026-11-30",
+    "months_covered": 11,
+    "monthly_counts": {
+      "2026-01": 59284,
+      "2026-02": 45807,
+      "2026-03": 41514,
+      "2026-04": 43770,
+      "2026-05": 47139,
+      "2026-06": 51710,
+      "2026-07": 47772,
+      "2026-08": 44125,
+      "2026-09": 49327,
+      "2026-10": 39153,
+      "2026-11": 33538
+    },
+    "extrapolation_used": false
+  },
+  "citywide_summary": {
+    "total_requests_2026_ytd": 503139,
+    "assigned_ward_requests": 503122,
+    "unassigned_ward_requests": 17,
+    "unassigned_ward_pct": 0.0,
+    "unassigned_ward_breakdown": {
+      "Unknown": 17
+    },
+    "toronto_population_2021_reported": 2761285,
+    "sum_of_25_ward_populations_2021": 2761290,
+    "citywide_requests_per_10k_all": 1822.1,
+    "citywide_requests_per_10k_assigned": 1822.1,
+    "highest_per_10k_ward": {
+      "ward_number": 14,
+      "ward_name": "Toronto-Danforth",
+      "requests_per_10k": 2934.1,
+      "raw_requests": 30677,
+      "population_2021": 104555
+    },
+    "lowest_per_10k_ward": {
+      "ward_number": 7,
+      "ward_name": "Humber River-Black Creek",
+      "requests_per_10k": 1144.7,
+      "raw_requests": 12729,
+      "population_2021": 111200
+    },
+    "highest_to_lowest_per_10k_ratio": 2.56,
+    "unique_service_request_types": 576,
+    "status_counts": {
+      "Completed": 380192,
+      "Cancelled": 47822,
+      "In Progress": 35878,
+      "New": 21599,
+      "Closed": 10246,
+      "Unknown": 7402
+    },
+    "division_counts": {
+      "Transportation Services": 163150,
+      "Municipal Licensing & Standards": 121811,
+      "Solid Waste Management Services": 121722,
+      "Environment": 42285,
+      "Toronto Water": 41650,
+      "Parks and Recreation": 8614,
+      "311": 3907
+    }
+  },
+  "top_10_citywide_request_types": [
+    {
+      "rank": 1,
+      "service_request_type": "Road Pothole / Road Damage",
+      "count": 25522,
+      "share_pct": 5.07
+    },
+    {
+      "rank": 2,
+      "service_request_type": "Property Standards and Maintenance Violations",
+      "count": 19328,
+      "share_pct": 3.84
+    },
+    {
+      "rank": 3,
+      "service_request_type": "Residential Bin Lid Damaged",
+      "count": 17541,
+      "share_pct": 3.49
+    },
+    {
+      "rank": 4,
+      "service_request_type": "Injured - Wildlife",
+      "count": 15150,
+      "share_pct": 3.01
+    },
+    {
+      "rank": 5,
+      "service_request_type": "Pick up Dead Wildlife",
+      "count": 12927,
+      "share_pct": 2.57
+    },
+    {
+      "rank": 6,
+      "service_request_type": "General Pruning",
+      "count": 12540,
+      "share_pct": 2.49
+    },
+    {
+      "rank": 7,
+      "service_request_type": "Tree Emergency Clean-Up",
+      "count": 12172,
+      "share_pct": 2.42
+    },
+    {
+      "rank": 8,
+      "service_request_type": "Sidewalk Snow Clearing Required",
+      "count": 11262,
+      "share_pct": 2.24
+    },
+    {
+      "rank": 9,
+      "service_request_type": "Road Plowing Request",
+      "count": 10933,
+      "share_pct": 2.17
+    },
+    {
+      "rank": 10,
+      "service_request_type": "Amplified or Musical Instrument Noise",
+      "count": 7854,
+      "share_pct": 1.56
+    }
+  ],
+  "over_index_methodology": {
+    "definition": "lift = (ward_count_of_type / ward_total_requests) / (city_assigned_count_of_type / total_assigned_requests)",
+    "min_ward_count": 50,
+    "min_city_assigned_count": 200
+  },
+  "wards_by_per_10k_rank": [
+    {
+      "ward_number": 14,
+      "ward_name": "Toronto-Danforth",
+      "raw_requests": 30677,
+      "population_2021": 104555,
+      "requests_per_10k": 2934.1,
+      "share_of_assigned_requests_pct": 6.1,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 1234,
+        "ward_share_pct": 4.02
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Animal Noise",
+        "ward_count": 870,
+        "city_assigned_count": 2439,
+        "ward_share_pct": 2.84,
+        "city_share_pct": 0.48,
+        "lift": 5.85
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Animal Noise",
+          "ward_count": 870,
+          "city_assigned_count": 2439,
+          "ward_share_pct": 2.84,
+          "city_share_pct": 0.48,
+          "lift": 5.85
+        },
+        {
+          "service_request_type": "Feeding Wildlife on Private and Public Property",
+          "ward_count": 73,
+          "city_assigned_count": 317,
+          "ward_share_pct": 0.24,
+          "city_share_pct": 0.06,
+          "lift": 3.78
+        },
+        {
+          "service_request_type": "Park Water Feature Repairs",
+          "ward_count": 146,
+          "city_assigned_count": 770,
+          "ward_share_pct": 0.48,
+          "city_share_pct": 0.15,
+          "lift": 3.11
+        }
+      ],
+      "rank_per_10k": 1,
+      "rank_raw": 1
+    },
+    {
+      "ward_number": 11,
+      "ward_name": "University-Rosedale",
+      "raw_requests": 28030,
+      "population_2021": 102385,
+      "requests_per_10k": 2737.7,
+      "share_of_assigned_requests_pct": 5.57,
+      "top_raw_complaint": {
+        "service_request_type": "Property Standards and Maintenance Violations",
+        "ward_count": 1118,
+        "ward_share_pct": 3.99
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Traffic Signal Equipment - Graffiti Complaint",
+        "ward_count": 450,
+        "city_assigned_count": 983,
+        "ward_share_pct": 1.61,
+        "city_share_pct": 0.2,
+        "lift": 8.22
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Traffic Signal Equipment - Graffiti Complaint",
+          "ward_count": 450,
+          "city_assigned_count": 983,
+          "ward_share_pct": 1.61,
+          "city_share_pct": 0.2,
+          "lift": 8.22
+        },
+        {
+          "service_request_type": "Bike Lane Winter Maintenance Required",
+          "ward_count": 303,
+          "city_assigned_count": 1180,
+          "ward_share_pct": 1.08,
+          "city_share_pct": 0.23,
+          "lift": 4.61
+        },
+        {
+          "service_request_type": "Graffiti on Private Property",
+          "ward_count": 975,
+          "city_assigned_count": 3930,
+          "ward_share_pct": 3.48,
+          "city_share_pct": 0.78,
+          "lift": 4.45
+        }
+      ],
+      "rank_per_10k": 2,
+      "rank_raw": 3
+    },
+    {
+      "ward_number": 9,
+      "ward_name": "Davenport",
+      "raw_requests": 28392,
+      "population_2021": 104730,
+      "requests_per_10k": 2711.0,
+      "share_of_assigned_requests_pct": 5.64,
+      "top_raw_complaint": {
+        "service_request_type": "Property Standards and Maintenance Violations",
+        "ward_count": 1156,
+        "ward_share_pct": 4.07
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Residential - Garbage Night Collection - Not Picked Up",
+        "ward_count": 57,
+        "city_assigned_count": 219,
+        "ward_share_pct": 0.2,
+        "city_share_pct": 0.04,
+        "lift": 4.61
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Residential - Garbage Night Collection - Not Picked Up",
+          "ward_count": 57,
+          "city_assigned_count": 219,
+          "ward_share_pct": 0.2,
+          "city_share_pct": 0.04,
+          "lift": 4.61
+        },
+        {
+          "service_request_type": "Laneway Needs Salting",
+          "ward_count": 199,
+          "city_assigned_count": 913,
+          "ward_share_pct": 0.7,
+          "city_share_pct": 0.18,
+          "lift": 3.86
+        },
+        {
+          "service_request_type": "Disabled Persons' Parking Space",
+          "ward_count": 51,
+          "city_assigned_count": 294,
+          "ward_share_pct": 0.18,
+          "city_share_pct": 0.06,
+          "lift": 3.07
+        }
+      ],
+      "rank_per_10k": 3,
+      "rank_raw": 2
+    },
+    {
+      "ward_number": 19,
+      "ward_name": "Beaches-East York",
+      "raw_requests": 26525,
+      "population_2021": 108500,
+      "requests_per_10k": 2444.7,
+      "share_of_assigned_requests_pct": 5.27,
+      "top_raw_complaint": {
+        "service_request_type": "Road Plowing Request",
+        "ward_count": 1460,
+        "ward_share_pct": 5.5
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Disabled Persons' Parking Space",
+        "ward_count": 52,
+        "city_assigned_count": 294,
+        "ward_share_pct": 0.2,
+        "city_share_pct": 0.06,
+        "lift": 3.35
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Disabled Persons' Parking Space",
+          "ward_count": 52,
+          "city_assigned_count": 294,
+          "ward_share_pct": 0.2,
+          "city_share_pct": 0.06,
+          "lift": 3.35
+        },
+        {
+          "service_request_type": "Residential Organic Bin Whole Street Not Picked Up",
+          "ward_count": 183,
+          "city_assigned_count": 1100,
+          "ward_share_pct": 0.69,
+          "city_share_pct": 0.22,
+          "lift": 3.16
+        },
+        {
+          "service_request_type": "Road Plowing Request",
+          "ward_count": 1460,
+          "city_assigned_count": 10933,
+          "ward_share_pct": 5.5,
+          "city_share_pct": 2.17,
+          "lift": 2.53
+        }
+      ],
+      "rank_per_10k": 4,
+      "rank_raw": 4
+    },
+    {
+      "ward_number": 4,
+      "ward_name": "Parkdale-High Park",
+      "raw_requests": 25308,
+      "population_2021": 104715,
+      "requests_per_10k": 2416.8,
+      "share_of_assigned_requests_pct": 5.03,
+      "top_raw_complaint": {
+        "service_request_type": "Injured - Wildlife",
+        "ward_count": 1100,
+        "ward_share_pct": 4.35
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Res / Garbage / Multiple Addresses Not Picked Up",
+        "ward_count": 173,
+        "city_assigned_count": 977,
+        "ward_share_pct": 0.68,
+        "city_share_pct": 0.19,
+        "lift": 3.52
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Res / Garbage / Multiple Addresses Not Picked Up",
+          "ward_count": 173,
+          "city_assigned_count": 977,
+          "ward_share_pct": 0.68,
+          "city_share_pct": 0.19,
+          "lift": 3.52
+        },
+        {
+          "service_request_type": "Residential / XMAS Tree / Not Picked Up",
+          "ward_count": 149,
+          "city_assigned_count": 1092,
+          "ward_share_pct": 0.59,
+          "city_share_pct": 0.22,
+          "lift": 2.71
+        },
+        {
+          "service_request_type": "Bike Removal and Lost Bike Inquiry",
+          "ward_count": 55,
+          "city_assigned_count": 466,
+          "ward_share_pct": 0.22,
+          "city_share_pct": 0.09,
+          "lift": 2.35
+        }
+      ],
+      "rank_per_10k": 5,
+      "rank_raw": 7
+    },
+    {
+      "ward_number": 8,
+      "ward_name": "Eglinton-Lawrence",
+      "raw_requests": 25525,
+      "population_2021": 114820,
+      "requests_per_10k": 2223.0,
+      "share_of_assigned_requests_pct": 5.07,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 1353,
+        "ward_share_pct": 5.3
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Restoration Related",
+        "ward_count": 98,
+        "city_assigned_count": 784,
+        "ward_share_pct": 0.38,
+        "city_share_pct": 0.16,
+        "lift": 2.46
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Restoration Related",
+          "ward_count": 98,
+          "city_assigned_count": 784,
+          "ward_share_pct": 0.38,
+          "city_share_pct": 0.16,
+          "lift": 2.46
+        },
+        {
+          "service_request_type": "Expressway Requires Cleaning",
+          "ward_count": 54,
+          "city_assigned_count": 497,
+          "ward_share_pct": 0.21,
+          "city_share_pct": 0.1,
+          "lift": 2.14
+        },
+        {
+          "service_request_type": "Commercial Tree - Emergency Clean-up",
+          "ward_count": 110,
+          "city_assigned_count": 1027,
+          "ward_share_pct": 0.43,
+          "city_share_pct": 0.2,
+          "lift": 2.11
+        }
+      ],
+      "rank_per_10k": 6,
+      "rank_raw": 6
+    },
+    {
+      "ward_number": 12,
+      "ward_name": "Toronto-St. Paul's",
+      "raw_requests": 24197,
+      "population_2021": 114095,
+      "requests_per_10k": 2120.8,
+      "share_of_assigned_requests_pct": 4.81,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 1474,
+        "ward_share_pct": 6.09
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Multi-residential Front-end Loaded Organics Not Picked Up",
+        "ward_count": 56,
+        "city_assigned_count": 432,
+        "ward_share_pct": 0.23,
+        "city_share_pct": 0.09,
+        "lift": 2.7
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Multi-residential Front-end Loaded Organics Not Picked Up",
+          "ward_count": 56,
+          "city_assigned_count": 432,
+          "ward_share_pct": 0.23,
+          "city_share_pct": 0.09,
+          "lift": 2.7
+        },
+        {
+          "service_request_type": "School Zone Snow Clearing",
+          "ward_count": 105,
+          "city_assigned_count": 859,
+          "ward_share_pct": 0.43,
+          "city_share_pct": 0.17,
+          "lift": 2.54
+        },
+        {
+          "service_request_type": "Illegal Snow Dumping & Failure to Clear Snow or Ice on Public Sidewalk",
+          "ward_count": 144,
+          "city_assigned_count": 1365,
+          "ward_share_pct": 0.6,
+          "city_share_pct": 0.27,
+          "lift": 2.19
+        }
+      ],
+      "rank_per_10k": 7,
+      "rank_raw": 8
+    },
+    {
+      "ward_number": 20,
+      "ward_name": "Scarborough Southwest",
+      "raw_requests": 21735,
+      "population_2021": 110095,
+      "requests_per_10k": 1974.2,
+      "share_of_assigned_requests_pct": 4.32,
+      "top_raw_complaint": {
+        "service_request_type": "Property Standards and Maintenance Violations",
+        "ward_count": 979,
+        "ward_share_pct": 4.5
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Multi-Tenant Houses Licensing and Violations",
+        "ward_count": 100,
+        "city_assigned_count": 656,
+        "ward_share_pct": 0.46,
+        "city_share_pct": 0.13,
+        "lift": 3.53
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Multi-Tenant Houses Licensing and Violations",
+          "ward_count": 100,
+          "city_assigned_count": 656,
+          "ward_share_pct": 0.46,
+          "city_share_pct": 0.13,
+          "lift": 3.53
+        },
+        {
+          "service_request_type": "Waste or Illegal Dumping on Private Property",
+          "ward_count": 516,
+          "city_assigned_count": 5389,
+          "ward_share_pct": 2.37,
+          "city_share_pct": 1.07,
+          "lift": 2.22
+        },
+        {
+          "service_request_type": "Long Grass and Prohibited Plants on Private Property",
+          "ward_count": 592,
+          "city_assigned_count": 6866,
+          "ward_share_pct": 2.72,
+          "city_share_pct": 1.36,
+          "lift": 2.0
+        }
+      ],
+      "rank_per_10k": 8,
+      "rank_raw": 10
+    },
+    {
+      "ward_number": 15,
+      "ward_name": "Don Valley West",
+      "raw_requests": 19882,
+      "population_2021": 101025,
+      "requests_per_10k": 1968.0,
+      "share_of_assigned_requests_pct": 3.95,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 1455,
+        "ward_share_pct": 7.32
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Res / Garbage / Not Picked Up",
+        "ward_count": 235,
+        "city_assigned_count": 2841,
+        "ward_share_pct": 1.18,
+        "city_share_pct": 0.56,
+        "lift": 2.09
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Res / Garbage / Not Picked Up",
+          "ward_count": 235,
+          "city_assigned_count": 2841,
+          "ward_share_pct": 1.18,
+          "city_share_pct": 0.56,
+          "lift": 2.09
+        },
+        {
+          "service_request_type": "Fence",
+          "ward_count": 52,
+          "city_assigned_count": 672,
+          "ward_share_pct": 0.26,
+          "city_share_pct": 0.13,
+          "lift": 1.96
+        },
+        {
+          "service_request_type": "Integrated Pest Management Inspection",
+          "ward_count": 53,
+          "city_assigned_count": 733,
+          "ward_share_pct": 0.27,
+          "city_share_pct": 0.15,
+          "lift": 1.83
+        }
+      ],
+      "rank_per_10k": 9,
+      "rank_raw": 15
+    },
+    {
+      "ward_number": 6,
+      "ward_name": "York Centre",
+      "raw_requests": 20925,
+      "population_2021": 107355,
+      "requests_per_10k": 1949.1,
+      "share_of_assigned_requests_pct": 4.16,
+      "top_raw_complaint": {
+        "service_request_type": "Moving Motor Vehicle Noise",
+        "ward_count": 3053,
+        "ward_share_pct": 14.59
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Moving Motor Vehicle Noise",
+        "ward_count": 3053,
+        "city_assigned_count": 3939,
+        "ward_share_pct": 14.59,
+        "city_share_pct": 0.78,
+        "lift": 18.64
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Moving Motor Vehicle Noise",
+          "ward_count": 3053,
+          "city_assigned_count": 3939,
+          "ward_share_pct": 14.59,
+          "city_share_pct": 0.78,
+          "lift": 18.64
+        },
+        {
+          "service_request_type": "Pothole on Expressway",
+          "ward_count": 113,
+          "city_assigned_count": 556,
+          "ward_share_pct": 0.54,
+          "city_share_pct": 0.11,
+          "lift": 4.89
+        },
+        {
+          "service_request_type": "Hydrant-Leaking",
+          "ward_count": 75,
+          "city_assigned_count": 746,
+          "ward_share_pct": 0.36,
+          "city_share_pct": 0.15,
+          "lift": 2.42
+        }
+      ],
+      "rank_per_10k": 10,
+      "rank_raw": 12
+    },
+    {
+      "ward_number": 3,
+      "ward_name": "Etobicoke-Lakeshore",
+      "raw_requests": 25626,
+      "population_2021": 139920,
+      "requests_per_10k": 1831.5,
+      "share_of_assigned_requests_pct": 5.09,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 1576,
+        "ward_share_pct": 6.15
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Culverts - Blocked",
+        "ward_count": 80,
+        "city_assigned_count": 254,
+        "ward_share_pct": 0.31,
+        "city_share_pct": 0.05,
+        "lift": 6.18
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Culverts - Blocked",
+          "ward_count": 80,
+          "city_assigned_count": 254,
+          "ward_share_pct": 0.31,
+          "city_share_pct": 0.05,
+          "lift": 6.18
+        },
+        {
+          "service_request_type": "Ditch Maintenance Request",
+          "ward_count": 72,
+          "city_assigned_count": 242,
+          "ward_share_pct": 0.28,
+          "city_share_pct": 0.05,
+          "lift": 5.84
+        },
+        {
+          "service_request_type": "Expressway Requires Cleaning",
+          "ward_count": 138,
+          "city_assigned_count": 497,
+          "ward_share_pct": 0.54,
+          "city_share_pct": 0.1,
+          "lift": 5.45
+        }
+      ],
+      "rank_per_10k": 11,
+      "rank_raw": 5
+    },
+    {
+      "ward_number": 2,
+      "ward_name": "Etobicoke Centre",
+      "raw_requests": 21095,
+      "population_2021": 117200,
+      "requests_per_10k": 1799.9,
+      "share_of_assigned_requests_pct": 4.19,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 1138,
+        "ward_share_pct": 5.39
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Culverts - Blocked",
+        "ward_count": 78,
+        "city_assigned_count": 254,
+        "ward_share_pct": 0.37,
+        "city_share_pct": 0.05,
+        "lift": 7.32
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Culverts - Blocked",
+          "ward_count": 78,
+          "city_assigned_count": 254,
+          "ward_share_pct": 0.37,
+          "city_share_pct": 0.05,
+          "lift": 7.32
+        },
+        {
+          "service_request_type": "Spongy Moth Control Insp",
+          "ward_count": 70,
+          "city_assigned_count": 243,
+          "ward_share_pct": 0.33,
+          "city_share_pct": 0.05,
+          "lift": 6.87
+        },
+        {
+          "service_request_type": "Ditch Maintenance Request",
+          "ward_count": 67,
+          "city_assigned_count": 242,
+          "ward_share_pct": 0.32,
+          "city_share_pct": 0.05,
+          "lift": 6.6
+        }
+      ],
+      "rank_per_10k": 12,
+      "rank_raw": 11
+    },
+    {
+      "ward_number": 5,
+      "ward_name": "York South-Weston",
+      "raw_requests": 20541,
+      "population_2021": 115675,
+      "requests_per_10k": 1775.8,
+      "share_of_assigned_requests_pct": 4.08,
+      "top_raw_complaint": {
+        "service_request_type": "Property Standards and Maintenance Violations",
+        "ward_count": 1035,
+        "ward_share_pct": 5.04
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Water Meter Strong Leak or Burst",
+        "ward_count": 67,
+        "city_assigned_count": 748,
+        "ward_share_pct": 0.33,
+        "city_share_pct": 0.15,
+        "lift": 2.19
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Water Meter Strong Leak or Burst",
+          "ward_count": 67,
+          "city_assigned_count": 748,
+          "ward_share_pct": 0.33,
+          "city_share_pct": 0.15,
+          "lift": 2.19
+        },
+        {
+          "service_request_type": "Sidewalk Snow Clearing Required",
+          "ward_count": 981,
+          "city_assigned_count": 11262,
+          "ward_share_pct": 4.78,
+          "city_share_pct": 2.24,
+          "lift": 2.13
+        },
+        {
+          "service_request_type": "Snow Removal - Sightline Problem",
+          "ward_count": 107,
+          "city_assigned_count": 1406,
+          "ward_share_pct": 0.52,
+          "city_share_pct": 0.28,
+          "lift": 1.86
+        }
+      ],
+      "rank_per_10k": 13,
+      "rank_raw": 14
+    },
+    {
+      "ward_number": 13,
+      "ward_name": "Toronto Centre",
+      "raw_requests": 20753,
+      "population_2021": 116930,
+      "requests_per_10k": 1774.8,
+      "share_of_assigned_requests_pct": 4.12,
+      "top_raw_complaint": {
+        "service_request_type": "Property Standards and Maintenance Violations",
+        "ward_count": 1253,
+        "ward_share_pct": 6.04
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Biohazard Human Waste Removal",
+        "ward_count": 206,
+        "city_assigned_count": 605,
+        "ward_share_pct": 0.99,
+        "city_share_pct": 0.12,
+        "lift": 8.25
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Biohazard Human Waste Removal",
+          "ward_count": 206,
+          "city_assigned_count": 605,
+          "ward_share_pct": 0.99,
+          "city_share_pct": 0.12,
+          "lift": 8.25
+        },
+        {
+          "service_request_type": "Clean up Needles or Syringes",
+          "ward_count": 322,
+          "city_assigned_count": 979,
+          "ward_share_pct": 1.55,
+          "city_share_pct": 0.19,
+          "lift": 7.97
+        },
+        {
+          "service_request_type": "Bicycle Stand (Post and Ring) Repair or Graffiti Removal",
+          "ward_count": 133,
+          "city_assigned_count": 530,
+          "ward_share_pct": 0.64,
+          "city_share_pct": 0.11,
+          "lift": 6.08
+        }
+      ],
+      "rank_per_10k": 14,
+      "rank_raw": 13
+    },
+    {
+      "ward_number": 25,
+      "ward_name": "Scarborough-Rouge Park",
+      "raw_requests": 17711,
+      "population_2021": 101485,
+      "requests_per_10k": 1745.2,
+      "share_of_assigned_requests_pct": 3.52,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 948,
+        "ward_share_pct": 5.35
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Boulevards-Grass Cutting",
+        "ward_count": 163,
+        "city_assigned_count": 1581,
+        "ward_share_pct": 0.92,
+        "city_share_pct": 0.31,
+        "lift": 2.93
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Boulevards-Grass Cutting",
+          "ward_count": 163,
+          "city_assigned_count": 1581,
+          "ward_share_pct": 0.92,
+          "city_share_pct": 0.31,
+          "lift": 2.93
+        },
+        {
+          "service_request_type": "Bees/Wasp",
+          "ward_count": 59,
+          "city_assigned_count": 660,
+          "ward_share_pct": 0.33,
+          "city_share_pct": 0.13,
+          "lift": 2.54
+        },
+        {
+          "service_request_type": "Boulevard Plow Damage",
+          "ward_count": 215,
+          "city_assigned_count": 2582,
+          "ward_share_pct": 1.21,
+          "city_share_pct": 0.51,
+          "lift": 2.37
+        }
+      ],
+      "rank_per_10k": 15,
+      "rank_raw": 16
+    },
+    {
+      "ward_number": 10,
+      "ward_name": "Spadina-Fort York",
+      "raw_requests": 22414,
+      "population_2021": 135400,
+      "requests_per_10k": 1655.4,
+      "share_of_assigned_requests_pct": 4.45,
+      "top_raw_complaint": {
+        "service_request_type": "Amplified or Musical Instrument Noise",
+        "ward_count": 1041,
+        "ward_share_pct": 4.64
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Staff Service - Complaint - 311 Toronto",
+        "ward_count": 582,
+        "city_assigned_count": 582,
+        "ward_share_pct": 2.6,
+        "city_share_pct": 0.12,
+        "lift": 22.45
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Staff Service - Complaint - 311 Toronto",
+          "ward_count": 582,
+          "city_assigned_count": 582,
+          "ward_share_pct": 2.6,
+          "city_share_pct": 0.12,
+          "lift": 22.45
+        },
+        {
+          "service_request_type": "Staff Service - Compliment - 311 Toronto",
+          "ward_count": 336,
+          "city_assigned_count": 336,
+          "ward_share_pct": 1.5,
+          "city_share_pct": 0.07,
+          "lift": 22.45
+        },
+        {
+          "service_request_type": "Taxi|| Limo Complaint",
+          "ward_count": 159,
+          "city_assigned_count": 382,
+          "ward_share_pct": 0.71,
+          "city_share_pct": 0.08,
+          "lift": 9.34
+        }
+      ],
+      "rank_per_10k": 16,
+      "rank_raw": 9
+    },
+    {
+      "ward_number": 21,
+      "ward_name": "Scarborough Centre",
+      "raw_requests": 17582,
+      "population_2021": 111560,
+      "requests_per_10k": 1576.0,
+      "share_of_assigned_requests_pct": 3.49,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 869,
+        "ward_share_pct": 4.94
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Long Grass and Prohibited Plants on Private Property",
+        "ward_count": 571,
+        "city_assigned_count": 6866,
+        "ward_share_pct": 3.25,
+        "city_share_pct": 1.36,
+        "lift": 2.38
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Long Grass and Prohibited Plants on Private Property",
+          "ward_count": 571,
+          "city_assigned_count": 6866,
+          "ward_share_pct": 3.25,
+          "city_share_pct": 1.36,
+          "lift": 2.38
+        },
+        {
+          "service_request_type": "Res / Organic Green Bin / Not Picked Up",
+          "ward_count": 138,
+          "city_assigned_count": 1854,
+          "ward_share_pct": 0.78,
+          "city_share_pct": 0.37,
+          "lift": 2.13
+        },
+        {
+          "service_request_type": "Traffic Signal Repair",
+          "ward_count": 437,
+          "city_assigned_count": 6171,
+          "ward_share_pct": 2.49,
+          "city_share_pct": 1.23,
+          "lift": 2.03
+        }
+      ],
+      "rank_per_10k": 17,
+      "rank_raw": 17
+    },
+    {
+      "ward_number": 24,
+      "ward_name": "Scarborough-Guildwood",
+      "raw_requests": 14907,
+      "population_2021": 102755,
+      "requests_per_10k": 1450.7,
+      "share_of_assigned_requests_pct": 2.96,
+      "top_raw_complaint": {
+        "service_request_type": "Property Standards and Maintenance Violations",
+        "ward_count": 746,
+        "ward_share_pct": 5.0
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Election Signs",
+        "ward_count": 328,
+        "city_assigned_count": 1319,
+        "ward_share_pct": 2.2,
+        "city_share_pct": 0.26,
+        "lift": 8.39
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Election Signs",
+          "ward_count": 328,
+          "city_assigned_count": 1319,
+          "ward_share_pct": 2.2,
+          "city_share_pct": 0.26,
+          "lift": 8.39
+        },
+        {
+          "service_request_type": "Boulevard Plow Damage",
+          "ward_count": 210,
+          "city_assigned_count": 2582,
+          "ward_share_pct": 1.41,
+          "city_share_pct": 0.51,
+          "lift": 2.75
+        },
+        {
+          "service_request_type": "Multi-Tenant Houses Licensing and Violations",
+          "ward_count": 51,
+          "city_assigned_count": 656,
+          "ward_share_pct": 0.34,
+          "city_share_pct": 0.13,
+          "lift": 2.62
+        }
+      ],
+      "rank_per_10k": 18,
+      "rank_raw": 20
+    },
+    {
+      "ward_number": 18,
+      "ward_name": "Willowdale",
+      "raw_requests": 15249,
+      "population_2021": 117130,
+      "requests_per_10k": 1301.9,
+      "share_of_assigned_requests_pct": 3.03,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 942,
+        "ward_share_pct": 6.18
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Non-residential Garbage Bag/s Not Picked Up",
+        "ward_count": 52,
+        "city_assigned_count": 313,
+        "ward_share_pct": 0.34,
+        "city_share_pct": 0.06,
+        "lift": 5.48
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Non-residential Garbage Bag/s Not Picked Up",
+          "ward_count": 52,
+          "city_assigned_count": 313,
+          "ward_share_pct": 0.34,
+          "city_share_pct": 0.06,
+          "lift": 5.48
+        },
+        {
+          "service_request_type": "Postering City Property / Structures",
+          "ward_count": 250,
+          "city_assigned_count": 2178,
+          "ward_share_pct": 1.64,
+          "city_share_pct": 0.43,
+          "lift": 3.79
+        },
+        {
+          "service_request_type": "Damaged Concrete Sidewalk",
+          "ward_count": 313,
+          "city_assigned_count": 3577,
+          "ward_share_pct": 2.05,
+          "city_share_pct": 0.71,
+          "lift": 2.89
+        }
+      ],
+      "rank_per_10k": 19,
+      "rank_raw": 18
+    },
+    {
+      "ward_number": 1,
+      "ward_name": "Etobicoke North",
+      "raw_requests": 14926,
+      "population_2021": 115120,
+      "requests_per_10k": 1296.6,
+      "share_of_assigned_requests_pct": 2.97,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 933,
+        "ward_share_pct": 6.25
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Residential Bin Wheel Damaged",
+        "ward_count": 140,
+        "city_assigned_count": 1413,
+        "ward_share_pct": 0.94,
+        "city_share_pct": 0.28,
+        "lift": 3.34
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Residential Bin Wheel Damaged",
+          "ward_count": 140,
+          "city_assigned_count": 1413,
+          "ward_share_pct": 0.94,
+          "city_share_pct": 0.28,
+          "lift": 3.34
+        },
+        {
+          "service_request_type": "Boulevards-Grass Cutting",
+          "ward_count": 128,
+          "city_assigned_count": 1581,
+          "ward_share_pct": 0.86,
+          "city_share_pct": 0.31,
+          "lift": 2.73
+        },
+        {
+          "service_request_type": "Injured - Domestic",
+          "ward_count": 67,
+          "city_assigned_count": 862,
+          "ward_share_pct": 0.45,
+          "city_share_pct": 0.17,
+          "lift": 2.62
+        }
+      ],
+      "rank_per_10k": 20,
+      "rank_raw": 19
+    },
+    {
+      "ward_number": 16,
+      "ward_name": "Don Valley East",
+      "raw_requests": 11617,
+      "population_2021": 94335,
+      "requests_per_10k": 1231.5,
+      "share_of_assigned_requests_pct": 2.31,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 977,
+        "ward_share_pct": 8.41
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Dead Animal On Expressway",
+        "ward_count": 58,
+        "city_assigned_count": 355,
+        "ward_share_pct": 0.5,
+        "city_share_pct": 0.07,
+        "lift": 7.08
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Dead Animal On Expressway",
+          "ward_count": 58,
+          "city_assigned_count": 355,
+          "ward_share_pct": 0.5,
+          "city_share_pct": 0.07,
+          "lift": 7.08
+        },
+        {
+          "service_request_type": "Expressway Requires Cleaning",
+          "ward_count": 56,
+          "city_assigned_count": 497,
+          "ward_share_pct": 0.48,
+          "city_share_pct": 0.1,
+          "lift": 4.88
+        },
+        {
+          "service_request_type": "Multi-residential Front End Loaded Oversized Items Not Picked Up",
+          "ward_count": 137,
+          "city_assigned_count": 2540,
+          "ward_share_pct": 1.18,
+          "city_share_pct": 0.5,
+          "lift": 2.34
+        }
+      ],
+      "rank_per_10k": 21,
+      "rank_raw": 24
+    },
+    {
+      "ward_number": 23,
+      "ward_name": "Scarborough North",
+      "raw_requests": 11530,
+      "population_2021": 94025,
+      "requests_per_10k": 1226.3,
+      "share_of_assigned_requests_pct": 2.29,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 1043,
+        "ward_share_pct": 9.05
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Walkway Snow Clearing/Salting Request",
+        "ward_count": 54,
+        "city_assigned_count": 528,
+        "ward_share_pct": 0.47,
+        "city_share_pct": 0.1,
+        "lift": 4.46
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Walkway Snow Clearing/Salting Request",
+          "ward_count": 54,
+          "city_assigned_count": 528,
+          "ward_share_pct": 0.47,
+          "city_share_pct": 0.1,
+          "lift": 4.46
+        },
+        {
+          "service_request_type": "Illegal Off-Street Parking",
+          "ward_count": 178,
+          "city_assigned_count": 1860,
+          "ward_share_pct": 1.54,
+          "city_share_pct": 0.37,
+          "lift": 4.18
+        },
+        {
+          "service_request_type": "Bees/Wasp",
+          "ward_count": 53,
+          "city_assigned_count": 660,
+          "ward_share_pct": 0.46,
+          "city_share_pct": 0.13,
+          "lift": 3.5
+        }
+      ],
+      "rank_per_10k": 22,
+      "rank_raw": 25
+    },
+    {
+      "ward_number": 22,
+      "ward_name": "Scarborough-Agincourt",
+      "raw_requests": 12352,
+      "population_2021": 103690,
+      "requests_per_10k": 1191.2,
+      "share_of_assigned_requests_pct": 2.46,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 1373,
+        "ward_share_pct": 11.12
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Multi-residential Front End Loaded Oversized Items Not Picked Up",
+        "ward_count": 199,
+        "city_assigned_count": 2540,
+        "ward_share_pct": 1.61,
+        "city_share_pct": 0.5,
+        "lift": 3.19
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Multi-residential Front End Loaded Oversized Items Not Picked Up",
+          "ward_count": 199,
+          "city_assigned_count": 2540,
+          "ward_share_pct": 1.61,
+          "city_share_pct": 0.5,
+          "lift": 3.19
+        },
+        {
+          "service_request_type": "Boulevards-Grass Cutting",
+          "ward_count": 97,
+          "city_assigned_count": 1581,
+          "ward_share_pct": 0.79,
+          "city_share_pct": 0.31,
+          "lift": 2.5
+        },
+        {
+          "service_request_type": "Signs",
+          "ward_count": 56,
+          "city_assigned_count": 1013,
+          "ward_share_pct": 0.45,
+          "city_share_pct": 0.2,
+          "lift": 2.25
+        }
+      ],
+      "rank_per_10k": 23,
+      "rank_raw": 23
+    },
+    {
+      "ward_number": 17,
+      "ward_name": "Don Valley North",
+      "raw_requests": 12894,
+      "population_2021": 112590,
+      "requests_per_10k": 1145.2,
+      "share_of_assigned_requests_pct": 2.56,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 622,
+        "ward_share_pct": 4.82
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Catch Basin - Debris / Litter",
+        "ward_count": 97,
+        "city_assigned_count": 737,
+        "ward_share_pct": 0.75,
+        "city_share_pct": 0.15,
+        "lift": 5.14
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Catch Basin - Debris / Litter",
+          "ward_count": 97,
+          "city_assigned_count": 737,
+          "ward_share_pct": 0.75,
+          "city_share_pct": 0.15,
+          "lift": 5.14
+        },
+        {
+          "service_request_type": "Long Grass and Weeds on the Boulevard",
+          "ward_count": 76,
+          "city_assigned_count": 1128,
+          "ward_share_pct": 0.59,
+          "city_share_pct": 0.22,
+          "lift": 2.63
+        },
+        {
+          "service_request_type": "Long Grass and Prohibited Plants on Private Property",
+          "ward_count": 392,
+          "city_assigned_count": 6866,
+          "ward_share_pct": 3.04,
+          "city_share_pct": 1.36,
+          "lift": 2.23
+        }
+      ],
+      "rank_per_10k": 24,
+      "rank_raw": 21
+    },
+    {
+      "ward_number": 7,
+      "ward_name": "Humber River-Black Creek",
+      "raw_requests": 12729,
+      "population_2021": 111200,
+      "requests_per_10k": 1144.7,
+      "share_of_assigned_requests_pct": 2.53,
+      "top_raw_complaint": {
+        "service_request_type": "Road Pothole / Road Damage",
+        "ward_count": 1006,
+        "ward_share_pct": 7.9
+      },
+      "standout_over_indexed_complaint": {
+        "service_request_type": "Stray - At Large",
+        "ward_count": 63,
+        "city_assigned_count": 968,
+        "ward_share_pct": 0.49,
+        "city_share_pct": 0.19,
+        "lift": 2.57
+      },
+      "top_3_over_indexed_complaints": [
+        {
+          "service_request_type": "Stray - At Large",
+          "ward_count": 63,
+          "city_assigned_count": 968,
+          "ward_share_pct": 0.49,
+          "city_share_pct": 0.19,
+          "lift": 2.57
+        },
+        {
+          "service_request_type": "Stray - Confined",
+          "ward_count": 60,
+          "city_assigned_count": 1097,
+          "ward_share_pct": 0.47,
+          "city_share_pct": 0.22,
+          "lift": 2.16
+        },
+        {
+          "service_request_type": "Boulevards-Grass Cutting",
+          "ward_count": 86,
+          "city_assigned_count": 1581,
+          "ward_share_pct": 0.68,
+          "city_share_pct": 0.31,
+          "lift": 2.15
+        }
+      ],
+      "rank_per_10k": 25,
+      "rank_raw": 22
+    }
+  ],
+  "caveats": [
+    "Partial-year 2026 window: records span 2026-01-01 to 2026-11-30 (11 complete months published on 2026-12-08). December 2026 is not included and no values are extrapolated.",
+    "Unassigned wards: 17 of 503,139 requests (0.00%) have no 25-ward assignment (breakdown: {'Unknown': 17}). These are included in citywide totals and excluded from ward-level counts and lift denominators.",
+    "Population denominator lag: Toronto Open Data's latest official 25-ward population table is the 2021 Census (population in private households: 2,761,285 citywide; sum of 25 rounded wards: 2,761,290). Fast-growing downtown and waterfront wards (e.g., Ward 10 Spadina-Fort York, Ward 13 Toronto Centre) have higher 2026 actual populations than in 2021, which inflates their 2026-per-2021-census rates relative to slower-growing wards.",
+    "Reporting propensity bias: 311 measures resident and passerby reporting activity, not true underlying problem rates. Higher counts can reflect higher civic engagement, commuter/visitor foot traffic, or familiarity with 311 channels.",
+    "Urban form and service scope bias: the dataset covers customer-initiated requests in only 6 of 45 City divisions (Solid Waste, Transportation, Toronto Water, Municipal Licensing & Standards, Environment/Climate/Forestry, Parks & Recreation) and represents a subset of 311 contacts. Curbside waste and tree complaints skew toward low-rise residential wards compared to high-rise condo/apartment wards."
+  ]
+}

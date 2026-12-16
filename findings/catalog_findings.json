@@ -1,0 +1,4548 @@
+{
+  "generated_at": "2026-12-12",
+  "catalog_summary": {
+    "total_ckan_datasets": 557,
+    "refreshed_2025_2026_count": 386,
+    "datasets_downloaded_and_crunched": 20,
+    "total_rows_analyzed": 11747206
+  },
+  "datasets": [
+    {
+      "slug": "ttc-subway-delay-data",
+      "title": "TTC Subway Delay Data",
+      "pillar": "Getting Around",
+      "resource_id": "0b6e5c52-e993-46d6-8d74-8602ee224457",
+      "resource_name": "TTC Subway Delay Data since 2025.csv",
+      "last_modified": "2026-11-23T20:02:35.015801",
+      "package_last_refreshed": "2026-11-23 20:02:37.540436",
+      "row_count": 50682,
+      "nonzero_delay_rows": 17296,
+      "zero_delay_rows": 33386,
+      "zero_delay_pct": 65.9,
+      "min_date": "2025-01-01",
+      "max_date": "2026-10-31",
+      "total_delay_minutes": 131842,
+      "total_delay_days": 91.6,
+      "by_year": {
+        "2025": {
+          "incidents": 25737,
+          "nonzero_incidents": 9095,
+          "total_delay_mins": 70768
+        },
+        "2026": {
+          "incidents": 24945,
+          "nonzero_incidents": 8201,
+          "total_delay_mins": 61074
+        }
+      },
+      "top_lines": [
+        {
+          "line": "YU",
+          "nonzero_incidents": 9411,
+          "total_delay_mins": 70491,
+          "avg_delay_mins": 7.5
+        },
+        {
+          "line": "BD",
+          "nonzero_incidents": 7183,
+          "total_delay_mins": 55815,
+          "avg_delay_mins": 7.8
+        },
+        {
+          "line": "SHP",
+          "nonzero_incidents": 696,
+          "total_delay_mins": 5433,
+          "avg_delay_mins": 7.8
+        },
+        {
+          "line": "506 CARLTON",
+          "nonzero_incidents": 1,
+          "total_delay_mins": 38,
+          "avg_delay_mins": 38.0
+        },
+        {
+          "line": "504 KING",
+          "nonzero_incidents": 1,
+          "total_delay_mins": 33,
+          "avg_delay_mins": 33.0
+        },
+        {
+          "line": "62 MORTIMER",
+          "nonzero_incidents": 1,
+          "total_delay_mins": 14,
+          "avg_delay_mins": 14.0
+        },
+        {
+          "line": "76 ROYAL YORK SOUTH",
+          "nonzero_incidents": 1,
+          "total_delay_mins": 10,
+          "avg_delay_mins": 10.0
+        }
+      ],
+      "top_causes": [
+        {
+          "code": "SUDP",
+          "description": "DISORDERLY PATRON",
+          "nonzero_incidents": 2054,
+          "total_delay_mins": 12907,
+          "avg_delay_mins": 6.3
+        },
+        {
+          "code": "MUPAA",
+          "description": "PAA \u00e2\u0080\u0093 NO TROUBLE FOUND",
+          "nonzero_incidents": 1396,
+          "total_delay_mins": 5806,
+          "avg_delay_mins": 4.2
+        },
+        {
+          "code": "MUIR",
+          "description": "INJURED/ILL CUSTOMER ON TRAIN \u00e2\u0080\u0093 MEDICAL AID REFUSED",
+          "nonzero_incidents": 1366,
+          "total_delay_mins": 9512,
+          "avg_delay_mins": 7.0
+        },
+        {
+          "code": "PUOPO",
+          "description": "OPTO (COMMUNICATIONS) TRAIN DOOR MONITORING",
+          "nonzero_incidents": 1197,
+          "total_delay_mins": 5794,
+          "avg_delay_mins": 4.8
+        },
+        {
+          "code": "SUO",
+          "description": "SECURITY OTHER",
+          "nonzero_incidents": 813,
+          "total_delay_mins": 6888,
+          "avg_delay_mins": 8.5
+        },
+        {
+          "code": "MUSAN",
+          "description": "UNSANITARY VEHICLE",
+          "nonzero_incidents": 805,
+          "total_delay_mins": 3488,
+          "avg_delay_mins": 4.3
+        },
+        {
+          "code": "TUO",
+          "description": "TRANSPORTATION OTHER",
+          "nonzero_incidents": 633,
+          "total_delay_mins": 3663,
+          "avg_delay_mins": 5.8
+        },
+        {
+          "code": "SUUT",
+          "description": "UNAUTHORIZED AT TRACK LEVEL",
+          "nonzero_incidents": 588,
+          "total_delay_mins": 7041,
+          "avg_delay_mins": 12.0
+        },
+        {
+          "code": "MUI",
+          "description": "INJURED/ILL CUSTOMER ON TRAIN \u00e2\u0080\u0093 TRANSPORTED",
+          "nonzero_incidents": 574,
+          "total_delay_mins": 6235,
+          "avg_delay_mins": 10.9
+        },
+        {
+          "code": "MUO",
+          "description": "MISCELLANEOUS OTHER",
+          "nonzero_incidents": 413,
+          "total_delay_mins": 2473,
+          "avg_delay_mins": 6.0
+        }
+      ],
+      "top_stations": [
+        {
+          "station": "KIPLING STATION",
+          "nonzero_incidents": 671,
+          "total_delay_mins": 3833
+        },
+        {
+          "station": "KENNEDY BD STATION",
+          "nonzero_incidents": 633,
+          "total_delay_mins": 3653
+        },
+        {
+          "station": "BLOOR STATION",
+          "nonzero_incidents": 569,
+          "total_delay_mins": 3320
+        },
+        {
+          "station": "FINCH STATION",
+          "nonzero_incidents": 540,
+          "total_delay_mins": 3075
+        },
+        {
+          "station": "WILSON STATION",
+          "nonzero_incidents": 536,
+          "total_delay_mins": 3265
+        },
+        {
+          "station": "EGLINTON STATION",
+          "nonzero_incidents": 491,
+          "total_delay_mins": 4256
+        },
+        {
+          "station": "DAVISVILLE STATION",
+          "nonzero_incidents": 362,
+          "total_delay_mins": 2444
+        },
+        {
+          "station": "YONGE BD STATION",
+          "nonzero_incidents": 360,
+          "total_delay_mins": 2388
+        }
+      ],
+      "peak_hours": [
+        {
+          "hour": "17",
+          "nonzero_incidents": 1125,
+          "total_delay_mins": 8169
+        },
+        {
+          "hour": "08",
+          "nonzero_incidents": 1123,
+          "total_delay_mins": 7153
+        },
+        {
+          "hour": "06",
+          "nonzero_incidents": 1097,
+          "total_delay_mins": 8100
+        },
+        {
+          "hour": "16",
+          "nonzero_incidents": 1071,
+          "total_delay_mins": 7841
+        },
+        {
+          "hour": "15",
+          "nonzero_incidents": 961,
+          "total_delay_mins": 7038
+        }
+      ],
+      "by_day": [
+        {
+          "day": "Thursday",
+          "nonzero_incidents": 2758,
+          "total_delay_mins": 19973
+        },
+        {
+          "day": "Wednesday",
+          "nonzero_incidents": 2719,
+          "total_delay_mins": 19173
+        },
+        {
+          "day": "Tuesday",
+          "nonzero_incidents": 2681,
+          "total_delay_mins": 19434
+        },
+        {
+          "day": "Friday",
+          "nonzero_incidents": 2654,
+          "total_delay_mins": 19345
+        },
+        {
+          "day": "Monday",
+          "nonzero_incidents": 2521,
+          "total_delay_mins": 19899
+        },
+        {
+          "day": "Saturday",
+          "nonzero_incidents": 2148,
+          "total_delay_mins": 15662
+        },
+        {
+          "day": "Sunday",
+          "nonzero_incidents": 1815,
+          "total_delay_mins": 18356
+        }
+      ],
+      "worst_days": [
+        {
+          "date": "2026-01-26",
+          "nonzero_incidents": 52,
+          "total_delay_mins": 2871
+        },
+        {
+          "date": "2026-01-25",
+          "nonzero_incidents": 51,
+          "total_delay_mins": 2713
+        },
+        {
+          "date": "2025-02-16",
+          "nonzero_incidents": 43,
+          "total_delay_mins": 2342
+        },
+        {
+          "date": "2025-11-26",
+          "nonzero_incidents": 47,
+          "total_delay_mins": 763
+        },
+        {
+          "date": "2026-04-10",
+          "nonzero_incidents": 38,
+          "total_delay_mins": 745
+        }
+      ],
+      "max_single_delay": {
+        "date": "2025-02-16",
+        "line": "YU",
+        "station": "SHEPPARD WEST STATION",
+        "code": "MUWEA",
+        "desc": "WEATHER REPORTS / RELATED PROBLEMS",
+        "min_delay": 900
+      },
+      "data_traps": [
+        "33,386 of 50,682 rows (65.9%) have Min Delay = 0 (logged incidents with no recorded service gap); counting raw rows inflates delay counts dramatically.",
+        "Station/location strings are free-text and unnormalized (e.g., mixed casing, 'STN' vs 'STATION', 'YU' line-wide entries) \u2014 top station counts must note string fragmentation.",
+        "25 incidents have Min Delay >= 180 minutes (max 900 mins), which heavily skew mean delay; median is 5.0 mins.",
+        "Unmapped delay codes in code lookup table: 2,234 rows. Partial-year 2026 coverage ends 2026-10-31."
+      ],
+      "surprising_findings": [
+        "Of 50,682 logged subway incidents (Jan 2025 to Oct 2026), 33,386 (65.9%) recorded 0 minutes of delay; the 17,296 real delays totalled 131,842 minutes (91.6 full days).",
+        "#1 delay cause by frequency is DISORDERLY PATRON (SUDP: 2,054 delays, 12,907 mins), followed by PAA - NO TROUBLE FOUND (MUPAA: 1,396 false-alarm emergency pulls).",
+        "Line 1 Yonge-University (70,491 mins across 9,411 delays) logged 26% more delay time than Line 2 Bloor-Danforth (55,815 mins).",
+        "Worst single days in the window were back-to-back winter storm days: 2026-01-26 (2,871 delay mins across 52 incidents) and 2026-01-25 (2,713 mins).",
+        "Peak delay hours are 5 PM (1,125 delays) and 8 AM (1,123), with 6 AM close behind (1,097 morning pull-out delays)."
+      ]
+    },
+    {
+      "slug": "ttc-streetcar-delay-data",
+      "title": "TTC Streetcar Delay Data",
+      "pillar": "Getting Around",
+      "resource_id": "cf2fdd12-6f0e-4644-aae7-0bbfc31df031",
+      "resource_name": "TTC Streetcar Delay Data since 2025.csv",
+      "last_modified": "2026-11-23T20:02:48.893739",
+      "package_last_refreshed": "2026-11-23 20:02:51.184874",
+      "row_count": 25882,
+      "nonzero_delay_rows": 20090,
+      "zero_delay_rows": 5792,
+      "zero_delay_pct": 22.4,
+      "min_date": "2025-01-01",
+      "max_date": "2026-10-31",
+      "total_delay_minutes": 452654,
+      "total_delay_days": 314.3,
+      "by_year": {
+        "2025": {
+          "incidents": 14445,
+          "nonzero_incidents": 11233,
+          "total_delay_mins": 252887
+        },
+        "2026": {
+          "incidents": 11437,
+          "nonzero_incidents": 8857,
+          "total_delay_mins": 199767
+        }
+      },
+      "top_lines": [
+        {
+          "line": "504 KING",
+          "nonzero_incidents": 3475,
+          "total_delay_mins": 82863,
+          "avg_delay_mins": 23.8
+        },
+        {
+          "line": "501 QUEEN",
+          "nonzero_incidents": 3598,
+          "total_delay_mins": 79923,
+          "avg_delay_mins": 22.2
+        },
+        {
+          "line": "505 DUNDAS",
+          "nonzero_incidents": 2713,
+          "total_delay_mins": 63976,
+          "avg_delay_mins": 23.6
+        },
+        {
+          "line": "506 CARLTON",
+          "nonzero_incidents": 2662,
+          "total_delay_mins": 63514,
+          "avg_delay_mins": 23.9
+        },
+        {
+          "line": "503 KINGSTON ROAD",
+          "nonzero_incidents": 1630,
+          "total_delay_mins": 33633,
+          "avg_delay_mins": 20.6
+        },
+        {
+          "line": "512 ST. CLAIR",
+          "nonzero_incidents": 1411,
+          "total_delay_mins": 27084,
+          "avg_delay_mins": 19.2
+        },
+        {
+          "line": "510 SPADINA",
+          "nonzero_incidents": 1460,
+          "total_delay_mins": 22055,
+          "avg_delay_mins": 15.1
+        },
+        {
+          "line": "511 BATHURST",
+          "nonzero_incidents": 902,
+          "total_delay_mins": 18161,
+          "avg_delay_mins": 20.1
+        }
+      ],
+      "top_causes": [
+        {
+          "code": "MTDV",
+          "description": "ON DIVERSION",
+          "nonzero_incidents": 2472,
+          "total_delay_mins": 111849,
+          "avg_delay_mins": 45.2
+        },
+        {
+          "code": "MTSAN",
+          "description": "UNSANITARY VEHICLE",
+          "nonzero_incidents": 2455,
+          "total_delay_mins": 26942,
+          "avg_delay_mins": 11.0
+        },
+        {
+          "code": "STDP",
+          "description": "DISORDERLY PATRON",
+          "nonzero_incidents": 1287,
+          "total_delay_mins": 19545,
+          "avg_delay_mins": 15.2
+        },
+        {
+          "code": "MTAFR",
+          "description": "AUTO FOUL RAIL",
+          "nonzero_incidents": 1267,
+          "total_delay_mins": 42863,
+          "avg_delay_mins": 33.8
+        },
+        {
+          "code": "MTUI",
+          "description": "INJURIED/ILL CUSTOMER \u00e2\u0080\u0093 TRANSPORTED",
+          "nonzero_incidents": 1092,
+          "total_delay_mins": 23414,
+          "avg_delay_mins": 21.4
+        },
+        {
+          "code": "MTUIR",
+          "description": "INJURIED/ILL CUSTOMER \u00e2\u0080\u0093 MEDICAL AID DECLINED",
+          "nonzero_incidents": 847,
+          "total_delay_mins": 12629,
+          "avg_delay_mins": 14.9
+        },
+        {
+          "code": "MTNOA",
+          "description": "NO OPERATOR AVAILABLE",
+          "nonzero_incidents": 736,
+          "total_delay_mins": 10691,
+          "avg_delay_mins": 14.5
+        },
+        {
+          "code": "TTPD",
+          "description": "TTC COLLISION \u00e2\u0080\u0093 PROPERTY DAMAGE",
+          "nonzero_incidents": 652,
+          "total_delay_mins": 23542,
+          "avg_delay_mins": 36.1
+        },
+        {
+          "code": "STO",
+          "description": "OTHER",
+          "nonzero_incidents": 638,
+          "total_delay_mins": 11923,
+          "avg_delay_mins": 18.7
+        },
+        {
+          "code": "TTO",
+          "description": "TRANSPORTATION \u00e2\u0080\u0093 OTHER",
+          "nonzero_incidents": 567,
+          "total_delay_mins": 9028,
+          "avg_delay_mins": 15.9
+        }
+      ],
+      "top_stations": [
+        {
+          "station": "BROADVIEW STATION",
+          "nonzero_incidents": 562,
+          "total_delay_mins": 8161
+        },
+        {
+          "station": "DUNDAS WEST STATION",
+          "nonzero_incidents": 514,
+          "total_delay_mins": 8981
+        },
+        {
+          "station": "HUMBER LOOP",
+          "nonzero_incidents": 407,
+          "total_delay_mins": 7111
+        },
+        {
+          "station": "SPADINA STATION",
+          "nonzero_incidents": 318,
+          "total_delay_mins": 4031
+        },
+        {
+          "station": "QUEEN AND RONCESVALLES",
+          "nonzero_incidents": 185,
+          "total_delay_mins": 3079
+        },
+        {
+          "station": "BINGHAM LOOP",
+          "nonzero_incidents": 184,
+          "total_delay_mins": 2742
+        },
+        {
+          "station": "EXHIBITION LOOP",
+          "nonzero_incidents": 167,
+          "total_delay_mins": 1893
+        },
+        {
+          "station": "BATHURST STATION",
+          "nonzero_incidents": 162,
+          "total_delay_mins": 2303
+        }
+      ],
+      "peak_hours": [
+        {
+          "hour": "16",
+          "nonzero_incidents": 1061,
+          "total_delay_mins": 22600
+        },
+        {
+          "hour": "14",
+          "nonzero_incidents": 1061,
+          "total_delay_mins": 23518
+        },
+        {
+          "hour": "15",
+          "nonzero_incidents": 1057,
+          "total_delay_mins": 24535
+        },
+        {
+          "hour": "18",
+          "nonzero_incidents": 945,
+          "total_delay_mins": 21316
+        },
+        {
+          "hour": "19",
+          "nonzero_incidents": 917,
+          "total_delay_mins": 19507
+        }
+      ],
+      "by_day": [
+        {
+          "day": "Saturday",
+          "nonzero_incidents": 3185,
+          "total_delay_mins": 68851
+        },
+        {
+          "day": "Friday",
+          "nonzero_incidents": 3055,
+          "total_delay_mins": 66637
+        },
+        {
+          "day": "Sunday",
+          "nonzero_incidents": 2829,
+          "total_delay_mins": 62498
+        },
+        {
+          "day": "Monday",
+          "nonzero_incidents": 2828,
+          "total_delay_mins": 66812
+        },
+        {
+          "day": "Thursday",
+          "nonzero_incidents": 2791,
+          "total_delay_mins": 69790
+        },
+        {
+          "day": "Wednesday",
+          "nonzero_incidents": 2709,
+          "total_delay_mins": 58758
+        },
+        {
+          "day": "Tuesday",
+          "nonzero_incidents": 2693,
+          "total_delay_mins": 59308
+        }
+      ],
+      "worst_days": [
+        {
+          "date": "2025-02-23",
+          "nonzero_incidents": 71,
+          "total_delay_mins": 3063
+        },
+        {
+          "date": "2025-02-22",
+          "nonzero_incidents": 91,
+          "total_delay_mins": 3035
+        },
+        {
+          "date": "2025-02-18",
+          "nonzero_incidents": 83,
+          "total_delay_mins": 3008
+        },
+        {
+          "date": "2025-02-17",
+          "nonzero_incidents": 98,
+          "total_delay_mins": 2815
+        },
+        {
+          "date": "2025-02-24",
+          "nonzero_incidents": 58,
+          "total_delay_mins": 2635
+        }
+      ],
+      "max_single_delay": {
+        "date": "2026-03-10",
+        "line": "504 KING",
+        "station": "KING AND BERKELEY",
+        "code": "MFDV",
+        "desc": "MFDV",
+        "min_delay": 999
+      },
+      "data_traps": [
+        "5,792 of 25,882 rows (22.4%) have Min Delay = 0 (logged incidents with no recorded service gap); counting raw rows inflates delay counts dramatically.",
+        "Station/location strings are free-text and unnormalized (e.g., mixed casing, 'STN' vs 'STATION', 'YU' line-wide entries) \u2014 top station counts must note string fragmentation.",
+        "206 incidents have Min Delay >= 180 minutes (max 999 mins), which heavily skew mean delay; median is 10.0 mins.",
+        "Unmapped delay codes in code lookup table: 3,986 rows. Partial-year 2026 coverage ends 2026-10-31."
+      ],
+      "surprising_findings": [
+        "Streetcars accumulated 452,654 delay minutes (314.3 full days, nearly a full year!) across 20,090 nonzero incidents from Jan 2025 to Oct 2026, more than 3.4x the subway's total delay minutes.",
+        "504 King (82,863 mins, avg 23.8m) and 501 Queen (79,923 mins, avg 22.2m) are #1 and #2, followed by 505 DUNDAS (63,976 mins).",
+        "Unlike subways and buses, Saturday is the WORST day of the week for streetcar delays (3,185 incidents, 68,851 mins), ahead of Friday (3,055).",
+        "Top 2 causes are ON DIVERSION (2,472 incidents, avg 45.2 mins each!) and UNSANITARY VEHICLE (2,455 incidents)."
+      ]
+    },
+    {
+      "slug": "ttc-bus-delay-data",
+      "title": "TTC Bus Delay Data",
+      "pillar": "Getting Around",
+      "resource_id": "b5725365-9252-4bfe-b6f4-cda7ddf74341",
+      "resource_name": "TTC Bus Delay Data since 2025.csv",
+      "last_modified": "2026-11-23T20:03:09.910027",
+      "package_last_refreshed": "2026-11-23 20:03:12.737324",
+      "row_count": 112771,
+      "nonzero_delay_rows": 98214,
+      "zero_delay_rows": 14557,
+      "zero_delay_pct": 12.9,
+      "min_date": "2025-01-01",
+      "max_date": "2026-10-31",
+      "total_delay_minutes": 2429865,
+      "total_delay_days": 1687.4,
+      "by_year": {
+        "2025": {
+          "incidents": 63029,
+          "nonzero_incidents": 55043,
+          "total_delay_mins": 1287159
+        },
+        "2026": {
+          "incidents": 49742,
+          "nonzero_incidents": 43171,
+          "total_delay_mins": 1142706
+        }
+      },
+      "top_lines": [
+        {
+          "line": "52 LAWRENCE WEST",
+          "nonzero_incidents": 2364,
+          "total_delay_mins": 53642,
+          "avg_delay_mins": 22.7
+        },
+        {
+          "line": "97 YONGE",
+          "nonzero_incidents": 978,
+          "total_delay_mins": 51028,
+          "avg_delay_mins": 52.2
+        },
+        {
+          "line": "29 DUFFERIN",
+          "nonzero_incidents": 1847,
+          "total_delay_mins": 49020,
+          "avg_delay_mins": 26.5
+        },
+        {
+          "line": "37 ISLINGTON",
+          "nonzero_incidents": 1104,
+          "total_delay_mins": 46498,
+          "avg_delay_mins": 42.1
+        },
+        {
+          "line": "102 MARKHAM ROAD",
+          "nonzero_incidents": 2074,
+          "total_delay_mins": 43653,
+          "avg_delay_mins": 21.0
+        },
+        {
+          "line": "63 OSSINGTON",
+          "nonzero_incidents": 1661,
+          "total_delay_mins": 36837,
+          "avg_delay_mins": 22.2
+        },
+        {
+          "line": "54 LAWRENCE EAST",
+          "nonzero_incidents": 1647,
+          "total_delay_mins": 33204,
+          "avg_delay_mins": 20.2
+        },
+        {
+          "line": "939 FINCH EXPRESS",
+          "nonzero_incidents": 1753,
+          "total_delay_mins": 32446,
+          "avg_delay_mins": 18.5
+        }
+      ],
+      "top_causes": [
+        {
+          "code": "EFO",
+          "description": "OTHER",
+          "nonzero_incidents": 18233,
+          "total_delay_mins": 259211,
+          "avg_delay_mins": 14.2
+        },
+        {
+          "code": "TFCNO",
+          "description": "NO OPERATOR AVAILABLE",
+          "nonzero_incidents": 9479,
+          "total_delay_mins": 139524,
+          "avg_delay_mins": 14.7
+        },
+        {
+          "code": "MFSH",
+          "description": "USED AS SHUTTLE BUS",
+          "nonzero_incidents": 8387,
+          "total_delay_mins": 108771,
+          "avg_delay_mins": 13.0
+        },
+        {
+          "code": "MFDV",
+          "description": "ON DIVERSION",
+          "nonzero_incidents": 7741,
+          "total_delay_mins": 1007573,
+          "avg_delay_mins": 130.2
+        },
+        {
+          "code": "TFPD",
+          "description": "TTC COLLISION \u00e2\u0080\u0093 PROPERTY DAMAGE",
+          "nonzero_incidents": 6326,
+          "total_delay_mins": 91583,
+          "avg_delay_mins": 14.5
+        },
+        {
+          "code": "TFO",
+          "description": "OTHER \u00e2\u0080\u0093 SWITCH VIOLATION",
+          "nonzero_incidents": 5429,
+          "total_delay_mins": 95336,
+          "avg_delay_mins": 17.6
+        },
+        {
+          "code": "EFD",
+          "description": "DOORS",
+          "nonzero_incidents": 4380,
+          "total_delay_mins": 62881,
+          "avg_delay_mins": 14.4
+        },
+        {
+          "code": "EFB",
+          "description": "BODY",
+          "nonzero_incidents": 3100,
+          "total_delay_mins": 44653,
+          "avg_delay_mins": 14.4
+        },
+        {
+          "code": "SFDP",
+          "description": "DISORDERLY PATRON",
+          "nonzero_incidents": 3061,
+          "total_delay_mins": 47528,
+          "avg_delay_mins": 15.5
+        },
+        {
+          "code": "MFSAN",
+          "description": "UNSANITARY",
+          "nonzero_incidents": 3004,
+          "total_delay_mins": 48760,
+          "avg_delay_mins": 16.2
+        }
+      ],
+      "top_stations": [
+        {
+          "station": "KENNEDY STATION",
+          "nonzero_incidents": 3187,
+          "total_delay_mins": 46532
+        },
+        {
+          "station": "KIPLING STATION",
+          "nonzero_incidents": 1642,
+          "total_delay_mins": 24065
+        },
+        {
+          "station": "FINCH STATION",
+          "nonzero_incidents": 1345,
+          "total_delay_mins": 19078
+        },
+        {
+          "station": "EGLINTON STATION",
+          "nonzero_incidents": 1264,
+          "total_delay_mins": 21865
+        },
+        {
+          "station": "WILSON STATION",
+          "nonzero_incidents": 1229,
+          "total_delay_mins": 18999
+        },
+        {
+          "station": "WARDEN STATION",
+          "nonzero_incidents": 1186,
+          "total_delay_mins": 19435
+        },
+        {
+          "station": "BROADVIEW STATION",
+          "nonzero_incidents": 919,
+          "total_delay_mins": 9568
+        },
+        {
+          "station": "PIONEER VILLAGE STATIO",
+          "nonzero_incidents": 913,
+          "total_delay_mins": 10989
+        }
+      ],
+      "peak_hours": [
+        {
+          "hour": "17",
+          "nonzero_incidents": 6560,
+          "total_delay_mins": 136064
+        },
+        {
+          "hour": "15",
+          "nonzero_incidents": 6459,
+          "total_delay_mins": 139464
+        },
+        {
+          "hour": "14",
+          "nonzero_incidents": 6239,
+          "total_delay_mins": 137685
+        },
+        {
+          "hour": "16",
+          "nonzero_incidents": 6232,
+          "total_delay_mins": 139156
+        },
+        {
+          "hour": "18",
+          "nonzero_incidents": 6099,
+          "total_delay_mins": 140730
+        }
+      ],
+      "by_day": [
+        {
+          "day": "Friday",
+          "nonzero_incidents": 15694,
+          "total_delay_mins": 385318
+        },
+        {
+          "day": "Thursday",
+          "nonzero_incidents": 15584,
+          "total_delay_mins": 382575
+        },
+        {
+          "day": "Wednesday",
+          "nonzero_incidents": 15333,
+          "total_delay_mins": 380597
+        },
+        {
+          "day": "Tuesday",
+          "nonzero_incidents": 14933,
+          "total_delay_mins": 349303
+        },
+        {
+          "day": "Monday",
+          "nonzero_incidents": 13407,
+          "total_delay_mins": 330677
+        },
+        {
+          "day": "Saturday",
+          "nonzero_incidents": 13201,
+          "total_delay_mins": 337219
+        },
+        {
+          "day": "Sunday",
+          "nonzero_incidents": 10062,
+          "total_delay_mins": 264176
+        }
+      ],
+      "worst_days": [
+        {
+          "date": "2026-09-02",
+          "nonzero_incidents": 227,
+          "total_delay_mins": 16686
+        },
+        {
+          "date": "2026-01-15",
+          "nonzero_incidents": 473,
+          "total_delay_mins": 16500
+        },
+        {
+          "date": "2026-01-25",
+          "nonzero_incidents": 250,
+          "total_delay_mins": 11791
+        },
+        {
+          "date": "2026-09-03",
+          "nonzero_incidents": 207,
+          "total_delay_mins": 10306
+        },
+        {
+          "date": "2026-09-04",
+          "nonzero_incidents": 169,
+          "total_delay_mins": 8787
+        }
+      ],
+      "max_single_delay": {
+        "date": "2025-04-18T00:00:00",
+        "line": "12 KINGSTON ROAD",
+        "station": "EGLINTON AND BRIMLEY",
+        "code": "MFDV",
+        "desc": "ON DIVERSION",
+        "min_delay": 999
+      },
+      "data_traps": [
+        "14,557 of 112,771 rows (12.9%) have Min Delay = 0 (logged incidents with no recorded service gap); counting raw rows inflates delay counts dramatically.",
+        "Station/location strings are free-text and unnormalized (e.g., mixed casing, 'STN' vs 'STATION', 'YU' line-wide entries) \u2014 top station counts must note string fragmentation.",
+        "1,752 incidents have Min Delay >= 180 minutes (max 999 mins), which heavily skew mean delay; median is 14.0 mins.",
+        "Unmapped delay codes in code lookup table: 8,200 rows. Partial-year 2026 coverage ends 2026-10-31."
+      ],
+      "surprising_findings": [
+        "TTC buses racked up 2,429,865 delay minutes (1,687.4 days, equal to 4.62 YEARS of waiting!) across 98,214 nonzero incidents between Jan 2025 and Oct 2026.",
+        "Top delayed routes by total minutes: #1 52 LAWRENCE WEST (53,642 mins), #2 97 YONGE (51,028 mins, averaging a massive 52.2 mins per delay!), #3 29 DUFFERIN (49,020 mins).",
+        "'NO OPERATOR AVAILABLE' (TFCNO) alone caused 9,479 bus delays (139,524 mins, 96.9 days) \u2014 behind only generic 'OTHER' (18,233).",
+        "KENNEDY STATION is the #1 bus delay bottleneck in Toronto (3,187 incidents, nearly double #2 KIPLING STATION at 1,642)."
+      ]
+    },
+    {
+      "slug": "bike-share-toronto-ridership-data",
+      "title": "Bike Share Toronto Ridership Data",
+      "pillar": "Getting Around",
+      "resource_id": "6124836d-a7ce-4f95-82ea-105fecaecd1a",
+      "resource_name": "bikeshare-ridership-2026.zip",
+      "last_modified": "2026-12-08T11:02:16",
+      "package_last_refreshed": "2026-12-08 11:02:27",
+      "row_count": 6830174,
+      "min_date": "2026-01-01 00:00:26",
+      "max_date": "2026-09-30 23:59:47",
+      "avg_trip_duration_mins": 16.84,
+      "total_ride_years": 218.7,
+      "user_types": {
+        "Member": 4668402,
+        "Casual": 2161772
+      },
+      "bike_models": {
+        "ICONIC": 5312415,
+        "EFIT": 1449437,
+        "ASTRO": 68322
+      },
+      "monthly_trips": {
+        "2026-01": 137336,
+        "2026-02": 112910,
+        "2026-03": 301827,
+        "2026-04": 519723,
+        "2026-05": 856875,
+        "2026-06": 1173371,
+        "2026-07": 1261716,
+        "2026-08": 1263910,
+        "2026-09": 1202506
+      },
+      "day_of_week_trips": {
+        "Tuesday": 1019784,
+        "Thursday": 989030,
+        "Wednesday": 996938,
+        "Monday": 961455,
+        "Friday": 1020379,
+        "Saturday": 960925,
+        "Sunday": 881663
+      },
+      "peak_hours": [
+        {
+          "hour": 17,
+          "trips": 726808
+        },
+        {
+          "hour": 18,
+          "trips": 615518
+        },
+        {
+          "hour": 16,
+          "trips": 567787
+        },
+        {
+          "hour": 19,
+          "trips": 478241
+        },
+        {
+          "hour": 15,
+          "trips": 436319
+        },
+        {
+          "hour": 8,
+          "trips": 428615
+        }
+      ],
+      "top_start_stations": [
+        {
+          "station": "Centre Island Ferry Dock",
+          "trips": 89943
+        },
+        {
+          "station": "York St / Queens Quay W",
+          "trips": 48345
+        },
+        {
+          "station": "Ward's Island Ferry Dock",
+          "trips": 44753
+        },
+        {
+          "station": "Centre Island",
+          "trips": 37719
+        },
+        {
+          "station": "Bay St / College St (East Side)",
+          "trips": 36273
+        },
+        {
+          "station": "Hanlan's Point Ferry Dock",
+          "trips": 34595
+        },
+        {
+          "station": "Widmer St / Adelaide St W",
+          "trips": 34531
+        },
+        {
+          "station": "King St W / Portland St",
+          "trips": 34530
+        },
+        {
+          "station": "Queen St W / John St",
+          "trips": 32973
+        },
+        {
+          "station": "Bay St / Queens Quay W (Ferry Terminal)",
+          "trips": 32451
+        }
+      ],
+      "top_routes": [
+        {
+          "route": "Centre Island Ferry Dock -> Centre Island Ferry Dock",
+          "trips": 40221
+        },
+        {
+          "route": "Centre Island Ferry Dock -> Ward's Island Ferry Dock",
+          "trips": 18127
+        },
+        {
+          "route": "Centre Island Ferry Dock -> Centre Island",
+          "trips": 10455
+        },
+        {
+          "route": "Centre Island -> Ward's Island Ferry Dock",
+          "trips": 10263
+        },
+        {
+          "route": "Ward's Island Ferry Dock -> Centre Island Ferry Dock",
+          "trips": 10239
+        },
+        {
+          "route": "Ward's Island Ferry Dock -> Ward's Island Ferry Dock",
+          "trips": 10024
+        },
+        {
+          "route": "Centre Island -> Centre Island Ferry Dock",
+          "trips": 9765
+        },
+        {
+          "route": "Tommy Thompson Park (Leslie Street Spit) -> Tommy Thompson Park (Leslie Street Spit)",
+          "trips": 9441
+        },
+        {
+          "route": "Ward's Island Ferry Dock -> Centre Island",
+          "trips": 9382
+        },
+        {
+          "route": "Hanlan's Point Ferry Dock -> Hanlan's Point Beach",
+          "trips": 8822
+        }
+      ],
+      "busiest_days": [
+        {
+          "date": "2026-08-15",
+          "trips": 50240
+        },
+        {
+          "date": "2026-06-13",
+          "trips": 49083
+        },
+        {
+          "date": "2026-07-11",
+          "trips": 48069
+        },
+        {
+          "date": "2026-06-27",
+          "trips": 47890
+        },
+        {
+          "date": "2026-09-05",
+          "trips": 47868
+        }
+      ],
+      "quietest_days": [
+        {
+          "date": "2026-01-26",
+          "trips": 246
+        },
+        {
+          "date": "2026-01-25",
+          "trips": 442
+        },
+        {
+          "date": "2026-01-15",
+          "trips": 452
+        },
+        {
+          "date": "2026-01-27",
+          "trips": 670
+        },
+        {
+          "date": "2026-01-28",
+          "trips": 1346
+        }
+      ],
+      "round_trip_count": 226214,
+      "round_trip_pct": 3.31,
+      "trips_under_60s": 22655,
+      "trips_over_1h": 215609,
+      "missing_end_station": 12951,
+      "data_traps": [
+        "22,655 trips (0.33%) lasted under 60 seconds (often faulty-bike re-docks or false starts), and 11,682 have <=0s duration.",
+        "12,951 trips (0.19%) have a missing End_Station_Name (unclosed or system-rebalanced trips).",
+        "226,214 trips (3.31%) start and end at the exact same station (especially waterfront leisure loops), which can dominate naive top-route lists unless filtered.",
+        "2026 file covers 2026-01-01 through 2026-09-30 (partial year; do not extrapolate December)."
+      ],
+      "surprising_findings": [
+        "In just the first 9 months of 2026 (Jan 1 to Sep 30), Torontonians took 6,830,174 Bike Share trips totalling 218.7 years of cumulative pedalling (avg 16.84 mins per trip).",
+        "E-bikes (EFIT) accounted for 1,449,437 rides (21.2% of all trips), while Annual Members made 4,668,402 trips (68.3%) vs 2,161,772 Casual trips.",
+        "Extreme weather contrast: the busiest day (2026-08-15) hit 50,240 rides, which is 204x higher than the quietest blizzard day (2026-01-26, just 246 hardcore winter cyclists!).",
+        "Surprise #1 station in all of Toronto is Centre Island Ferry Dock (89,943 starts), nearly double #2 York St / Queens Quay W (48,345) \u2014 and the #1 route is a 40,221-trip Island loop.",
+        "5 PM is peak cycling hour (726,808 trips), with 4 PM to 7 PM dwarfing the 8 AM morning rush (428,615)."
+      ]
+    },
+    {
+      "slug": "toronto-island-ferry-ticket-counts",
+      "title": "Toronto Island Ferry Ticket Counts",
+      "pillar": "Getting Around",
+      "resource_id": "6c8e7ce0-1961-4c11-ba89-9db5deda88c0",
+      "resource_name": "Toronto Island Ferry Ticket Counts.csv",
+      "last_modified": "2026-12-11T23:26:24.179827",
+      "package_last_refreshed": "2026-12-11 23:26:27.345852",
+      "row_count": 287859,
+      "min_date": "2015-05-01 13:30:00",
+      "max_date": "2026-12-11 17:45:00",
+      "by_year": {
+        "2015": {
+          "rows": 14995,
+          "redemptions": 978707,
+          "sales": 1189620
+        },
+        "2016": {
+          "rows": 23240,
+          "redemptions": 1425779,
+          "sales": 1518428
+        },
+        "2017": {
+          "rows": 22101,
+          "redemptions": 698861,
+          "sales": 682346
+        },
+        "2018": {
+          "rows": 24665,
+          "redemptions": 1493560,
+          "sales": 1463589
+        },
+        "2019": {
+          "rows": 24670,
+          "redemptions": 1278505,
+          "sales": 1249725
+        },
+        "2020": {
+          "rows": 22741,
+          "redemptions": 374546,
+          "sales": 366606
+        },
+        "2021": {
+          "rows": 25231,
+          "redemptions": 773040,
+          "sales": 782368
+        },
+        "2022": {
+          "rows": 25733,
+          "redemptions": 1349778,
+          "sales": 1346659
+        },
+        "2023": {
+          "rows": 26295,
+          "redemptions": 1502883,
+          "sales": 1491473
+        },
+        "2024": {
+          "rows": 26261,
+          "redemptions": 1390358,
+          "sales": 1373563
+        },
+        "2025": {
+          "rows": 26240,
+          "redemptions": 1525849,
+          "sales": 1513483
+        },
+        "2026": {
+          "rows": 25687,
+          "redemptions": 1651363,
+          "sales": 1676536
+        }
+      },
+      "monthly_redemptions_2026": {
+        "1": 17745,
+        "2": 25024,
+        "3": 28050,
+        "4": 54883,
+        "5": 153994,
+        "6": 239846,
+        "7": 358511,
+        "8": 423798,
+        "9": 207200,
+        "10": 95666,
+        "11": 37855,
+        "12": 8791
+      },
+      "summer_2025_redemptions": 985851,
+      "winter_2025_redemptions": 55479,
+      "summer_to_winter_ratio_2025": 17.8,
+      "top_days_2025_2026": [
+        {
+          "date": "2026-08-03",
+          "redemptions": 27885,
+          "sales": 28990
+        },
+        {
+          "date": "2026-08-15",
+          "redemptions": 25178,
+          "sales": 23984
+        },
+        {
+          "date": "2026-07-11",
+          "redemptions": 24791,
+          "sales": 22886
+        },
+        {
+          "date": "2025-07-12",
+          "redemptions": 24341,
+          "sales": 22500
+        },
+        {
+          "date": "2026-07-25",
+          "redemptions": 24227,
+          "sales": 22641
+        },
+        {
+          "date": "2026-08-09",
+          "redemptions": 23891,
+          "sales": 22445
+        },
+        {
+          "date": "2026-08-29",
+          "redemptions": 22591,
+          "sales": 20297
+        },
+        {
+          "date": "2026-08-01",
+          "redemptions": 22182,
+          "sales": 40334
+        }
+      ],
+      "busiest_15min_slot_2025_2026": {
+        "timestamp": "2025-09-01T17:30:00",
+        "redemptions": 5256,
+        "sales": 5218
+      },
+      "peak_hours_2026": [
+        {
+          "hour": 12,
+          "redemptions": 183259
+        },
+        {
+          "hour": 14,
+          "redemptions": 176647
+        },
+        {
+          "hour": 13,
+          "redemptions": 173508
+        },
+        {
+          "hour": 11,
+          "redemptions": 171151
+        },
+        {
+          "hour": 15,
+          "redemptions": 156908
+        },
+        {
+          "hour": 10,
+          "redemptions": 154296
+        }
+      ],
+      "sales_vs_redemptions_2025": {
+        "sales": 1513483,
+        "redemptions": 1525849,
+        "diff": -12366
+      },
+      "data_traps": [
+        "Counts are 15-minute intervals of ticket SALES and REDEMPTIONS (boarding scans), not distinct round-trip passengers; Island residents/passholders and free-entry kids under 2 are not captured in ticket sales.",
+        "Sales Count != Redemption Count on any given day because online tickets can be bought days/weeks ahead (or unused/refunded) \u2014 use Redemption Count for actual crowd volume.",
+        "Historical coverage goes back to 2015-05-01, so always filter by year rather than summing the whole table."
+      ],
+      "surprising_findings": [
+        "2026 YTD ferry redemptions (1,651,363 through Dec 11) already surpassed full-year 2025 (1,525,849) by +125,514 riders (+8.2%).",
+        "Extreme seasonal swing: in 2025, summer (Jun-Aug: 985,851) carried 17.8x more riders than winter (Dec-Feb: 55,479).",
+        "Busiest single day in 2025-2026 was 2026-08-03 (Civic Holiday Monday) with 27,885 boardings; August 2026 alone saw 423,798 riders.",
+        "Peak boarding surge hits right at noon (12 PM: 183,259 in 2026), and the single busiest 15-minute scan window (2025-09-01T17:30:00) logged 5,256 redemptions."
+      ]
+    },
+    {
+      "slug": "licensed-dogs-and-cats",
+      "title": "Licensed Dogs and Cats",
+      "pillar": "Your Block",
+      "resource_id": "1a273925-a7b3-4311-a8ed-6f67168a1393",
+      "resource_name": "Licensed Dogs and Cats.csv",
+      "last_modified": "2026-12-11T15:21:23.049759",
+      "package_last_refreshed": "2026-12-11 15:21:25.680731",
+      "row_count": 260771,
+      "min_date": "2023",
+      "max_date": "2026",
+      "by_year": {
+        "2023": {
+          "CAT": 17534,
+          "DOG": 44422
+        },
+        "2024": {
+          "CAT": 17925,
+          "DOG": 44303
+        },
+        "2025": {
+          "CAT": 20472,
+          "DOG": 47241
+        },
+        "2026": {
+          "CAT": 21600,
+          "DOG": 47274
+        }
+      },
+      "latest_year_analyzed": 2026,
+      "latest_year_totals": {
+        "total": 68874,
+        "dogs": 47274,
+        "cats": 21600
+      },
+      "top_dog_breeds_latest": [
+        {
+          "breed": "LABRADOR RETR",
+          "count": 4221
+        },
+        {
+          "breed": "GOLDEN RETR",
+          "count": 3639
+        },
+        {
+          "breed": "AIREDALE TERR",
+          "count": 2572
+        },
+        {
+          "breed": "GERM SHEPHERD",
+          "count": 2143
+        },
+        {
+          "breed": "SHIH TZU",
+          "count": 1842
+        },
+        {
+          "breed": "POODLE MIN",
+          "count": 1639
+        },
+        {
+          "breed": "COCKER SPAN",
+          "count": 1626
+        },
+        {
+          "breed": "CHIHUAHUA SH",
+          "count": 1489
+        },
+        {
+          "breed": "MALTESE",
+          "count": 1303
+        },
+        {
+          "breed": "SIBERIAN HUSKY",
+          "count": 1266
+        }
+      ],
+      "top_cat_breeds_latest": [
+        {
+          "breed": "DOMESTIC SH",
+          "count": 15464
+        },
+        {
+          "breed": "DOMESTIC MH",
+          "count": 1431
+        },
+        {
+          "breed": "DOMESTIC LH",
+          "count": 1352
+        },
+        {
+          "breed": "ABYSSINIAN",
+          "count": 1054
+        },
+        {
+          "breed": "SIAMESE",
+          "count": 396
+        },
+        {
+          "breed": "MAINE COON",
+          "count": 224
+        },
+        {
+          "breed": "RAGDOLL",
+          "count": 222
+        },
+        {
+          "breed": "PERSIAN",
+          "count": 207
+        }
+      ],
+      "top_pet_fsas_latest": [
+        {
+          "fsa": "M5V",
+          "total": 1831,
+          "dogs": 1258,
+          "cats": 573,
+          "dog_pct": 68.7
+        },
+        {
+          "fsa": "M5A",
+          "total": 1742,
+          "dogs": 1184,
+          "cats": 558,
+          "dog_pct": 68.0
+        },
+        {
+          "fsa": "M6P",
+          "total": 1631,
+          "dogs": 1080,
+          "cats": 551,
+          "dog_pct": 66.2
+        },
+        {
+          "fsa": "M4L",
+          "total": 1586,
+          "dogs": 1248,
+          "cats": 338,
+          "dog_pct": 78.7
+        },
+        {
+          "fsa": "M4C",
+          "total": 1547,
+          "dogs": 1015,
+          "cats": 532,
+          "dog_pct": 65.6
+        },
+        {
+          "fsa": "M6H",
+          "total": 1527,
+          "dogs": 941,
+          "cats": 586,
+          "dog_pct": 61.6
+        },
+        {
+          "fsa": "M2N",
+          "total": 1499,
+          "dogs": 962,
+          "cats": 537,
+          "dog_pct": 64.2
+        },
+        {
+          "fsa": "M6K",
+          "total": 1484,
+          "dogs": 894,
+          "cats": 590,
+          "dog_pct": 60.2
+        }
+      ],
+      "most_dog_heavy_fsas": [
+        {
+          "fsa": "M4N",
+          "total": 656,
+          "dogs": 552,
+          "cats": 104,
+          "dog_pct": 84.1
+        },
+        {
+          "fsa": "M2L",
+          "total": 301,
+          "dogs": 252,
+          "cats": 49,
+          "dog_pct": 83.7
+        },
+        {
+          "fsa": "M5M",
+          "total": 987,
+          "dogs": 812,
+          "cats": 175,
+          "dog_pct": 82.3
+        },
+        {
+          "fsa": "M3B",
+          "total": 303,
+          "dogs": 247,
+          "cats": 56,
+          "dog_pct": 81.5
+        },
+        {
+          "fsa": "M5N",
+          "total": 522,
+          "dogs": 424,
+          "cats": 98,
+          "dog_pct": 81.2
+        }
+      ],
+      "most_cat_heavy_fsas": [
+        {
+          "fsa": "M5G",
+          "total": 225,
+          "dogs": 104,
+          "cats": 121,
+          "cat_pct": 53.8
+        },
+        {
+          "fsa": "M3N",
+          "total": 466,
+          "dogs": 230,
+          "cats": 236,
+          "cat_pct": 50.6
+        },
+        {
+          "fsa": "M1J",
+          "total": 556,
+          "dogs": 301,
+          "cats": 255,
+          "cat_pct": 45.9
+        },
+        {
+          "fsa": "M5B",
+          "total": 465,
+          "dogs": 253,
+          "cats": 212,
+          "cat_pct": 45.6
+        },
+        {
+          "fsa": "M3J",
+          "total": 404,
+          "dogs": 222,
+          "cats": 182,
+          "cat_pct": 45.0
+        }
+      ],
+      "data_traps": [
+        "Only LICENSED pets appear \u2014 cat licensing compliance in Toronto is historically far lower than dog licensing, so the ~3:1 dog-to-cat ratio reflects licensing behavior rather than true pet ownership.",
+        "Breed strings are truncated/abbreviated legacy codes (e.g., 'GOLDEN RETR', 'LABRADOR RETR', 'GERM SHEPHERD'), and 74 dogs in 2026 are generic mix/cross/other labels.",
+        "196 rows in 2026 have non-Toronto ('non-M') or missing FSAs (owners who moved or invalid postal codes).",
+        "File contains multi-year stacked annual snapshots (2023\u20132026); summing across years double-counts renewed pets."
+      ],
+      "surprising_findings": [
+        "Toronto has 68,874 licensed pets in 2026: 47,274 dogs (68.6%) vs 21,600 cats (31.4%).",
+        "Top 3 licensed dog breeds in 2026: #1 LABRADOR RETR (4,221), #2 GOLDEN RETR (3,639), and a surprise #3 AIREDALE TERR (2,572) ahead of German Shepherd (2,143).",
+        "Postal-code pet divide: M5V (Downtown West/King West/CityPlace) has the most licensed pets overall (1,831), M4N (Lawrence Park) is 84.1% dogs, while M5G (Discovery District/Bay St) is the only downtown FSA where cats outnumber dogs (53.8% cats)."
+      ]
+    },
+    {
+      "slug": "licensed-dog-and-cat-names",
+      "title": "Licensed Dog and Cat Names",
+      "pillar": "Ask the Data",
+      "resource_id": "cad71142-964a-4b2d-a86c-d34b5d2a5369",
+      "resource_name": "Licensed Dog and Cat Names Since 2020.csv",
+      "last_modified": "2026-12-01T15:17:58.266783",
+      "package_last_refreshed": "2026-12-01 15:18:04.487346",
+      "row_count": 2800,
+      "min_date": "2020",
+      "max_date": "2026",
+      "latest_year": 2026,
+      "dogs_top10_latest": [
+        {
+          "rank": 1,
+          "name": "LUNA",
+          "count": 546
+        },
+        {
+          "rank": 2,
+          "name": "CHARLIE",
+          "count": 462
+        },
+        {
+          "rank": 3,
+          "name": "BELLA",
+          "count": 386
+        },
+        {
+          "rank": 4,
+          "name": "MILO",
+          "count": 356
+        },
+        {
+          "rank": 5,
+          "name": "COCO",
+          "count": 322
+        },
+        {
+          "rank": 6,
+          "name": "DAISY",
+          "count": 300
+        },
+        {
+          "rank": 7,
+          "name": "MAX",
+          "count": 286
+        },
+        {
+          "rank": 8,
+          "name": "LUCY",
+          "count": 271
+        },
+        {
+          "rank": 9,
+          "name": "BAILEY",
+          "count": 250
+        },
+        {
+          "rank": 10,
+          "name": "TEDDY",
+          "count": 249
+        }
+      ],
+      "cats_top10_latest": [
+        {
+          "rank": 1,
+          "name": "LUNA",
+          "count": 231
+        },
+        {
+          "rank": 2,
+          "name": "LEO",
+          "count": 117
+        },
+        {
+          "rank": 3,
+          "name": "SIMBA",
+          "count": 98
+        },
+        {
+          "rank": 4,
+          "name": "CHARLIE",
+          "count": 96
+        },
+        {
+          "rank": 5,
+          "name": "MILO",
+          "count": 96
+        },
+        {
+          "rank": 6,
+          "name": "LILY",
+          "count": 91
+        },
+        {
+          "rank": 7,
+          "name": "SHADOW",
+          "count": 88
+        },
+        {
+          "rank": 8,
+          "name": "OREO",
+          "count": 79
+        },
+        {
+          "rank": 9,
+          "name": "LUCY",
+          "count": 78
+        },
+        {
+          "rank": 10,
+          "name": "BELLA",
+          "count": 76
+        }
+      ],
+      "shared_dog_cat_top10": [
+        "BELLA",
+        "CHARLIE",
+        "LUCY",
+        "LUNA",
+        "MILO"
+      ],
+      "yearly_champions": {
+        "2020": {
+          "dogs_top3": [
+            {
+              "rank": 1,
+              "name": "CHARLIE",
+              "count": 553
+            },
+            {
+              "rank": 2,
+              "name": "LUNA",
+              "count": 413
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 411
+            }
+          ],
+          "cats_top3": [
+            {
+              "rank": 1,
+              "name": "CHARLIE",
+              "count": 123
+            },
+            {
+              "rank": 2,
+              "name": "LUNA",
+              "count": 122
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 96
+            }
+          ]
+        },
+        "2021": {
+          "dogs_top3": [
+            {
+              "rank": 1,
+              "name": "CHARLIE",
+              "count": 595
+            },
+            {
+              "rank": 2,
+              "name": "LUNA",
+              "count": 479
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 462
+            }
+          ],
+          "cats_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 150
+            },
+            {
+              "rank": 2,
+              "name": "CHARLIE",
+              "count": 124
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 101
+            }
+          ]
+        },
+        "2022": {
+          "dogs_top3": [
+            {
+              "rank": 1,
+              "name": "CHARLIE",
+              "count": 551
+            },
+            {
+              "rank": 2,
+              "name": "LUNA",
+              "count": 490
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 402
+            }
+          ],
+          "cats_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 144
+            },
+            {
+              "rank": 2,
+              "name": "CHARLIE",
+              "count": 114
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 83
+            }
+          ]
+        },
+        "2023": {
+          "dogs_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 508
+            },
+            {
+              "rank": 2,
+              "name": "CHARLIE",
+              "count": 494
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 377
+            }
+          ],
+          "cats_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 157
+            },
+            {
+              "rank": 2,
+              "name": "CHARLIE",
+              "count": 99
+            },
+            {
+              "rank": 3,
+              "name": "SHADOW",
+              "count": 98
+            }
+          ]
+        },
+        "2024": {
+          "dogs_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 518
+            },
+            {
+              "rank": 2,
+              "name": "CHARLIE",
+              "count": 488
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 391
+            }
+          ],
+          "cats_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 157
+            },
+            {
+              "rank": 2,
+              "name": "CHARLIE",
+              "count": 91
+            },
+            {
+              "rank": 3,
+              "name": "LEO",
+              "count": 87
+            }
+          ]
+        },
+        "2025": {
+          "dogs_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 549
+            },
+            {
+              "rank": 2,
+              "name": "CHARLIE",
+              "count": 491
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 386
+            }
+          ],
+          "cats_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 200
+            },
+            {
+              "rank": 2,
+              "name": "LEO",
+              "count": 106
+            },
+            {
+              "rank": 3,
+              "name": "CHARLIE",
+              "count": 95
+            }
+          ]
+        },
+        "2026": {
+          "dogs_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 546
+            },
+            {
+              "rank": 2,
+              "name": "CHARLIE",
+              "count": 462
+            },
+            {
+              "rank": 3,
+              "name": "BELLA",
+              "count": 386
+            }
+          ],
+          "cats_top3": [
+            {
+              "rank": 1,
+              "name": "LUNA",
+              "count": 231
+            },
+            {
+              "rank": 2,
+              "name": "LEO",
+              "count": 117
+            },
+            {
+              "rank": 3,
+              "name": "SIMBA",
+              "count": 98
+            }
+          ]
+        }
+      },
+      "dog_movers_2020_to_latest": {
+        "risers": [
+          {
+            "name": "HAZEL",
+            "y2020": 50,
+            "y2026": 110,
+            "change": 60,
+            "pct": 120.0
+          },
+          {
+            "name": "ARCHIE",
+            "y2020": 99,
+            "y2026": 185,
+            "change": 86,
+            "pct": 86.9
+          },
+          {
+            "name": "SKYE",
+            "y2020": 44,
+            "y2026": 81,
+            "change": 37,
+            "pct": 84.1
+          },
+          {
+            "name": "APOLLO",
+            "y2020": 35,
+            "y2026": 64,
+            "change": 29,
+            "pct": 82.9
+          },
+          {
+            "name": "BOWIE",
+            "y2020": 46,
+            "y2026": 84,
+            "change": 38,
+            "pct": 82.6
+          }
+        ],
+        "fallers": [
+          {
+            "name": "JAKE",
+            "y2020": 104,
+            "y2026": 44,
+            "change": -60,
+            "pct": -57.7
+          },
+          {
+            "name": "PRINCESS",
+            "y2020": 75,
+            "y2026": 41,
+            "change": -34,
+            "pct": -45.3
+          },
+          {
+            "name": "DEXTER",
+            "y2020": 121,
+            "y2026": 67,
+            "change": -54,
+            "pct": -44.6
+          },
+          {
+            "name": "SAM",
+            "y2020": 95,
+            "y2026": 55,
+            "change": -40,
+            "pct": -42.1
+          },
+          {
+            "name": "JACKSON",
+            "y2020": 91,
+            "y2026": 53,
+            "change": -38,
+            "pct": -41.8
+          }
+        ]
+      },
+      "cat_movers_2020_to_latest": {
+        "risers": [
+          {
+            "name": "LOKI",
+            "y2020": 27,
+            "y2026": 59,
+            "change": 32,
+            "pct": 118.5
+          },
+          {
+            "name": "BLUE",
+            "y2020": 16,
+            "y2026": 32,
+            "change": 16,
+            "pct": 100.0
+          },
+          {
+            "name": "ASH",
+            "y2020": 12,
+            "y2026": 24,
+            "change": 12,
+            "pct": 100.0
+          },
+          {
+            "name": "LUNA",
+            "y2020": 122,
+            "y2026": 231,
+            "change": 109,
+            "pct": 89.3
+          },
+          {
+            "name": "KIWI",
+            "y2020": 15,
+            "y2026": 28,
+            "change": 13,
+            "pct": 86.7
+          }
+        ],
+        "fallers": [
+          {
+            "name": "MOLLY",
+            "y2020": 73,
+            "y2026": 39,
+            "change": -34,
+            "pct": -46.6
+          },
+          {
+            "name": "MONTY",
+            "y2020": 26,
+            "y2026": 14,
+            "change": -12,
+            "pct": -46.2
+          },
+          {
+            "name": "HENRY",
+            "y2020": 29,
+            "y2026": 16,
+            "change": -13,
+            "pct": -44.8
+          },
+          {
+            "name": "SAMMY",
+            "y2020": 33,
+            "y2026": 19,
+            "change": -14,
+            "pct": -42.4
+          },
+          {
+            "name": "ROCKY",
+            "y2020": 27,
+            "y2026": 16,
+            "change": -11,
+            "pct": -40.7
+          }
+        ]
+      },
+      "rows_per_year_animal": {
+        "2020_CAT": 200,
+        "2020_DOG": 200,
+        "2021_CAT": 200,
+        "2021_DOG": 200,
+        "2022_CAT": 200,
+        "2022_DOG": 200,
+        "2023_CAT": 200,
+        "2023_DOG": 200,
+        "2024_CAT": 200,
+        "2024_DOG": 200,
+        "2025_CAT": 200,
+        "2025_DOG": 200,
+        "2026_CAT": 200,
+        "2026_DOG": 200
+      },
+      "data_traps": [
+        "The 'Since 2020' table only publishes ranked top names per year/species (not the long tail of rare/funny 1-off names), so you cannot count unique rare names from this resource.",
+        "Spelling variants (e.g., 'MILO' vs 'MYLO', 'BELLA' vs 'BELA') are not merged.",
+        "Counts represent active licensed pets in each year (2020\u20132026), so a dog licensed for 5 years is counted in all 5 years."
+      ],
+      "surprising_findings": [
+        "LUNA sweeps #1 for BOTH Toronto dogs (546) AND cats (231) in 2026.",
+        "Half of the top 10 names are shared across both species: BELLA, CHARLIE, LUCY, LUNA, MILO.",
+        "Dog top 3 in 2026: #1 LUNA (546), #2 CHARLIE (462), #3 BELLA (386). Cat top 3: #1 LUNA (231), #2 LEO (117), #3 SIMBA (98).",
+        "Fastest-rising names since 2020: 'HAZEL' jumped +120.0% for dogs (50 to 110), and 'LOKI' surged +118.5% for cats (27 to 59)."
+      ]
+    },
+    {
+      "slug": "street-tree-data",
+      "title": "Street Tree Data",
+      "pillar": "Your Block",
+      "resource_id": "118ffec0-92f6-4f12-9158-b9df2e16395a",
+      "resource_name": "Current Street Tree Data.csv",
+      "last_modified": "2026-12-08T19:08:50.514293",
+      "package_last_refreshed": "2026-12-08 20:32:56.245266",
+      "row_count": 663411,
+      "min_date": "Current snapshot (as of 2026-12-08)",
+      "max_date": "2026-12-08",
+      "unique_species": 359,
+      "maple_total": 178175,
+      "maple_pct": 26.9,
+      "norway_maple_count": 89862,
+      "norway_maple_pct": 13.5,
+      "ash_count": 10690,
+      "median_dbh_cm": 15.0,
+      "top_species": [
+        {
+          "species": "Maple, Norway",
+          "count": 60920,
+          "pct": 9.18
+        },
+        {
+          "species": "Honey locust",
+          "count": 27114,
+          "pct": 4.09
+        },
+        {
+          "species": "Oak, red",
+          "count": 24011,
+          "pct": 3.62
+        },
+        {
+          "species": "Linden, littleleaf",
+          "count": 20635,
+          "pct": 3.11
+        },
+        {
+          "species": "Maple, silver",
+          "count": 18990,
+          "pct": 2.86
+        },
+        {
+          "species": "Kentucky coffeetree",
+          "count": 18068,
+          "pct": 2.72
+        },
+        {
+          "species": "Lilac, Japanese",
+          "count": 17802,
+          "pct": 2.68
+        },
+        {
+          "species": "Hackberry",
+          "count": 16766,
+          "pct": 2.53
+        },
+        {
+          "species": "Ginkgo",
+          "count": 16719,
+          "pct": 2.52
+        },
+        {
+          "species": "Honey locust Skyline",
+          "count": 16155,
+          "pct": 2.44
+        },
+        {
+          "species": "Maple, Freeman Autumn Blaze",
+          "count": 15548,
+          "pct": 2.34
+        },
+        {
+          "species": "Spruce, Colorado blue",
+          "count": 14684,
+          "pct": 2.21
+        }
+      ],
+      "top_wards_by_trees": [
+        {
+          "ward": "02",
+          "trees": 43456,
+          "median_dbh_cm": 18.0
+        },
+        {
+          "ward": "03",
+          "trees": 40381,
+          "median_dbh_cm": 17.0
+        },
+        {
+          "ward": "15",
+          "trees": 37593,
+          "median_dbh_cm": 23.0
+        },
+        {
+          "ward": "01",
+          "trees": 34221,
+          "median_dbh_cm": 10.0
+        },
+        {
+          "ward": "08",
+          "trees": 32168,
+          "median_dbh_cm": 18.0
+        }
+      ],
+      "bottom_wards_by_trees": [
+        {
+          "ward": "13",
+          "trees": 8653,
+          "median_dbh_cm": 17.0
+        },
+        {
+          "ward": "10",
+          "trees": 15234,
+          "median_dbh_cm": 16.0
+        },
+        {
+          "ward": "09",
+          "trees": 19657,
+          "median_dbh_cm": 15.0
+        },
+        {
+          "ward": "16",
+          "trees": 19981,
+          "median_dbh_cm": 15.0
+        },
+        {
+          "ward": "14",
+          "trees": 21168,
+          "median_dbh_cm": 17.0
+        }
+      ],
+      "growing_environments": {
+        "Turf": 621531,
+        "Natural Area": 17361,
+        "Tree Pit": 16675,
+        "MISSING": 5439,
+        "Tree Container": 1710,
+        "Planting Bed": 556,
+        "Gravel": 74,
+        "Mulched Bed": 43
+      },
+      "giant_trees_under_200cm": [
+        {
+          "SPECIES_COMMON_NAME": "Basswood, American",
+          "DBH": 200.0,
+          "ADDRESS_STREET_NAME": "HUMBERT ST  FORMER TORONTO",
+          "WARD_CLEAN": "10"
+        },
+        {
+          "SPECIES_COMMON_NAME": "Willow, weeping",
+          "DBH": 200.0,
+          "ADDRESS_STREET_NAME": "DEER PEN RD  FORMER TORONTO",
+          "WARD_CLEAN": "04"
+        },
+        {
+          "SPECIES_COMMON_NAME": "Willow",
+          "DBH": 200.0,
+          "ADDRESS_STREET_NAME": "ALBION RD  ETOBICOKE",
+          "WARD_CLEAN": "07"
+        },
+        {
+          "SPECIES_COMMON_NAME": "Willow",
+          "DBH": 200.0,
+          "ADDRESS_STREET_NAME": "BAYVIEW AVE  FORMER TORONTO",
+          "WARD_CLEAN": "10"
+        },
+        {
+          "SPECIES_COMMON_NAME": "Willow",
+          "DBH": 200.0,
+          "ADDRESS_STREET_NAME": "ARCOT BLVD  ETOBICOKE",
+          "WARD_CLEAN": "01"
+        }
+      ],
+      "data_traps": [
+        "Street trees ONLY \u2014 excludes park trees, ravines, and private-yard trees (which make up the majority of Toronto's ~11.5M total urban forest).",
+        "0 rows have DBH = 0, 3,856 have missing DBH, and 81 have DBH > 200 cm (max 100000 cm \u2014 likely data-entry/mm typos), so giant-tree rankings must filter implausible DBH.",
+        "Ward tree counts reflect ward land area and suburban street mileage as much as canopy richness; downtown wards have far fewer street trees per ward.",
+        "No planting date column in the CSV, so you cannot compute exact tree age without estimating from DBH + species."
+      ],
+      "surprising_findings": [
+        "Toronto manages 663,411 street trees across 359 distinct species, with a median trunk diameter (DBH) of 15.0 cm.",
+        "More than 1 in 4 street trees is a Maple (178,175, 26.9%), and 89,862 (13.5%) are Norway Maples (an invasive European species planted heavily mid-century).",
+        "Top 3 individual species: #1 Maple, Norway (60,920, 9.18%), #2 Honey locust (27,114, 4.09%), #3 Oak, red (24,011, 3.62%). Only 10,690 Ash trees remain post-Emerald Ash Borer.",
+        "5x ward gap: Ward 02 (Etobicoke Centre) has 43,456 street trees vs Ward 13 (Toronto Centre) with just 8,653."
+      ]
+    },
+    {
+      "slug": "toronto-beaches-water-quality",
+      "title": "Toronto Beaches Water Quality",
+      "pillar": "Your Block",
+      "resource_id": "fa96223e-ccf8-4c0a-817b-6f5039311287",
+      "resource_name": "toronto-beaches-water-quality - 4326.csv",
+      "last_modified": "2026-09-24T21:07:31.074748",
+      "package_last_refreshed": "2026-09-24 21:07:37.842082",
+      "row_count": 102534,
+      "valid_ecoli_rows": 98991,
+      "missing_ecoli_rows": 3543,
+      "missing_ecoli_pct": 3.5,
+      "min_date": "2007-06-03",
+      "max_date": "2026-09-16",
+      "beach_rankings_2026": [
+        {
+          "beach": "Gibraltar Point Beach",
+          "days_sampled": 110,
+          "advisory_days_ge100": 3,
+          "safe_pct": 97.3,
+          "median_geomean": 13.5,
+          "max_geomean": 216.1
+        },
+        {
+          "beach": "Hanlan's Point Beach",
+          "days_sampled": 110,
+          "advisory_days_ge100": 5,
+          "safe_pct": 95.5,
+          "median_geomean": 10.0,
+          "max_geomean": 741.0
+        },
+        {
+          "beach": "Woodbine Beaches",
+          "days_sampled": 110,
+          "advisory_days_ge100": 10,
+          "safe_pct": 90.9,
+          "median_geomean": 15.2,
+          "max_geomean": 1000.0
+        },
+        {
+          "beach": "Cherry Beach",
+          "days_sampled": 110,
+          "advisory_days_ge100": 11,
+          "safe_pct": 90.0,
+          "median_geomean": 13.8,
+          "max_geomean": 944.1
+        },
+        {
+          "beach": "Kew Balmy Beach",
+          "days_sampled": 110,
+          "advisory_days_ge100": 13,
+          "safe_pct": 88.2,
+          "median_geomean": 14.7,
+          "max_geomean": 1000.0
+        },
+        {
+          "beach": "Bluffer's Beach Park",
+          "days_sampled": 110,
+          "advisory_days_ge100": 13,
+          "safe_pct": 88.2,
+          "median_geomean": 14.3,
+          "max_geomean": 1000.0
+        },
+        {
+          "beach": "Centre Island Beach",
+          "days_sampled": 110,
+          "advisory_days_ge100": 14,
+          "safe_pct": 87.3,
+          "median_geomean": 26.2,
+          "max_geomean": 1000.0
+        },
+        {
+          "beach": "Ward's Island Beach",
+          "days_sampled": 110,
+          "advisory_days_ge100": 18,
+          "safe_pct": 83.6,
+          "median_geomean": 12.8,
+          "max_geomean": 1000.0
+        },
+        {
+          "beach": "Sunnyside Beach",
+          "days_sampled": 110,
+          "advisory_days_ge100": 33,
+          "safe_pct": 70.0,
+          "median_geomean": 56.5,
+          "max_geomean": 1000.0
+        },
+        {
+          "beach": "Marie Curtis Park East Beach",
+          "days_sampled": 105,
+          "advisory_days_ge100": 35,
+          "safe_pct": 66.7,
+          "median_geomean": 38.2,
+          "max_geomean": 1000.0
+        }
+      ],
+      "yearly_safe_pct_2019_2026": {
+        "2019": {
+          "beach_days": 1027,
+          "advisory_days": 118,
+          "safe_pct": 88.5
+        },
+        "2020": {
+          "beach_days": 769,
+          "advisory_days": 108,
+          "safe_pct": 86.0
+        },
+        "2021": {
+          "beach_days": 991,
+          "advisory_days": 146,
+          "safe_pct": 85.3
+        },
+        "2022": {
+          "beach_days": 1044,
+          "advisory_days": 130,
+          "safe_pct": 87.5
+        },
+        "2023": {
+          "beach_days": 1057,
+          "advisory_days": 157,
+          "safe_pct": 85.1
+        },
+        "2024": {
+          "beach_days": 1056,
+          "advisory_days": 172,
+          "safe_pct": 83.7
+        },
+        "2025": {
+          "beach_days": 1053,
+          "advisory_days": 158,
+          "safe_pct": 85.0
+        },
+        "2026": {
+          "beach_days": 1095,
+          "advisory_days": 155,
+          "safe_pct": 85.8
+        }
+      },
+      "worst_single_sample_2026": {
+        "beach": "Sunnyside Beach",
+        "date": "2026-06-18",
+        "site": "60W",
+        "ecoli": 1000.0
+      },
+      "data_traps": [
+        "3,543 of 102,534 rows (3.5%) have blank/null eColi values (weather/lab/non-sampling days); must drop nulls before averaging.",
+        "Each beach has multiple sampling buoys (siteName) per day; Toronto Public Health issues swim advisories using the daily GEOMETRIC mean (>=100 E. coli CFU/100mL), not raw arithmetic mean or single buoy spikes.",
+        "Sampling runs only during swim season (roughly June\u2013September); 2026 data ends 2026-09-16."
+      ],
+      "surprising_findings": [
+        "In summer 2026, Island beaches dominated cleanliness: #1 Gibraltar Point Beach was safe to swim 97.3% of sampled days (only 3 advisory days), followed by #2 Hanlan's Point Beach (95.5%, 5 advisory days).",
+        "West-end breakwater/mouth beaches lagged sharply: Marie Curtis Park East Beach was safe only 66.7% of days (35 advisory days) and Sunnyside Beach hit 70.0% (33 advisory days).",
+        "Overall Toronto beach safe-swim rate in 2026 was 85.8% (155 advisory beach-days out of 1095).",
+        "Single highest E. coli reading in 2026: 1,000 CFU/100mL at Sunnyside Beach on 2026-06-18 (10x the 100 CFU advisory threshold)."
+      ]
+    },
+    {
+      "slug": "marriage-licence-statistics",
+      "title": "Marriage Licence Statistics",
+      "pillar": "Ask the Data",
+      "resource_id": "61cb68b6-2085-4d7f-a044-7da8ea935b18",
+      "resource_name": "Marriage Licence Statistics.csv",
+      "last_modified": "2026-12-01T07:26:03.737279",
+      "package_last_refreshed": "2026-12-01 07:26:06.050881",
+      "row_count": 596,
+      "min_date": "2011-01",
+      "max_date": "2026-10",
+      "by_year": {
+        "2011": 15644,
+        "2012": 15497,
+        "2013": 14375,
+        "2014": 14892,
+        "2015": 15513,
+        "2016": 15756,
+        "2017": 15884,
+        "2018": 16330,
+        "2019": 16225,
+        "2020": 9743,
+        "2021": 11758,
+        "2022": 15223,
+        "2023": 16036,
+        "2024": 16791,
+        "2025": 16766,
+        "2026": 14503
+      },
+      "by_civic_centre_2025_2026": {
+        "TO": 22002,
+        "NY": 9267
+      },
+      "monthly_avg_excluding_2020_2021": {
+        "1": 261,
+        "2": 269,
+        "3": 390,
+        "4": 456,
+        "5": 566,
+        "6": 621,
+        "7": 683,
+        "8": 663,
+        "9": 460,
+        "10": 349,
+        "11": 269,
+        "12": 245
+      },
+      "peak_month_all_time": {
+        "period": "2025-07",
+        "licences": 2317
+      },
+      "lowest_month_all_time": {
+        "period": "2020-04",
+        "licences": 47
+      },
+      "ytd_2026_vs_2025_same_months": {
+        "months_count": 10,
+        "ytd_2026": 14503,
+        "ytd_2025_same_months": 15160,
+        "pct_change": -4.3
+      },
+      "data_traps": [
+        "Counts marriage LICENCES ISSUED by Toronto civic centres (TO=City Hall, NY=North York, SC=Scarborough, ET=Etobicoke), not ceremonies performed \u2014 licences are valid 90 days anywhere in Ontario.",
+        "Civic centre codes ('TO', 'NY', 'SC', 'ET') reflect where couples picked up the licence, not where they live or marry; City Hall ('TO') dominates because of appointment capacity and downtown location.",
+        "2020\u20132021 show severe COVID-19 closure troughs (e.g., April 2020) followed by a 2022\u20132023 backlog boom; seasonal averages must exclude 2020\u20132021."
+      ],
+      "surprising_findings": [
+        "July 2025 (2025-07) set an ALL-TIME monthly record since 2011 with 2,317 marriage licences issued in a single month (vs the April 2020 lockdown trough of just 47).",
+        "Clear wedding-season wave: July averages 683 licences per month, nearly 2.8x December (245) and January (261).",
+        "Through October 2026 (10 months), Toronto issued 14,503 licences, down -4.3% from the same 10 months of 2025 (15,160).",
+        "Toronto City Hall ('TO') issued 22,002 licences in 2025-2026 vs North York ('NY') at 9,267 (70.4% at City Hall alone; Etobicoke and Scarborough counters no longer appear in 2025-2026)."
+      ]
+    },
+    {
+      "slug": "short-term-rentals-registration",
+      "title": "Short Term Rentals Registration",
+      "pillar": "Your Block",
+      "resource_id": "9c235257-b09f-441e-bcad-1495607f9a82",
+      "resource_name": "short-term-rental-registrations-data.csv",
+      "last_modified": "2026-12-11T15:00:13.795160",
+      "package_last_refreshed": "2026-12-11 15:00:16.359161",
+      "row_count": 8558,
+      "min_date": "Active registry snapshot (2026-12-11)",
+      "max_date": "2026-12-11",
+      "by_registration_year_prefix": {
+        "2020": 345,
+        "2021": 250,
+        "2022": 660,
+        "2023": 908,
+        "2024": 1193,
+        "2025": 1433,
+        "2026": 3769
+      },
+      "top_wards": [
+        {
+          "ward": "Spadina-Fort York",
+          "registrations": 2600,
+          "pct": 30.4
+        },
+        {
+          "ward": "Toronto Centre",
+          "registrations": 936,
+          "pct": 10.9
+        },
+        {
+          "ward": "University-Rosedale",
+          "registrations": 806,
+          "pct": 9.4
+        },
+        {
+          "ward": "Davenport",
+          "registrations": 569,
+          "pct": 6.6
+        },
+        {
+          "ward": "Parkdale-High Park",
+          "registrations": 405,
+          "pct": 4.7
+        },
+        {
+          "ward": "Toronto-Danforth",
+          "registrations": 395,
+          "pct": 4.6
+        },
+        {
+          "ward": "Etobicoke-Lakeshore",
+          "registrations": 360,
+          "pct": 4.2
+        },
+        {
+          "ward": "Beaches-East York",
+          "registrations": 318,
+          "pct": 3.7
+        },
+        {
+          "ward": "Willowdale",
+          "registrations": 280,
+          "pct": 3.3
+        },
+        {
+          "ward": "Toronto-St. Paul's",
+          "registrations": 227,
+          "pct": 2.7
+        }
+      ],
+      "bottom_wards": [
+        {
+          "ward": "Scarborough-Rouge Park",
+          "registrations": 84,
+          "pct": 1.0
+        },
+        {
+          "ward": "Humber River-Black Creek",
+          "registrations": 74,
+          "pct": 0.9
+        },
+        {
+          "ward": "Scarborough-Guildwood",
+          "registrations": 72,
+          "pct": 0.8
+        },
+        {
+          "ward": "Don Valley East",
+          "registrations": 72,
+          "pct": 0.8
+        },
+        {
+          "ward": "Scarborough North",
+          "registrations": 66,
+          "pct": 0.8
+        }
+      ],
+      "top3_wards_share_pct": 50.7,
+      "by_property_type": [
+        {
+          "property_type": "Condominium",
+          "count": 3578,
+          "pct": 41.8
+        },
+        {
+          "property_type": "Single/Semi-detached House",
+          "count": 3279,
+          "pct": 38.3
+        },
+        {
+          "property_type": "Apartment",
+          "count": 675,
+          "pct": 7.9
+        },
+        {
+          "property_type": "Townhouse/ Row House",
+          "count": 580,
+          "pct": 6.8
+        },
+        {
+          "property_type": "Duplex/Triplex/Fourplex",
+          "count": 445,
+          "pct": 5.2
+        },
+        {
+          "property_type": "Single-family detached",
+          "count": 1,
+          "pct": 0.0
+        }
+      ],
+      "top_fsas": [
+        {
+          "fsa": "M5V",
+          "count": 1577,
+          "pct": 18.4
+        },
+        {
+          "fsa": "M5J",
+          "count": 549,
+          "pct": 6.4
+        },
+        {
+          "fsa": "M5B",
+          "count": 388,
+          "pct": 4.5
+        },
+        {
+          "fsa": "M6J",
+          "count": 334,
+          "pct": 3.9
+        },
+        {
+          "fsa": "M6K",
+          "count": 319,
+          "pct": 3.7
+        },
+        {
+          "fsa": "M5R",
+          "count": 281,
+          "pct": 3.3
+        },
+        {
+          "fsa": "M6H",
+          "count": 231,
+          "pct": 2.7
+        },
+        {
+          "fsa": "M5S",
+          "count": 229,
+          "pct": 2.7
+        },
+        {
+          "fsa": "M5A",
+          "count": 229,
+          "pct": 2.7
+        },
+        {
+          "fsa": "M6G",
+          "count": 200,
+          "pct": 2.3
+        }
+      ],
+      "top_single_addresses": [
+        {
+          "address": "251 JARVIS ST",
+          "registered_units": 288
+        },
+        {
+          "address": "300 FRONT ST W",
+          "registered_units": 257
+        },
+        {
+          "address": "21 ICEBOAT TER",
+          "registered_units": 208
+        },
+        {
+          "address": "14 YORK ST",
+          "registered_units": 194
+        },
+        {
+          "address": "101 PETER ST",
+          "registered_units": 168
+        },
+        {
+          "address": "151 DAN LECKIE WAY",
+          "registered_units": 151
+        },
+        {
+          "address": "12 YORK ST",
+          "registered_units": 143
+        },
+        {
+          "address": "155 YORKVILLE AVE",
+          "registered_units": 139
+        },
+        {
+          "address": "832 BAY ST",
+          "registered_units": 88
+        },
+        {
+          "address": "65 BREMNER BLVD",
+          "registered_units": 80
+        }
+      ],
+      "data_traps": [
+        "Only REGISTERED short-term rentals appear \u2014 unregistered/illegal listings on Airbnb/Vrbo are absent, so this is the legal floor, not total STR supply.",
+        "Current snapshot only (no listing-level nightly price, occupancy, or revenue); registration year can only be inferred from the STR-YYMM prefix. Duplicate reg numbers: 0, missing wards: 0.",
+        "Multiple rows at the same street address (condo towers) represent individual principal-residence units registered by different hosts, not necessarily one commercial operator."
+      ],
+      "surprising_findings": [
+        "Toronto has 8,558 active registered short-term rentals as of Dec 11, 2026, and 44.0% (3,769) carry a 2026 registration prefix (World Cup 2026 / annual renewal surge).",
+        "Hyper-concentrated downtown: just 3 wards (Spadina-Fort York, Toronto Centre, University-Rosedale) hold 50.7% of all legal STRs; Spadina-Fort York alone holds 2,600 (30.4%).",
+        "Single condo towers act like vertical hotels: #1 251 JARVIS ST has 288 registered STR units, #2 300 FRONT ST W has 257, #3 21 ICEBOAT TER has 208.",
+        "Condos lead at 41.8% (3,578), closely followed by Single/Semi-detached Houses at 38.3% (3,279)."
+      ]
+    },
+    {
+      "slug": "building-permits-active-permits",
+      "title": "Building Permits - Active Permits",
+      "pillar": "Your Block",
+      "resource_id": "dfce3b7b-4f17-4a9d-9155-5e390a5ffa97",
+      "resource_name": "building-permits-active-permits.csv",
+      "last_modified": "2026-12-11T10:22:04.559062",
+      "package_last_refreshed": "2026-12-11 10:22:08.675231",
+      "row_count": 185129,
+      "min_date": "1987-04-08",
+      "max_date": "2026-12-09",
+      "status_breakdown": {
+        "Inspection": 110371,
+        "Permit Issued": 35132,
+        "Revision Issued": 19629,
+        "Revocation Pending": 4342,
+        "Examiner's Notice Sent": 2940,
+        "Issuance Pending": 2582,
+        "Under Review ": 2076,
+        "Application On Hold": 1831,
+        "Not Started": 1003,
+        "Work Not Started": 998
+      },
+      "top_permit_types": [
+        {
+          "permit_type": "Small Residential Projects",
+          "count": 41136
+        },
+        {
+          "permit_type": "Plumbing(PS)",
+          "count": 39099
+        },
+        {
+          "permit_type": "Mechanical(MS)",
+          "count": 33366
+        },
+        {
+          "permit_type": "Building Additions/Alterations",
+          "count": 29963
+        },
+        {
+          "permit_type": "Drain and Site Service",
+          "count": 14295
+        },
+        {
+          "permit_type": "New Houses",
+          "count": 10839
+        },
+        {
+          "permit_type": "Fire/Security Upgrade",
+          "count": 5801
+        },
+        {
+          "permit_type": "New Building",
+          "count": 2636
+        },
+        {
+          "permit_type": "Demolition Folder (DM)",
+          "count": 2064
+        },
+        {
+          "permit_type": "Residential Building Permit",
+          "count": 1730
+        }
+      ],
+      "top_work_types": [
+        {
+          "work": "Building Permit Related(PS)",
+          "count": 34221
+        },
+        {
+          "work": "Building Permit Related(MS)",
+          "count": 31093
+        },
+        {
+          "work": "Interior Alterations",
+          "count": 25558
+        },
+        {
+          "work": "Multiple Projects",
+          "count": 19119
+        },
+        {
+          "work": "New Building",
+          "count": 14213
+        },
+        {
+          "work": "Building Permit Related (DR)",
+          "count": 9929
+        },
+        {
+          "work": "Addition(s) ",
+          "count": 5311
+        },
+        {
+          "work": "Other(BA)",
+          "count": 3321
+        },
+        {
+          "work": "Back Water Valve (Sewer only)",
+          "count": 2204
+        },
+        {
+          "work": "Demolition",
+          "count": 2082
+        }
+      ],
+      "top_structure_types": [
+        {
+          "structure": "SFD - Detached",
+          "count": 61501
+        },
+        {
+          "structure": "SFD - Semi-Detached",
+          "count": 13452
+        },
+        {
+          "structure": "Apartment Building",
+          "count": 12503
+        },
+        {
+          "structure": "Office",
+          "count": 12305
+        },
+        {
+          "structure": "SFD - Townhouse",
+          "count": 7867
+        },
+        {
+          "structure": "2 Unit - Detached",
+          "count": 6838
+        },
+        {
+          "structure": "Retail Store",
+          "count": 6452
+        },
+        {
+          "structure": "Multiple Unit Building",
+          "count": 6273
+        }
+      ],
+      "top_fsas": [
+        {
+          "fsa": "",
+          "count": 11964
+        },
+        {
+          "fsa": "M4L",
+          "count": 4004
+        },
+        {
+          "fsa": "M6S",
+          "count": 3701
+        },
+        {
+          "fsa": "M6G",
+          "count": 3689
+        },
+        {
+          "fsa": "M6J",
+          "count": 3594
+        },
+        {
+          "fsa": "M2N",
+          "count": 3539
+        },
+        {
+          "fsa": "M4C",
+          "count": 3442
+        },
+        {
+          "fsa": "M6P",
+          "count": 3439
+        },
+        {
+          "fsa": "M6H",
+          "count": 3426
+        },
+        {
+          "fsa": "M4J",
+          "count": 3337
+        }
+      ],
+      "active_permits_applied_before_2020": 87029,
+      "active_permits_applied_before_2015": 48422,
+      "oldest_active_permit": {
+        "permit_num": "87 251012 BLD",
+        "app_date": "1987-04-08",
+        "type": "Small Residential Projects",
+        "work": "Addition(s) ",
+        "status": "Inspection"
+      },
+      "issued_2025_2026_wait_days": {
+        "count": 42206,
+        "median_days": 32.0,
+        "p90_days": 211.0,
+        "mean_days": 98.5
+      },
+      "dwelling_units_created_raw_sum": 282613,
+      "dwelling_units_created_project_dedup": 278607,
+      "dwelling_units_lost_project_dedup": 2515,
+      "est_const_cost_sum_billions": 142.23,
+      "do_not_disclose_cost_rows": 80683,
+      "data_traps": [
+        "A single building project spawns multiple permit rows (PLB, DRN, HVAC, BLD, etc.): raw sum of DWELLING_UNITS_CREATED is 282,613, vs project-deduplicated max of 278,607 \u2014 naive summing massively double-counts housing supply!",
+        "87,029 'active' permits were applied for BEFORE 2020 (48,422 before 2015, oldest 1987-04-08) \u2014 zombie permits that were never formally closed inflate the active backlog.",
+        "80,683 rows have 'DO NOT UPDATE OR DELETE' / redacted or non-numeric EST_CONST_COST values.",
+        "This file is ACTIVE permits only (in-flight or unclosed); completed/cleared permits live in a separate dataset."
+      ],
+      "surprising_findings": [
+        "Toronto's 'active' building permit file holds 185,129 open permits, of which 87,029 (47.0%) were applied for BEFORE 2020 and 48,422 before 2015!",
+        "The oldest still-active permit in the database (87 251012 BLD) was applied for on 1987-04-08 (nearly 40 years ago) and still sits in 'Inspection' status.",
+        "For 42,206 permits issued in 2025-2026, median wait from application to issuance was 32.0 days, but the 90th percentile waited 211.0 days (7 months).",
+        "Deduplicated by project stem, active permits represent 278,607 proposed dwelling units created vs 2,515 lost (over $142.2B in stated construction cost, even with 80,683 redacted cost rows)."
+      ]
+    },
+    {
+      "slug": "apartment-building-evaluation",
+      "title": "Apartment Building Evaluation",
+      "pillar": "Your Block",
+      "resource_id": "7fa98ab2-7412-43cd-9270-cb44dd75b573",
+      "resource_name": "Apartment Building Evaluations 2023 - current.csv",
+      "last_modified": "2026-12-11T09:35:12.682339",
+      "package_last_refreshed": "2026-12-11 09:35:14.87829",
+      "row_count": 7159,
+      "unique_buildings_rsn": 3611,
+      "total_confirmed_units": 650700,
+      "min_date": "2023-06-05",
+      "max_date": "2026-12-09",
+      "overall_mean_score": 89.2,
+      "overall_median_score": 91.0,
+      "score_buckets": {
+        "under_50_audit_zone": 16,
+        "50_to_69": 130,
+        "70_to_84": 1462,
+        "85_to_100": 5551
+      },
+      "by_property_type": {
+        "PRIVATE": {
+          "buildings": 6036,
+          "units": 516126,
+          "mean_score": 89.1,
+          "median_score": 91.0,
+          "below_60": 37,
+          "above_90": 3476
+        },
+        "SOCIAL HOUSING": {
+          "buildings": 472,
+          "units": 39320,
+          "mean_score": 90.3,
+          "median_score": 92.0,
+          "below_60": 2,
+          "above_90": 293
+        },
+        "TCHC": {
+          "buildings": 651,
+          "units": 95254,
+          "mean_score": 88.8,
+          "median_score": 90.0,
+          "below_60": 2,
+          "above_90": 345
+        }
+      },
+      "highest_scoring_wards": [
+        {
+          "ward": "Don Valley West",
+          "buildings": 340,
+          "mean_score": 91.3
+        },
+        {
+          "ward": "Etobicoke Centre",
+          "buildings": 263,
+          "mean_score": 91.3
+        },
+        {
+          "ward": "Etobicoke-Lakeshore",
+          "buildings": 500,
+          "mean_score": 91.1
+        },
+        {
+          "ward": "Don Valley North",
+          "buildings": 146,
+          "mean_score": 90.7
+        },
+        {
+          "ward": "Don Valley East",
+          "buildings": 318,
+          "mean_score": 90.6
+        }
+      ],
+      "lowest_scoring_wards": [
+        {
+          "ward": "Davenport",
+          "buildings": 187,
+          "mean_score": 83.7
+        },
+        {
+          "ward": "Beaches-East York",
+          "buildings": 402,
+          "mean_score": 86.9
+        },
+        {
+          "ward": "York South-Weston",
+          "buildings": 475,
+          "mean_score": 86.9
+        },
+        {
+          "ward": "University-Rosedale",
+          "buildings": 291,
+          "mean_score": 86.9
+        },
+        {
+          "ward": "Scarborough-Rouge Park",
+          "buildings": 56,
+          "mean_score": 88.1
+        }
+      ],
+      "lowest_rated_inspection_categories": [
+        {
+          "category": "BUILDING EXTERIOR",
+          "avg_score": 2.2,
+          "scale_max": 3,
+          "rated_buildings": 7140
+        },
+        {
+          "category": "INT. HALLWAY - WALLS / CEILING",
+          "avg_score": 2.28,
+          "scale_max": 3,
+          "rated_buildings": 7135
+        },
+        {
+          "category": "STAIRWELL - WALLS AND CEILING",
+          "avg_score": 2.38,
+          "scale_max": 3,
+          "rated_buildings": 7144
+        },
+        {
+          "category": "GARBAGE/COMPACTOR ROOM",
+          "avg_score": 2.53,
+          "scale_max": 3,
+          "rated_buildings": 3177
+        },
+        {
+          "category": "WINDOWS",
+          "avg_score": 2.61,
+          "scale_max": 3,
+          "rated_buildings": 7153
+        },
+        {
+          "category": "LAUNDRY ROOM",
+          "avg_score": 2.62,
+          "scale_max": 3,
+          "rated_buildings": 6813
+        }
+      ],
+      "highest_rated_inspection_categories": [
+        {
+          "category": "GRAFFITI",
+          "avg_score": 2.82,
+          "scale_max": 3,
+          "rated_buildings": 7159
+        },
+        {
+          "category": "INTERCOM",
+          "avg_score": 2.93,
+          "scale_max": 3,
+          "rated_buildings": 7063
+        },
+        {
+          "category": "COMMON AREA PESTS",
+          "avg_score": 2.94,
+          "scale_max": 3,
+          "rated_buildings": 7159
+        },
+        {
+          "category": "ELEVATOR MAINTENANCE",
+          "avg_score": 2.97,
+          "scale_max": 3,
+          "rated_buildings": 4323
+        }
+      ],
+      "by_construction_decade": [
+        {
+          "decade": "1900s",
+          "buildings": 46,
+          "mean_score": 85.2
+        },
+        {
+          "decade": "1910s",
+          "buildings": 112,
+          "mean_score": 83.3
+        },
+        {
+          "decade": "1920s",
+          "buildings": 284,
+          "mean_score": 87.5
+        },
+        {
+          "decade": "1930s",
+          "buildings": 212,
+          "mean_score": 87.3
+        },
+        {
+          "decade": "1940s",
+          "buildings": 193,
+          "mean_score": 87.6
+        },
+        {
+          "decade": "1950s",
+          "buildings": 1845,
+          "mean_score": 88.6
+        },
+        {
+          "decade": "1960s",
+          "buildings": 2413,
+          "mean_score": 89.3
+        },
+        {
+          "decade": "1970s",
+          "buildings": 1038,
+          "mean_score": 89.6
+        },
+        {
+          "decade": "1980s",
+          "buildings": 317,
+          "mean_score": 90.1
+        },
+        {
+          "decade": "1990s",
+          "buildings": 293,
+          "mean_score": 90.6
+        },
+        {
+          "decade": "2000s",
+          "buildings": 105,
+          "mean_score": 91.5
+        },
+        {
+          "decade": "2010s",
+          "buildings": 139,
+          "mean_score": 95.1
+        },
+        {
+          "decade": "2020s",
+          "buildings": 100,
+          "mean_score": 98.0
+        }
+      ],
+      "data_traps": [
+        "RentSafeTO ONLY covers purpose-built rental buildings with 3+ storeys and 10+ units \u2014 condo rentals, duplexes, and basement apartments are completely excluded.",
+        "Scores reflect common-area and paperwork compliance (logs, lobby, stairwells), NOT inside-unit issues like heating, plumbing, or unit-level pests.",
+        "Multiple evaluation cycles can appear per building: 7,159 rows vs 3,611 unique RSNs (3,548 repeat evaluations); 0 rows have null scores.",
+        "Scores are heavily right-skewed (median around 80+), so a '75' is actually below average, not a solid B."
+      ],
+      "surprising_findings": [
+        "Across 3,611 evaluated rental buildings (7,159 inspections covering 650,700 confirmed units since 2023), the median RentSafeTO score is 91.0/100 (mean 89.2).",
+        "Only 16 evaluations scored below 50 (mandatory audit threshold) and 130 scored 50-69, while 5,551 (77.5%) scored 85+.",
+        "Counter-intuitive surprise: Social Housing buildings averaged 90.3 (median 92.0), slightly ABOVE Private landlords (89.1, median 91.0), while TCHC averaged 88.8.",
+        "On the 2023+ 1-to-3 category rubric, buildings scored worst on BUILDING EXTERIOR (2.2/3) and INT. HALLWAY - WALLS / CEILING (2.28/3).",
+        "Ward contrast: Don Valley West (91.3) vs Davenport (83.7)."
+      ]
+    },
+    {
+      "slug": "parking-tickets",
+      "title": "Parking Tickets",
+      "pillar": "Receipts",
+      "resource_id": "0c4aa89c-ec26-45f7-86a1-eee89e9e3fb1",
+      "resource_name": "parking-tickets-2025",
+      "last_modified": "2026-05-13T12:25:56.033077",
+      "package_last_refreshed": "2026-05-13 12:25:56.033077",
+      "row_count": 2051176,
+      "min_date": "2025-01-01",
+      "max_date": "2025-12-31",
+      "total_set_fines_cad": 164705020,
+      "avg_fine_cad": 80.3,
+      "tickets_per_day": 5620.0,
+      "fines_per_day_cad": 451247.0,
+      "top_infractions_by_count": [
+        {
+          "description": "PARK ON PRIVATE PROPERTY",
+          "tickets": 387885,
+          "total_fines_cad": 29091375,
+          "pct": 18.9
+        },
+        {
+          "description": "PARK-SIGNED HWY-PROHIBIT DY/TM",
+          "tickets": 286961,
+          "total_fines_cad": 18652465,
+          "pct": 14.0
+        },
+        {
+          "description": "PARK PROHIBITED TIME NO PERMIT",
+          "tickets": 273337,
+          "total_fines_cad": 12300165,
+          "pct": 13.3
+        },
+        {
+          "description": "PARK MACHINE-REQD FEE NOT PAID",
+          "tickets": 270929,
+          "total_fines_cad": 13546450,
+          "pct": 13.2
+        },
+        {
+          "description": "STOP-SIGNED HWY-PROHIBIT TM/DY",
+          "tickets": 144101,
+          "total_fines_cad": 17292120,
+          "pct": 7.0
+        },
+        {
+          "description": "PARK - LONGER THAN 3 HOURS",
+          "tickets": 139059,
+          "total_fines_cad": 5562360,
+          "pct": 6.8
+        },
+        {
+          "description": "STOP-SIGNED HIGHWAY-RUSH HOUR",
+          "tickets": 75710,
+          "total_fines_cad": 16999710,
+          "pct": 3.7
+        },
+        {
+          "description": "PARKING MACH-NOT USED/NO FEE",
+          "tickets": 63705,
+          "total_fines_cad": 4777875,
+          "pct": 3.1
+        },
+        {
+          "description": "STAND VEH.-PROHIBIT TIME/DAY",
+          "tickets": 61154,
+          "total_fines_cad": 7338480,
+          "pct": 3.0
+        },
+        {
+          "description": "PARK ON MUNICIPAL PROPERTY",
+          "tickets": 47798,
+          "total_fines_cad": 3584850,
+          "pct": 2.3
+        }
+      ],
+      "top_infractions_by_total_fines": [
+        {
+          "description": "PARK ON PRIVATE PROPERTY",
+          "total_fines_cad": 29091375,
+          "tickets": 387885
+        },
+        {
+          "description": "PARK-SIGNED HWY-PROHIBIT DY/TM",
+          "total_fines_cad": 18652465,
+          "tickets": 286961
+        },
+        {
+          "description": "STOP-SIGNED HWY-PROHIBIT TM/DY",
+          "total_fines_cad": 17292120,
+          "tickets": 144101
+        },
+        {
+          "description": "STOP-SIGNED HIGHWAY-RUSH HOUR",
+          "total_fines_cad": 16999710,
+          "tickets": 75710
+        },
+        {
+          "description": "PARK MACHINE-REQD FEE NOT PAID",
+          "total_fines_cad": 13546450,
+          "tickets": 270929
+        },
+        {
+          "description": "PARK PROHIBITED TIME NO PERMIT",
+          "total_fines_cad": 12300165,
+          "tickets": 273337
+        },
+        {
+          "description": "STAND VEH.-PROHIBIT TIME/DAY",
+          "total_fines_cad": 7338480,
+          "tickets": 61154
+        },
+        {
+          "description": "PARK - LONGER THAN 3 HOURS",
+          "total_fines_cad": 5562360,
+          "tickets": 139059
+        }
+      ],
+      "top_locations": [
+        {
+          "address": "4700 KEELE ST",
+          "tickets": 31694
+        },
+        {
+          "address": "2075 BAYVIEW AVE",
+          "tickets": 5160
+        },
+        {
+          "address": "1750 FINCH AVE EAST",
+          "tickets": 4930
+        },
+        {
+          "address": "18 HENDON AVENUE",
+          "tickets": 4558
+        },
+        {
+          "address": "400 MUNSTER AVENUE",
+          "tickets": 4158
+        },
+        {
+          "address": "31 A PARLIAMENT STREET",
+          "tickets": 3837
+        },
+        {
+          "address": "81 BAY ST",
+          "tickets": 3222
+        },
+        {
+          "address": "160 MARINE PARADE DR",
+          "tickets": 2877
+        },
+        {
+          "address": "15 MARINE PARADE DR",
+          "tickets": 2848
+        },
+        {
+          "address": "890 WILLOWDALE AVENUE",
+          "tickets": 2649
+        }
+      ],
+      "peak_hours": [
+        {
+          "hour": "12",
+          "tickets": 157398
+        },
+        {
+          "hour": "11",
+          "tickets": 153776
+        },
+        {
+          "hour": "13",
+          "tickets": 140095
+        },
+        {
+          "hour": "09",
+          "tickets": 134826
+        },
+        {
+          "hour": "10",
+          "tickets": 123741
+        },
+        {
+          "hour": "16",
+          "tickets": 110014
+        },
+        {
+          "hour": "15",
+          "tickets": 104395
+        },
+        {
+          "hour": "14",
+          "tickets": 103711
+        }
+      ],
+      "monthly_tickets": {
+        "202501": 165719,
+        "202502": 138615,
+        "202503": 179429,
+        "202504": 174447,
+        "202505": 181556,
+        "202506": 168956,
+        "202507": 162878,
+        "202508": 163124,
+        "202509": 181879,
+        "202510": 187403,
+        "202511": 176469,
+        "202512": 170700
+      },
+      "top_provinces": [
+        {
+          "province": "ON",
+          "tickets": 1968056,
+          "pct": 95.95
+        },
+        {
+          "province": "QC",
+          "tickets": 30784,
+          "pct": 1.5
+        },
+        {
+          "province": "AZ",
+          "tickets": 9502,
+          "pct": 0.46
+        },
+        {
+          "province": "AB",
+          "tickets": 5433,
+          "pct": 0.26
+        },
+        {
+          "province": "NY",
+          "tickets": 5391,
+          "pct": 0.26
+        },
+        {
+          "province": "BC",
+          "tickets": 4185,
+          "pct": 0.2
+        },
+        {
+          "province": "NS",
+          "tickets": 3087,
+          "pct": 0.15
+        },
+        {
+          "province": "PQ",
+          "tickets": 2179,
+          "pct": 0.11
+        }
+      ],
+      "data_traps": [
+        "SET_FINE_AMOUNT is the ISSUED face value, NOT actual net revenue collected \u2014 disputed, cancelled, reduced, and unpaid tickets are not deducted here.",
+        "Top single addresses (e.g., 2075 Bayview Ave = Sunnybrook Hospital, 4001 Leslie St = North York General, or large private-property campuses) often represent huge multi-lot properties tagged under one civic address, not a single curb spot.",
+        "CSV has a leading blank line before the header; 62 rows have $0 fine and 1 rows have missing/invalid infraction time.",
+        "Annual release cadence: 2025 is the latest complete year (2026 will publish in spring 2027)."
+      ],
+      "surprising_findings": [
+        "Toronto issued 2,051,176 parking tickets in 2025 \u2014 5,620 tickets EVERY DAY \u2014 totaling $164,705,020 in set fines ($451,247/day, avg $80.3).",
+        "#1 infraction is 'PARK ON PRIVATE PROPERTY' (387,885 tickets, 18.9%, $29,091,375 in fines), ahead of 'PARK-SIGNED HWY-PROHIBIT DY/TM' (286,961 tickets, 14.0%).",
+        "#1 single ticketed address in the entire city is 4700 KEELE ST (York University campus) with 31,694 tickets in 2025 (87/day!), 6x higher than #2 2075 BAYVIEW AVE (5,160).",
+        "Peak enforcement hits right at lunchtime: 12 PM (157,398) and 11 AM (153,776). Out-of-province plates: Quebec leads with 30,784 tickets, followed by Arizona (9,502 \u2014 U-Haul rental trucks!)."
+      ]
+    },
+    {
+      "slug": "lobbyist-registry",
+      "title": "Lobbyist Registry",
+      "pillar": "Receipts",
+      "resource_id": "94c1fe59-7247-4b92-b213-950f71e04aff",
+      "resource_name": "Lobbyist Registry Activity",
+      "last_modified": "2026-12-11T19:28:28",
+      "package_last_refreshed": "2026-12-11 19:28:28",
+      "row_count": 142800,
+      "subject_matter_registrations_total": 14716,
+      "active_subject_matters": 2153,
+      "closed_subject_matters": 12563,
+      "min_date": "2000-02-14",
+      "max_date": "2026-12-11",
+      "communications_by_year_recent": {
+        "2019": 9325,
+        "2020": 8270,
+        "2021": 9292,
+        "2022": 6218,
+        "2023": 8782,
+        "2024": 9607,
+        "2025": 6975,
+        "2026": 5200
+      },
+      "communications_2025": 6975,
+      "communications_2026": 5200,
+      "lobbyist_types": {
+        "Consultant": 7323,
+        "In-house": 7311,
+        "Voluntary": 82
+      },
+      "revolving_door_prev_public_office_holders": {
+        "yes_registrations": 171,
+        "total_registrations_with_flag": 14716,
+        "pct_yes": 1.2
+      },
+      "top_subjects_all_registrations": [
+        {
+          "subject": "Planning and Development Application, Zoning By-law",
+          "registrations": 2402
+        },
+        {
+          "subject": "Technology",
+          "registrations": 1606
+        },
+        {
+          "subject": "Planning and Development Application, Site Plan",
+          "registrations": 1264
+        },
+        {
+          "subject": "Economic Development",
+          "registrations": 1209
+        },
+        {
+          "subject": "Procurement",
+          "registrations": 1181
+        },
+        {
+          "subject": "Planning and Development",
+          "registrations": 1141
+        },
+        {
+          "subject": "Planning and Development, Combined Application",
+          "registrations": 1019
+        },
+        {
+          "subject": "Planning and Development Application",
+          "registrations": 877
+        },
+        {
+          "subject": "Planning and Development Application, Official Plan",
+          "registrations": 773
+        },
+        {
+          "subject": "Environment",
+          "registrations": 673
+        },
+        {
+          "subject": "Planning and Development, Planning Policy / Study",
+          "registrations": 672
+        },
+        {
+          "subject": "Transit / TTC",
+          "registrations": 660
+        }
+      ],
+      "communication_methods": [
+        {
+          "method": "E-mail",
+          "count": 54193
+        },
+        {
+          "method": "Meeting",
+          "count": 47127
+        },
+        {
+          "method": "Telephone",
+          "count": 11529
+        },
+        {
+          "method": "Telephone;E-mail",
+          "count": 3267
+        },
+        {
+          "method": "Written",
+          "count": 3080
+        },
+        {
+          "method": "Written;E-mail",
+          "count": 1726
+        },
+        {
+          "method": "Meeting;E-mail",
+          "count": 1652
+        },
+        {
+          "method": "MeetingsArranged;E-mail",
+          "count": 890
+        }
+      ],
+      "top_lobbied_officials_2025_2026": [
+        {
+          "official": "Dianne Saxe (Councillor)",
+          "logged_communications": 195
+        },
+        {
+          "official": "Lily Cheng (Councillor)",
+          "logged_communications": 191
+        },
+        {
+          "official": "Josh Matlow (Councillor)",
+          "logged_communications": 149
+        },
+        {
+          "official": "Amber Morley (Councillor)",
+          "logged_communications": 133
+        },
+        {
+          "official": "Nick Mantas (Councillor)",
+          "logged_communications": 131
+        },
+        {
+          "official": "Ausma Malik (Councillor)",
+          "logged_communications": 122
+        },
+        {
+          "official": "Chris Moise (Councillor)",
+          "logged_communications": 120
+        },
+        {
+          "official": "Olivia Chow (Mayor)",
+          "logged_communications": 119
+        },
+        {
+          "official": "Mike Colle (Councillor)",
+          "logged_communications": 116
+        },
+        {
+          "official": "Adam Chaleff (Mayor Olivia Chow)",
+          "logged_communications": 111
+        },
+        {
+          "official": "Stephen Holyday (Councillor)",
+          "logged_communications": 111
+        },
+        {
+          "official": "Parthi Kandavel (Councillor)",
+          "logged_communications": 109
+        }
+      ],
+      "top_lobbying_orgs_2025_2026": [],
+      "data_traps": [
+        "XML contains nested Subject Matter registrations (SM) AND individual Communication events \u2014 counting <SM> rows vs <Communication> entries yields completely different numbers.",
+        "A single mass email to all 25 Councillors + Mayor can generate 26 separate PublicOfficeHolder communication entries, inflating raw contact counts for elected officials.",
+        "SubjectMatter is semicolon-delimited multi-tag text (e.g., 'Development;Planning;Zoning'), so summing across subjects exceeds total registrations.",
+        "PreviousPublicOfficeHolder counts registrations (a single former official lobbying on 10 files counts 10 times), not unique individuals."
+      ],
+      "surprising_findings": [
+        "The registry tracks 14,716 subject-matter files (2,153 active) and 142,800 logged lobbying communications (6,975 in 2025; 5,200 YTD in 2026).",
+        "Zoning & real estate dominate City Hall lobbying: #1 subject is 'Planning and Development Application, Zoning By-law' (2,402 files), #2 'Technology' (1,606), #3 'Planning and Development Application, Site Plan' (1,264).",
+        "Most-contacted officials in 2025-2026: #1 Dianne Saxe (Councillor) (195), #2 Lily Cheng (Councillor) (191), #3 Josh Matlow (Councillor) (149).",
+        "How lobbyists reach City Hall: E-mail (54,193) edges out Meeting (47,127), with Telephone a distant third (11,529). Only 1.2% (171) flag a former public office holder."
+      ]
+    },
+    {
+      "slug": "pcard-expenditures",
+      "title": "PCard Expenditures",
+      "pillar": "Receipts",
+      "resource_id": "24b9c441-e6e6-4f81-aea0-315f613c1e6e",
+      "resource_name": "PCard Expenses.csv",
+      "last_modified": "2026-11-24T18:13:05.824443",
+      "package_last_refreshed": "2026-11-24 18:13:17.362251",
+      "row_count": 866457,
+      "min_date": "2010-02-24",
+      "max_date": "2026-07-31",
+      "all_time_total_spend_cad": 254714805.24,
+      "by_year_recent": {
+        "2019": {
+          "transactions": 61307,
+          "spend_cad": 17887246.85
+        },
+        "2020": {
+          "transactions": 45792,
+          "spend_cad": 16496691.44
+        },
+        "2021": {
+          "transactions": 43063,
+          "spend_cad": 15255674.93
+        },
+        "2022": {
+          "transactions": 61307,
+          "spend_cad": 20311799.33
+        },
+        "2023": {
+          "transactions": 72220,
+          "spend_cad": 24217449.45
+        },
+        "2024": {
+          "transactions": 75758,
+          "spend_cad": 25069082.98
+        },
+        "2025": {
+          "transactions": 81116,
+          "spend_cad": 28587561.42
+        },
+        "2026": {
+          "transactions": 52012,
+          "spend_cad": 17947199.92
+        }
+      },
+      "top_divisions_2025_2026": [
+        {
+          "division": "PARKS AND RECREATION",
+          "spend_cad": 14742675.65,
+          "transactions": 53246
+        },
+        {
+          "division": "TORONTO WATER",
+          "spend_cad": 5776007.48,
+          "transactions": 12211
+        },
+        {
+          "division": "SENIORS SERVICES & LONG-TERM CARE",
+          "spend_cad": 3082302.49,
+          "transactions": 11289
+        },
+        {
+          "division": "ECONOMIC DEVELOPMENT & CULTURE",
+          "spend_cad": 2386897.52,
+          "transactions": 6690
+        },
+        {
+          "division": "FLEET SERVICES",
+          "spend_cad": 2257109.17,
+          "transactions": 707
+        },
+        {
+          "division": "CORPORATE REAL ESTATE MGT",
+          "spend_cad": 2083557.98,
+          "transactions": 5491
+        },
+        {
+          "division": "TORONTO SHELTER & SUPPORT SERVICES",
+          "spend_cad": 2052827.83,
+          "transactions": 4391
+        },
+        {
+          "division": "PARKS, FORESTRY & RECREATION",
+          "spend_cad": 1918783.48,
+          "transactions": 8628
+        },
+        {
+          "division": "TORONTO PARAMEDIC SERVICES",
+          "spend_cad": 1821739.47,
+          "transactions": 3028
+        },
+        {
+          "division": "PUBLIC HEALTH",
+          "spend_cad": 1567794.39,
+          "transactions": 3130
+        }
+      ],
+      "top_merchants_by_spend_2025_2026": [
+        {
+          "merchant": "ULINE",
+          "spend_cad": 1665893.57,
+          "transactions": 1591
+        },
+        {
+          "merchant": "MTO TSD SO TORONTO-TRI",
+          "spend_cad": 1167140.8,
+          "transactions": 204
+        },
+        {
+          "merchant": "MTO TSD SO TO DANFORTH",
+          "spend_cad": 801237.85,
+          "transactions": 165
+        },
+        {
+          "merchant": "CHARTERED PROFESSIONAL",
+          "spend_cad": 366330.22,
+          "transactions": 386
+        },
+        {
+          "merchant": "FUNDSCRIP",
+          "spend_cad": 322909.23,
+          "transactions": 25
+        },
+        {
+          "merchant": "SQ  AQUA CONTROLS INC.",
+          "spend_cad": 311210.52,
+          "transactions": 114
+        },
+        {
+          "merchant": "WHITECAPSUPPLYCANADA#2",
+          "spend_cad": 291996.28,
+          "transactions": 880
+        },
+        {
+          "merchant": "THE HOME DEPOT #7013",
+          "spend_cad": 285850.47,
+          "transactions": 1084
+        },
+        {
+          "merchant": "THE HOME DEPOT #7078",
+          "spend_cad": 255086.98,
+          "transactions": 1258
+        },
+        {
+          "merchant": "MTO TSD SO CONCORD",
+          "spend_cad": 232776.25,
+          "transactions": 64
+        }
+      ],
+      "top_merchants_by_tx_count_2025_2026": [
+        {
+          "merchant": "ONLAND(S)",
+          "transactions": 4660,
+          "spend_cad": 122736.58
+        },
+        {
+          "merchant": "ULINE",
+          "transactions": 1591,
+          "spend_cad": 1665893.57
+        },
+        {
+          "merchant": "THE HOME DEPOT #7078",
+          "transactions": 1258,
+          "spend_cad": 255086.98
+        },
+        {
+          "merchant": "THE HOME DEPOT #7013",
+          "transactions": 1084,
+          "spend_cad": 285850.47
+        },
+        {
+          "merchant": "THE HOME DEPOT #7012",
+          "transactions": 882,
+          "spend_cad": 216967.17
+        },
+        {
+          "merchant": "WHITECAPSUPPLYCANADA#2",
+          "transactions": 880,
+          "spend_cad": 291996.28
+        },
+        {
+          "merchant": "THE HOME DEPOT #7080",
+          "transactions": 863,
+          "spend_cad": 196317.96
+        },
+        {
+          "merchant": "WALMART.CA",
+          "transactions": 852,
+          "spend_cad": 141116.77
+        },
+        {
+          "merchant": "THE HOME DEPOT #7011",
+          "transactions": 837,
+          "spend_cad": 185007.45
+        },
+        {
+          "merchant": "CANADIAN TIRE #654",
+          "transactions": 807,
+          "spend_cad": 145197.83
+        }
+      ],
+      "top_merchant_types_2025_2026": [
+        {
+          "merchant_type": "Government Services - Not Elsewhere Clas",
+          "spend_cad": 2697869.22
+        },
+        {
+          "merchant_type": "Home Supply Warehouse",
+          "spend_cad": 2408001.63
+        },
+        {
+          "merchant_type": "Industrial Supplies Not Elsewhere Classi",
+          "spend_cad": 2337873.0
+        },
+        {
+          "merchant_type": "Hardware Stores",
+          "spend_cad": 2022241.17
+        },
+        {
+          "merchant_type": "Computer Network/Information Services",
+          "spend_cad": 1988055.0
+        },
+        {
+          "merchant_type": "Direct Marketing - Catalog Merchants",
+          "spend_cad": 1672897.4
+        },
+        {
+          "merchant_type": "Business Services - Not Elsewhere Classi",
+          "spend_cad": 1498189.38
+        },
+        {
+          "merchant_type": "Grocery Stores, Supermarkets",
+          "spend_cad": 1232315.31
+        },
+        {
+          "merchant_type": "Organizations, Membership - Not Elsewher",
+          "spend_cad": 992986.0
+        },
+        {
+          "merchant_type": "Wholesale Clubs",
+          "spend_cad": 836143.6
+        }
+      ],
+      "largest_single_tx_2025_2026": {
+        "amt": 55562.1,
+        "date": "2026-03-31",
+        "division": "REVENUE SERVICES",
+        "merchant": "TERANET INC.",
+        "merchant_type": "Information Retrieval Services",
+        "purpose": "GEOWARHOUSE LIC. ANNUAL RENEWALS FOR 11 RSD STAFF"
+      },
+      "tx_over_5k_2025_2026": 520,
+      "negative_refund_rows_all_time": 16831,
+      "negative_refund_amt_all_time": -6390594.25,
+      "data_traps": [
+        "Contains 16,831 negative-amount rows (totaling $-6,390,594.25) representing refunds/credits/reversals; keep them for net spend, exclude for transaction-size distributions.",
+        "Merchant names are raw credit-card processor strings (e.g., 'AMZN MKTP CA*...', 'HOME DEPOT #7001', 'HOME DEPOT #7002'), so fragmented franchise locations undercount major retailers unless normalized.",
+        "PCards are for small operational purchases (hardware, supplies, training, fleet parts) \u2014 NOT major capital contracts or salaries, which live in procurement/budget datasets.",
+        "Spans 2010-02-24 through 2026-07-31 (partial 2026 coverage)."
+      ],
+      "surprising_findings": [
+        "City of Toronto staff made 866,457 purchasing-card transactions totalling $254,714,805 from 2010 to Jul 2026 ($28,587,561 in 2025; $17,947,200 Jan-Jul 2026).",
+        "#1 spending division in 2025-2026 is PARKS AND RECREATION ($14,742,676 across 53,246 swipes), 2.5x higher than #2 TORONTO WATER ($5,776,007).",
+        "#1 merchant by spend in 2025-2026 is ULINE ($1,665,894 across 1,591 orders), while #1 by swipe frequency is ONLAND(S) (4,660 land-registry lookups).",
+        "Single largest 2025-2026 PCard swipe: $55,562.10 on 2026-03-31 by REVENUE SERVICES at TERANET INC. (GEOWARHOUSE LIC. ANNUAL RENEWALS FOR 11 RSD STAFF). 520 swipes exceeded $5,000."
+      ]
+    },
+    {
+      "slug": "library-visits",
+      "title": "Library Visits",
+      "pillar": "Ask the Data",
+      "resource_id": "9800b615-d7da-46cf-bb41-d26521e09853",
+      "resource_name": "tpl-visits-annual-by-branch.csv",
+      "last_modified": "2026-11-20T17:23:54.219836",
+      "package_last_refreshed": "2026-11-20 17:23:55.935943",
+      "row_count": 1441,
+      "min_date": "2012",
+      "max_date": "2025",
+      "latest_year": 2025,
+      "latest_year_total": 14210799,
+      "pre_covid_2019_total": 17248761,
+      "covid_2020_total": 5557751,
+      "latest_vs_2019_pct": -17.6,
+      "by_year": {
+        "2012": 18872613,
+        "2013": 18485394,
+        "2014": 18335931,
+        "2015": 18153077,
+        "2016": 18232367,
+        "2017": 17370032,
+        "2018": 17577373,
+        "2019": 17248761,
+        "2020": 5557751,
+        "2021": 4029488,
+        "2022": 9566486,
+        "2023": 12507823,
+        "2024": 13431635,
+        "2025": 14210799
+      },
+      "top_branches_latest_year": [
+        {
+          "code": "TRL",
+          "name": "Toronto Reference Library",
+          "visits": 1135979,
+          "pct_of_system": 8.0
+        },
+        {
+          "code": "CL",
+          "name": "North York Central Library",
+          "visits": 1128794,
+          "pct_of_system": 7.9
+        },
+        {
+          "code": "BRW",
+          "name": "Bridlewood",
+          "visits": 406698,
+          "pct_of_system": 2.9
+        },
+        {
+          "code": "WS",
+          "name": "Woodside Square",
+          "visits": 284566,
+          "pct_of_system": 2.0
+        },
+        {
+          "code": "PK",
+          "name": "Parkdale",
+          "visits": 274293,
+          "pct_of_system": 1.9
+        },
+        {
+          "code": "FV",
+          "name": "Fairview",
+          "visits": 269663,
+          "pct_of_system": 1.9
+        },
+        {
+          "code": "EN",
+          "name": "Ethennonnhawahstihnen' (formely Bayview)",
+          "visits": 268808,
+          "pct_of_system": 1.9
+        },
+        {
+          "code": "AB",
+          "name": "Albion",
+          "visits": 263296,
+          "pct_of_system": 1.9
+        },
+        {
+          "code": "BL",
+          "name": "Bloor/Gladstone",
+          "visits": 261414,
+          "pct_of_system": 1.8
+        },
+        {
+          "code": "ND",
+          "name": "Northern District",
+          "visits": 237205,
+          "pct_of_system": 1.7
+        }
+      ],
+      "unmapped_branch_codes_in_latest": [],
+      "data_traps": [
+        "Latest available annual figure is 2025 (TPL publishes annual branch totals with a ~1-year lag; 2026 will publish in late 2027).",
+        "Unmapped/special branch codes in 2025: [] (e.g., virtual/digital/bookmobile/outreach channels can dwarf physical branches in circulation!).",
+        "Branch renovation closures cause sudden single-branch drops/zeros in specific years \u2014 always check if a branch was closed for renovation before calling it a decline."
+      ],
+      "surprising_findings": [
+        "Toronto Public Library logged 14,210,799 in-person visits in 2025, rebounding 2.6x from the 2020 lockdown trough (5,557,751) yet still -17.6% below 2019 (17,248,761).",
+        "Two flagship branches tie at the top: #1 Toronto Reference Library (1,135,979, 8.0% of system) and #2 North York Central Library (1,128,794, 7.9%), nearly 2.5x ahead of #3 Bridlewood (406,698).",
+        "Combined, Toronto's libraries see ~38,900 in-person visitors per day \u2014 more than a sold-out Rogers Centre game every single day."
+      ]
+    },
+    {
+      "slug": "library-circulation",
+      "title": "Library Circulation",
+      "pillar": "Ask the Data",
+      "resource_id": "d27bb12b-2575-442f-a410-a720e1de09bf",
+      "resource_name": "tpl-circulation-annual-by-branch.csv",
+      "last_modified": "2026-11-20T17:22:48.670242",
+      "package_last_refreshed": "2026-11-20 17:22:50.320043",
+      "row_count": 1562,
+      "min_date": "2012",
+      "max_date": "2025",
+      "latest_year": 2025,
+      "latest_year_total": 31185648,
+      "pre_covid_2019_total": 30662033,
+      "covid_2020_total": 21000916,
+      "latest_vs_2019_pct": 1.7,
+      "by_year": {
+        "2012": 32032036,
+        "2013": 32145021,
+        "2014": 32034795,
+        "2015": 32505963,
+        "2016": 31910577,
+        "2017": 30098890,
+        "2018": 30555570,
+        "2019": 30662033,
+        "2020": 21000916,
+        "2021": 24229094,
+        "2022": 26598932,
+        "2023": 24992899,
+        "2024": 28119194,
+        "2025": 31185648
+      },
+      "top_branches_latest_year": [
+        {
+          "code": "VIR",
+          "name": "Virtual Library",
+          "circulation": 17888424,
+          "pct_of_system": 57.4
+        },
+        {
+          "code": "CL",
+          "name": "North York Central Library",
+          "circulation": 667667,
+          "pct_of_system": 2.1
+        },
+        {
+          "code": "EA",
+          "name": "Eatonville",
+          "circulation": 299879,
+          "pct_of_system": 1.0
+        },
+        {
+          "code": "BF",
+          "name": "Barbara Frum",
+          "circulation": 292770,
+          "pct_of_system": 0.9
+        },
+        {
+          "code": "DM",
+          "name": "Don Mills",
+          "circulation": 289224,
+          "pct_of_system": 0.9
+        },
+        {
+          "code": "ND",
+          "name": "Northern District",
+          "circulation": 286876,
+          "pct_of_system": 0.9
+        },
+        {
+          "code": "AG",
+          "name": "Agincourt",
+          "circulation": 286293,
+          "pct_of_system": 0.9
+        },
+        {
+          "code": "BR",
+          "name": "Brentwood",
+          "circulation": 285062,
+          "pct_of_system": 0.9
+        },
+        {
+          "code": "FV",
+          "name": "Fairview",
+          "circulation": 271458,
+          "pct_of_system": 0.9
+        },
+        {
+          "code": "SWS",
+          "name": "S. Walter Stewart",
+          "circulation": 261243,
+          "pct_of_system": 0.8
+        }
+      ],
+      "unmapped_branch_codes_in_latest": [
+        "TM"
+      ],
+      "data_traps": [
+        "Latest available annual figure is 2025 (TPL publishes annual branch totals with a ~1-year lag; 2026 will publish in late 2027).",
+        "Unmapped/special branch codes in 2025: ['TM'] (e.g., virtual/digital/bookmobile/outreach channels can dwarf physical branches in circulation!).",
+        "Branch renovation closures cause sudden single-branch drops/zeros in specific years \u2014 always check if a branch was closed for renovation before calling it a decline."
+      ],
+      "surprising_findings": [
+        "Even as foot traffic stayed -17.6% below 2019, TPL circulation hit 31,185,648 borrows in 2025 \u2014 UP +1.7% above pre-COVID 2019 (30,662,033)!",
+        "The reason: Virtual Library ('VIR') alone accounts for 17,888,424 borrows (57.4% of the entire city!), 27x larger than the #1 physical branch (North York Central Library: 667,667).",
+        "Top physical circulation branches in 2025: #1 North York Central Library (667,667) and #2 Eatonville (299,879)."
+      ]
+    },
+    {
+      "slug": "dinesafe",
+      "title": "Dinesafe\u2122",
+      "pillar": "Your Block",
+      "resource_id": "af0f5b8a-4b73-4a50-8781-65e949792b40",
+      "resource_name": "Dinesafe.csv",
+      "last_modified": "2026-12-11T08:17:13.482062",
+      "package_last_refreshed": "2026-12-11 08:17:16.364251",
+      "row_count": 131914,
+      "unique_establishments": 20686,
+      "unique_inspections": 88596,
+      "min_date": "2023-11-10",
+      "max_date": "2026-12-10",
+      "inspection_status_counts": {
+        "Pass": 83190,
+        "Conditional Pass": 5319,
+        "Closed": 86,
+        "Temporarily Not Operating": 1
+      },
+      "inspection_status_pct": {
+        "Pass": 93.9,
+        "Conditional Pass": 6.0,
+        "Closed": 0.1,
+        "Temporarily Not Operating": 0.0
+      },
+      "inspection_status_2026": {
+        "Pass": 29518,
+        "Conditional Pass": 2177,
+        "Closed": 36,
+        "Temporarily Not Operating": 1
+      },
+      "infraction_severity_counts": {
+        "NONE/PASS": 54649,
+        "M - Minor": 47681,
+        "S - Significant": 25901,
+        "C - Crucial": 3683
+      },
+      "top_deficiencies_aggregate": [
+        {
+          "deficiency": "5C. Proper maintenance / washing of rooms (including washrooms)",
+          "count": 29899
+        },
+        {
+          "deficiency": "05. MAINTENANCE / SANITATION OF NON-FOOD CONTACT SURFACES / EQUIPMENT",
+          "count": 17804
+        },
+        {
+          "deficiency": "3A. Separate and convenient hand washing sink(s)",
+          "count": 4318
+        },
+        {
+          "deficiency": "ADMINISTRATIVE REQUIREMENTS",
+          "count": 2976
+        },
+        {
+          "deficiency": "03. EMPLOYEE HYGIENE AND HANDWASHING",
+          "count": 2915
+        },
+        {
+          "deficiency": "A. OPERATOR FAIL TO MEET ADMINISTRATIVE REQUIREMENTS OF",
+          "count": 2887
+        },
+        {
+          "deficiency": "04. MAINTENANCE / SANITATION OF FOOD CONTACT SURFACES / UTENSILS / EQUIPMENT",
+          "count": 2803
+        },
+        {
+          "deficiency": "2C. Proper utensils/equipment and/or procedures used to ensure",
+          "count": 2651
+        },
+        {
+          "deficiency": "02. FOOD PROTECTED FROM CONTAMINATION",
+          "count": 2140
+        },
+        {
+          "deficiency": "4C. Provision and proper use of sinks and supplies for manual",
+          "count": 1805
+        }
+      ],
+      "top_infraction_types_aggregate": [
+        {
+          "infraction_type": "FAIL TO ENSURE EQUIPMENT SURFACE SANITIZED AS NECESSARY - SEC. 22",
+          "count": 12078
+        },
+        {
+          "infraction_type": "FOOD PREMISE NOT MAINTAINED WITH CLEAN FLOORS IN FOOD-HANDLING ROOM - SEC. 7(1)(G)  ",
+          "count": 6639
+        },
+        {
+          "infraction_type": "Fail to protect against entry of pests - Sec. 13(1)",
+          "count": 5460
+        },
+        {
+          "infraction_type": "FAIL TO MAINTAIN HANDWASHING STATIONS (LIQUID SOAP AND PAPER TOWELS) - SEC. 7(3)(C)",
+          "count": 5278
+        },
+        {
+          "infraction_type": "FOOD PREMISE NOT MAINTAINED WITH CLEAN FLOORS IN FOOD-HANDLING ROOM - SEC. 7(1)(G)",
+          "count": 3872
+        },
+        {
+          "infraction_type": "FOOD PREMISE NOT MAINTAINED WITH FOOD HANDLING ROOM IN SANITARY CONDITION - SEC. 7(1)(E) ",
+          "count": 3856
+        },
+        {
+          "infraction_type": "Fail to ensure presence of food handler or supervisor during all hours of operation - Sec. 32",
+          "count": 2791
+        },
+        {
+          "infraction_type": "FOOD PREMISE NOT MAINTAINED WITH FOOD HANDLING ROOM IN SANITARY CONDITION - SEC. 7(1)(E)",
+          "count": 2375
+        }
+      ],
+      "fines_summary": {
+        "fined_infraction_rows": 271,
+        "total_fines_cad": 166122.5,
+        "avg_fine_when_fined": 613.0
+      },
+      "data_traps": [
+        "CRITICAL SCHEMA TRAP: 1 row = 1 INFRACTION, not 1 inspection! 131,914 rows collapse to 88,596 unique (estId, inspectionDate) inspections across 20,686 establishments \u2014 naive row-counting massively overstates Conditional Pass / Closed rates!",
+        "Rolling ~2-year active window (not full history): older closed/historical inspections are archived in a separate historical ZIP.",
+        "Editorial rule: aggregate patterns only (pass rates, top infractions, food-premise categories) \u2014 never name-and-shame individual small restaurants."
+      ],
+      "surprising_findings": [
+        "Across 88,596 unique inspections of 20,686 Toronto food establishments (Nov 2023 to Dec 2026), 93.9% earned a Green Pass, 6.0% got a Yellow Conditional Pass, and just 0.1% (86 inspections) got a Red Closure.",
+        "Schema trap exposed: 131,914 raw rows represent individual infractions (not inspections), including 47,681 Minor, 25,901 Significant, and 3,683 Crucial citations.",
+        "#1 aggregate deficiency across the city is '5C. Proper maintenance / washing of rooms (including washrooms)' (29,899 citations), followed by '05. MAINTENANCE / SANITATION OF NON-FOOD CONTACT SURFACES / EQUIPMENT' (17,804).",
+        "Court fines are rare: only 271 infraction rows resulted in a recorded fine, totalling $166,122.50 (avg $613.00)."
+      ]
+    },
+    {
+      "slug": "members-of-toronto-city-council-meeting-attendance",
+      "title": "Members of Toronto City Council - Meeting Attendance",
+      "pillar": "Receipts",
+      "resource_id": "073189ce-951e-4a18-a466-705abf3802d1",
+      "resource_name": "councillors-meeting-attendance-2022-2026.csv",
+      "last_modified": "2026-11-23T20:17:26.015123",
+      "package_last_refreshed": "2026-12-09 18:08:16.662149",
+      "row_count": 13530,
+      "unique_members": 30,
+      "min_date": "2022-11-18",
+      "max_date": "2026-11-10",
+      "overall_attendance_pct": 89.8,
+      "city_council_only_attendance_pct": 92.5,
+      "by_session_type": {
+        "Afternoon": {
+          "sessions": 5353,
+          "rate_pct": 89.1
+        },
+        "Afternoon (Closed)": {
+          "sessions": 650,
+          "rate_pct": 83.7
+        },
+        "Evening": {
+          "sessions": 1067,
+          "rate_pct": 87.1
+        },
+        "Evening (Closed)": {
+          "sessions": 63,
+          "rate_pct": 76.2
+        },
+        "Morning": {
+          "sessions": 5887,
+          "rate_pct": 91.9
+        },
+        "Morning (Closed)": {
+          "sessions": 510,
+          "rate_pct": 87.3
+        }
+      },
+      "highest_attendance_members_50plus_sessions": [
+        {
+          "member": "Stephen Holyday",
+          "sessions": 407,
+          "present": 406,
+          "rate_pct": 99.8
+        },
+        {
+          "member": "Frances Nunziata",
+          "sessions": 490,
+          "present": 481,
+          "rate_pct": 98.2
+        },
+        {
+          "member": "Alejandra Bravo",
+          "sessions": 627,
+          "present": 608,
+          "rate_pct": 97.0
+        },
+        {
+          "member": "Gord Perks",
+          "sessions": 678,
+          "present": 655,
+          "rate_pct": 96.6
+        },
+        {
+          "member": "Rachel Chernos Lin",
+          "sessions": 195,
+          "present": 187,
+          "rate_pct": 95.9
+        },
+        {
+          "member": "Amber Morley",
+          "sessions": 553,
+          "present": 525,
+          "rate_pct": 94.9
+        },
+        {
+          "member": "Dianne Saxe",
+          "sessions": 525,
+          "present": 495,
+          "rate_pct": 94.3
+        },
+        {
+          "member": "Olivia Chow",
+          "sessions": 279,
+          "present": 262,
+          "rate_pct": 93.9
+        }
+      ],
+      "lowest_attendance_members_50plus_sessions": [
+        {
+          "member": "Jaye Robinson",
+          "sessions": 141,
+          "present": 106,
+          "rate_pct": 75.2
+        },
+        {
+          "member": "Parthi Kandavel",
+          "sessions": 283,
+          "present": 231,
+          "rate_pct": 81.6
+        },
+        {
+          "member": "Michael Thompson",
+          "sessions": 432,
+          "present": 353,
+          "rate_pct": 81.7
+        },
+        {
+          "member": "Brad Bradford",
+          "sessions": 482,
+          "present": 395,
+          "rate_pct": 82.0
+        },
+        {
+          "member": "Shelley Carroll",
+          "sessions": 521,
+          "present": 428,
+          "rate_pct": 82.1
+        },
+        {
+          "member": "Vincent Crisanti",
+          "sessions": 454,
+          "present": 375,
+          "rate_pct": 82.6
+        },
+        {
+          "member": "Gary Crawford",
+          "sessions": 139,
+          "present": 117,
+          "rate_pct": 84.2
+        },
+        {
+          "member": "Paula Fletcher",
+          "sessions": 772,
+          "present": 658,
+          "rate_pct": 85.2
+        }
+      ],
+      "top_committees": [
+        {
+          "committee": "City Council",
+          "records": 6644,
+          "rate_pct": 92.5
+        },
+        {
+          "committee": "Executive Committee",
+          "records": 657,
+          "rate_pct": 91.0
+        },
+        {
+          "committee": "Civic Appointments Committee",
+          "records": 620,
+          "rate_pct": 88.4
+        },
+        {
+          "committee": "Toronto and East York Community Council",
+          "records": 552,
+          "rate_pct": 87.9
+        },
+        {
+          "committee": "Planning and Housing Committee",
+          "records": 477,
+          "rate_pct": 88.1
+        },
+        {
+          "committee": "Infrastructure and Environment Committee",
+          "records": 427,
+          "rate_pct": 90.6
+        },
+        {
+          "committee": "Toronto Transit Commission",
+          "records": 378,
+          "rate_pct": 86.5
+        },
+        {
+          "committee": "Board of Health",
+          "records": 369,
+          "rate_pct": 87.8
+        }
+      ],
+      "data_traps": [
+        "Attendance is recorded per SESSION (Morning, Afternoon, Evening) \u2014 missing an evening vote or being at a conflicting committee/city business counts as 'N' without distinguishing medical leave, parental leave, or competing official duties.",
+        "Mid-term departures/by-elections and medical leaves (including Councillor Jaye Robinson, who passed away in May 2024 after cancer treatment, plus John Tory's 2023 resignation) create lower rates/unequal session counts \u2014 NEVER frame raw lowest-attendance lists as 'skipping work' without checking medical/bereavement context!",
+        "Being marked 'Present' only requires checking in during that session block, not staying for 100% of votes."
+      ],
+      "surprising_findings": [
+        "Across 13,530 session roll-calls in the 2022-2026 council term (Nov 2022 to Nov 2026), overall attendance was 89.8% (and 92.5% for full City Council sessions).",
+        "Top attendance iron-members (50+ sessions): #1 Stephen Holyday (99.8%, 406 of 407 sessions!), #2 Frances Nunziata (98.2%, 481/490), #3 Alejandra Bravo (97.0%, 608/627).",
+        "Time-of-day drop-off: Morning sessions averaged 91.9% attendance, Afternoon 89.1%, Evening 87.1%, and Closed Evening sessions fell to 76.2%."
+      ]
+    }
+  ],
+  "additional_2026_hidden_gems_discovered": [
+    {
+      "slug": "private-transportation-companies-vehicle-operating-data",
+      "refreshed": "2026-12-10",
+      "note": "Uber/Lyft PTC vehicle operating hours (1.27GB 2026 ZIP) \u2014 huge Getting Around episode potential"
+    },
+    {
+      "slug": "permanent-bicycle-counters",
+      "refreshed": "2026-12-11",
+      "note": "Automated permanent bike lane counters across Toronto"
+    },
+    {
+      "slug": "registry-of-declared-interest",
+      "refreshed": "2026-12-10",
+      "note": "City Councillors' declared conflicts of interest"
+    },
+    {
+      "slug": "development-applications",
+      "refreshed": "2026-12-12",
+      "note": "Daily-updated condo/zoning development pipeline"
+    },
+    {
+      "slug": "bodysafe",
+      "refreshed": "2026-12-12",
+      "note": "Personal service settings (tattoos, barbers, salons) health inspections"
+    },
+    {
+      "slug": "swimsafe",
+      "refreshed": "2026-12-11",
+      "note": "Public pool & spa inspection results"
+    },
+    {
+      "slug": "parks-drinking-fountains",
+      "refreshed": "2026-12-11",
+      "note": "Park drinking water sources & seasonal status"
+    },
+    {
+      "slug": "washroom-facilities",
+      "refreshed": "2026-12-11",
+      "note": "Park washroom winterization & access"
+    },
+    {
+      "slug": "rain-gauge-locations-and-precipitation",
+      "refreshed": "2026-12-11",
+      "note": "City rain gauges (great for pairing with beach water quality & basement flooding)"
+    },
+    {
+      "slug": "municipal-licensing-and-standards-business-licences-and-permits",
+      "refreshed": "2026-12-11",
+      "note": "Every licensed business category in Toronto"
+    }
+  ]
+}

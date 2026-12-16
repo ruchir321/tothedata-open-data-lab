@@ -1,0 +1,111 @@
+name: Refresh Toronto Open Data Lab
+
+on:
+  schedule:
+    # Run monthly on the 6th at 14:00 UTC to refresh live CKAN catalog metadata and STR counts
+    - cron: "0 14 6 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-toronto-lab
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Fetch Toronto CKAN & rebuild toronto-lab.json
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install Python dependencies
+        run: uv sync --frozen --no-dev
+
+      - name: Fetch live Toronto Open Data CKAN feeds and rebuild dashboard JSON
+        run: uv run python scripts/refresh_lab_dashboard.py
+
+      - name: Validate generated JSON payload
+        run: |
+          uv run python -c '
+          import json, math
+          from pathlib import Path
+
+          p = Path("docs/data/toronto-lab.json")
+          raw = p.read_bytes()
+          assert len(raw) < 250_000, f"Payload too large: {len(raw)} bytes"
+          data = json.loads(raw.decode("utf-8"))
+
+          def check(obj, path="root"):
+              if isinstance(obj, float) and not math.isfinite(obj):
+                  raise SystemExit(f"Non-finite value at {path}: {obj}")
+              if isinstance(obj, dict):
+                  for k, v in obj.items():
+                      check(v, f"{path}.{k}")
+              elif isinstance(obj, list):
+                  for i, v in enumerate(obj):
+                      check(v, f"{path}[{i}]")
+
+          check(data)
+          meta = data["meta"]
+          mode = meta["mode"]
+          pkgs = meta["liveCatalogPackages"]
+          str_active = data["ep03_str"]["rowAudit"]["totalActiveRows"]
+          str_towers = len(data["ep03_str"]["top15CondoTowers"])
+          str_ward_sum = sum(w["registrations"] for w in data["ep03_str"]["wards"])
+          assert meta["refreshedAt"].endswith("Z"), "refreshedAt must be UTC ISO ending in Z"
+          assert mode == "live", f"Expected live mode, got {mode}"
+          assert pkgs > 400, f"Unexpected package count: {pkgs}"
+          assert str_active > 1000, f"Unexpected STR count: {str_active}"
+          assert str_towers >= 10, f"Unexpected STR condo tower count: {str_towers}"
+          assert str_ward_sum > 1000, f"Unexpected STR ward total: {str_ward_sum}"
+          print(f"Validated: packages={pkgs} str_active={str_active} towers={str_towers} bytes={len(raw)}")
+          '
+
+      - name: Commit and push if upstream data changed
+        run: |
+          CHANGED=$(uv run python -c '
+          import json, subprocess
+
+          def strip_volatile(doc):
+              doc["meta"].pop("refreshedAt", None)
+              if isinstance(doc.get("ep03_str"), dict):
+                  doc["ep03_str"].pop("refreshedAt", None)
+              return doc
+
+          new_data = strip_volatile(json.loads(open("docs/data/toronto-lab.json", encoding="utf-8").read()))
+
+          try:
+              old_raw = subprocess.check_output(
+                  ["git", "show", "HEAD:docs/data/toronto-lab.json"],
+                  text=True,
+              )
+              old_data = strip_volatile(json.loads(old_raw))
+          except Exception:
+              old_data = None
+
+          print("true" if new_data != old_data else "false")
+          ')
+
+          if [ "$CHANGED" != "true" ]; then
+            echo "No upstream Toronto CKAN data changes detected; skipping commit."
+            git checkout -- docs/data/toronto-lab.json
+            exit 0
+          fi
+
+          PKG_COUNT=$(uv run python -c 'import json; print(json.load(open("docs/data/toronto-lab.json"))["meta"]["liveCatalogPackages"])')
+          STR_ROWS=$(uv run python -c 'import json; print(json.load(open("docs/data/toronto-lab.json"))["ep03_str"]["rowAudit"]["totalActiveRows"])')
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/toronto-lab.json
+          git commit -m "chore(data): refresh Toronto CKAN lab data (${PKG_COUNT} packages, ${STR_ROWS} active STRs)"
+          git push

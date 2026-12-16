@@ -10,3 +10,6 @@ dependencies = [
     "pandas>=2.0",
     "requests>=2.31",
 ]
+
+[tool.uv]
+package = false

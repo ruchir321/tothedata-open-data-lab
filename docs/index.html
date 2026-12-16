@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Reproducible civic data journalism and live Toronto Open Data CKAN dashboard by @TOtheData across 5 verified urban studies.">
+  <title>@TOtheData Open Data Lab | Toronto Civic Data Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1017'/%3E%3Crect x='6' y='16' width='4' height='10' rx='1' fill='%2338bdf8'/%3E%3Crect x='14' y='10' width='4' height='16' rx='1' fill='%234c8dff'/%3E%3Crect x='22' y='6' width='4' height='20' rx='1' fill='%2334d399'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to dashboard content</a>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-eyebrow">
+          <span class="status-dot" id="header-status-dot" aria-hidden="true"></span>
+          <span>@TOtheData</span>
+          <span class="divider" aria-hidden="true">/</span>
+          <span>Open Data Lab</span>
+        </div>
+        <h1>Toronto Civic Data Dashboard</h1>
+        <p class="subtitle">
+          Verified row-level civic investigations from the City of Toronto Open Data CKAN portal, combining live Short-Term Rental &amp; catalog feeds with multi-million-row urban audits.
+        </p>
+      </div>
+
+      <div class="header-controls">
+        <div class="pulse-card" aria-live="polite">
+          <div class="pulse-row">
+            <span class="pulse-badge" id="mode-badge">Loading</span>
+            <span class="mono pulse-time" id="refreshed-at">Syncing CKAN...</span>
+          </div>
+          <p class="pulse-meta" id="source-summary">Fetching live Toronto Open Data telemetry</p>
+        </div>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-pressed="false"
+          aria-label="Switch color theme"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true"></span>
+          <span id="theme-label">Light mode</span>
+        </button>
+      </div>
+    </header>
+
+    <div id="error-banner" class="error-banner" role="alert" hidden></div>
+
+    <main id="main-content">
+      <section class="kpi-section" aria-label="Headline lab metrics">
+        <div class="kpi-grid" id="kpi-grid">
+          <div class="kpi-card skeleton-card"><div class="kpi-label">Loading lab data...</div></div>
+          <div class="kpi-card skeleton-card"><div class="kpi-label">Loading lab data...</div></div>
+          <div class="kpi-card skeleton-card"><div class="kpi-label">Loading lab data...</div></div>
+          <div class="kpi-card skeleton-card"><div class="kpi-label">Loading lab data...</div></div>
+          <div class="kpi-card skeleton-card"><div class="kpi-label">Loading lab data...</div></div>
+          <div class="kpi-card skeleton-card"><div class="kpi-label">Loading lab data...</div></div>
+        </div>
+      </section>
+
+      <nav class="tab-nav" aria-label="Investigation sections">
+        <div class="tablist" role="tablist" aria-label="Toronto Open Data Lab studies">
+          <button
+            type="button"
+            role="tab"
+            id="tab-catalog"
+            class="tab-btn"
+            aria-selected="true"
+            aria-controls="panel-catalog"
+            tabindex="0"
+            data-tab="catalog"
+          >
+            <span class="tab-kicker">00</span>
+            <span class="tab-title">Catalog Overview</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-ep01"
+            class="tab-btn"
+            aria-selected="false"
+            aria-controls="panel-ep01"
+            tabindex="-1"
+            data-tab="ep01"
+          >
+            <span class="tab-kicker">EP 01</span>
+            <span class="tab-title">311 Ward Pulse</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-ttc"
+            class="tab-btn"
+            aria-selected="false"
+            aria-controls="panel-ttc"
+            tabindex="-1"
+            data-tab="ttc"
+          >
+            <span class="tab-kicker">ISSUE 01</span>
+            <span class="tab-title">TTC Heartbeat</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-str"
+            class="tab-btn"
+            aria-selected="false"
+            aria-controls="panel-str"
+            tabindex="-1"
+            data-tab="str"
+          >
+            <span class="tab-kicker">EP 03</span>
+            <span class="tab-title">Vertical Condo Hotels</span>
+            <span class="live-chip" id="str-tab-chip">LIVE</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-permits"
+            class="tab-btn"
+            aria-selected="false"
+            aria-controls="panel-permits"
+            tabindex="-1"
+            data-tab="permits"
+          >
+            <span class="tab-kicker">EP 04</span>
+            <span class="tab-title">1987 Zombie Permits</span>
+          </button>
+        </div>
+      </nav>
+
+      <section
+        id="panel-catalog"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-catalog"
+      ></section>
+
+      <section
+        id="panel-ep01"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-ep01"
+        hidden
+      ></section>
+
+      <section
+        id="panel-ttc"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-ttc"
+        hidden
+      ></section>
+
+      <section
+        id="panel-str"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-str"
+        hidden
+      ></section>
+
+      <section
+        id="panel-permits"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-permits"
+        hidden
+      ></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Data licence &amp; provenance</p>
+          <p class="footer-text" id="footer-licence">
+            Contains information licensed under the
+            <a href="https://open.toronto.ca/open-data-license/" rel="noopener noreferrer" target="_blank">Open Government Licence - Toronto</a>.
+            Source datasets are retrieved from the
+            <a href="https://open.toronto.ca/" rel="noopener noreferrer" target="_blank">City of Toronto Open Data Portal</a>.
+          </p>
+        </div>
+        <div>
+          <p class="footer-title">Editorial independence</p>
+          <p class="footer-text" id="footer-independence">
+            Independent civic data project by @TOtheData. Not affiliated with, endorsed by, or sponsored by the City of Toronto or any City agency.
+          </p>
+        </div>
+        <div>
+          <p class="footer-title">Reproducible pipelines</p>
+          <p class="footer-text">
+            Full Python ETL scripts, SHA-256 verification manifests, and monthly CKAN refresh workflow live in
+            <a href="https://github.com/ruchir321/tothedata-open-data-lab" rel="noopener noreferrer" target="_blank">tothedata-open-data-lab</a>.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="chart-tooltip" class="chart-tooltip" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

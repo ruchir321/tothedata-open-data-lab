@@ -1,0 +1,1141 @@
+{
+  "episode": {
+    "id": "EP04",
+    "slug": "ep04-1987-zombie-permits",
+    "title": "The 1987 Zombie Permit Tower",
+    "pillar": "Receipts",
+    "generated_at_utc": "2026-12-15T21:00:14Z",
+    "pull_date": "2026-12-15"
+  },
+  "attribution": {
+    "licence": "Contains information licensed under the Open Government Licence - Toronto.",
+    "licence_url": "https://open.toronto.ca/open-data-license/",
+    "non_affiliation": "Independent analysis, not affiliated with or endorsed by the City of Toronto."
+  },
+  "sources": {
+    "active_permits": {
+      "dataset_slug": "building-permits-active-permits",
+      "package_id": "108c2bd1-6945-46f6-af92-02f5658ee7f7",
+      "package_last_refreshed": "2026-12-15 10:23:31.083569",
+      "resource_id": "dfce3b7b-4f17-4a9d-9155-5e390a5ffa97",
+      "resource_name": "building-permits-active-permits.csv",
+      "resource_last_modified": "2026-12-15T10:23:26.846128",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/108c2bd1-6945-46f6-af92-02f5658ee7f7/resource/dfce3b7b-4f17-4a9d-9155-5e390a5ffa97/download/building-permits-active-permits.csv",
+      "raw_filename": "data/raw/ep04_zombie_permits/active_permits.csv",
+      "sha256": "0eed3e586e7c0a340de11d352d9db8c3c6728710542d1376fab8bb6b59bc2fb2",
+      "row_count": 184792,
+      "application_date_window": {
+        "min": "1987-04-08",
+        "max": "2026-12-11"
+      },
+      "issued_date_window": {
+        "min": "1987-12-25",
+        "max": "2026-12-11"
+      }
+    },
+    "cleared_permits_since_2017": {
+      "dataset_slug": "building-permits-cleared-permits",
+      "package_id": "9e42a85b-180f-4dc5-b0d7-d46661a6c0ec",
+      "package_last_refreshed": "2026-12-15 11:24:35.174275",
+      "resource_id": "b41c3e9e-4d2d-4b09-a789-9569d8da407c",
+      "resource_name": "Cleared Building Permits since 2017.csv",
+      "resource_last_modified": "2026-12-15T11:24:26.739975",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/9e42a85b-180f-4dc5-b0d7-d46661a6c0ec/resource/b41c3e9e-4d2d-4b09-a789-9569d8da407c/download/cleared-building-permits-since-2017.csv",
+      "raw_filename": "data/raw/ep04_zombie_permits/cleared_permits_since_2017.csv",
+      "sha256": "a4931070c9a08f34f9de84efe95a752e63e30c24592ca7d3cbc6efb2c4632a0d",
+      "row_count": 468052,
+      "application_date_window": {
+        "min": "1979-06-21",
+        "max": "2026-12-10"
+      },
+      "completed_date_window_valid": {
+        "min": "2017-01-01",
+        "max": "2026-12-12"
+      }
+    },
+    "cleared_permits_2000_2016": {
+      "dataset_slug": "building-permits-cleared-permits",
+      "package_id": "9e42a85b-180f-4dc5-b0d7-d46661a6c0ec",
+      "package_last_refreshed": "2026-12-15 11:24:35.174275",
+      "resource_id": "c647bdae-0127-425e-86e6-2d88ff0e2adf",
+      "resource_name": "Cleared Permits 2000 to 2016",
+      "resource_last_modified": "2025-07-08T16:18:22.175020",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/9e42a85b-180f-4dc5-b0d7-d46661a6c0ec/resource/c647bdae-0127-425e-86e6-2d88ff0e2adf/download/export_202507081211.csv",
+      "raw_filename": "data/raw/ep04_zombie_permits/cleared_permits_2000_2016.csv",
+      "sha256": "3abea56690ef095992c3b9be2eecc09c975c81a77ed5109def403ef750ddd5f2",
+      "row_count": 448093,
+      "application_date_window": {
+        "min": "1970-06-19",
+        "max": "2016-12-29"
+      },
+      "completed_date_window": {
+        "min": "2001-01-01",
+        "max": "2016-12-31"
+      }
+    },
+    "ward_names_reference": {
+      "dataset_slug": "ward-profiles-25-ward-model",
+      "package_id": "6678e1a6-d25f-4dff-b2b7-aa8f042bc2eb",
+      "resource_id": "ea4cc466-bd4d-40c6-a616-7abfa9d7398f",
+      "resource_name": "25-WardNames-Numbers",
+      "resource_last_modified": "2024-01-03T16:17:20.250793",
+      "raw_filename": "data/raw/ep04_zombie_permits/25_ward_names_numbers.xlsx",
+      "sha256": "607e50ce67532853e47c1ce793c7310dcd348c7d5fb013e963668994f03f2d5b",
+      "official_wards_loaded": 25
+    }
+  },
+  "headline_metrics": {
+    "active_permits_total": 184792,
+    "cleared_permits_combined_dedup": 916128,
+    "cleared_permits_since_2017": 468052,
+    "cleared_permits_2000_2016": 448093,
+    "total_permit_rows_analyzed": 1100920,
+    "active_pre_2020_count": 86781,
+    "active_pre_2020_pct": 46.96,
+    "active_pre_2015_count": 48293,
+    "active_pre_2015_pct": 26.13,
+    "active_pre_2010_count": 21670,
+    "active_pre_2010_pct": 11.73,
+    "active_pre_2000_count": 1192,
+    "active_pre_2000_pct": 0.65,
+    "active_median_age_years": 6.14,
+    "cleared_closed_median_duration_years": 1.53,
+    "cleared_dormant_count_since_2017": 26337,
+    "cleared_dormant_median_duration_years": 22.07,
+    "wait_2025_2026_issued_active_only_median_days": 32.0,
+    "wait_2025_2026_issued_cleared_only_median_days": 21.0,
+    "wait_2025_2026_issued_combined_median_days": 28.0,
+    "wait_2025_2026_issued_active_only_p90_days": 210.0,
+    "wait_2025_2026_issued_combined_p90_days": 164.0,
+    "active_dwelling_units_created_project_dedup": 278358,
+    "active_dwelling_units_created_pre_2020_proj_dedup": 155065,
+    "active_dwelling_units_created_pre_2020_pct": 55.71,
+    "active_dwelling_units_lost_project_dedup": 2510
+  },
+  "oldest_active_permit_anonymized": {
+    "permit_num": "87 251012 BLD",
+    "revision_num": "00",
+    "application_date": "1987-04-08",
+    "issued_date": "1987-12-25",
+    "age_days": 14496,
+    "age_years": 39.69,
+    "status": "Inspection",
+    "permit_type": "Small Residential Projects",
+    "structure_type": "SFD - Semi-Detached",
+    "work": "Addition(s)",
+    "postal_fsa": "M3A",
+    "ward_number": 16,
+    "ward_name": "Don Valley East",
+    "anonymized_descriptor": "SFD - Semi-Detached - Addition(s) in Ward 16 (Don Valley East), FSA M3A (street address anonymized)"
+  },
+  "oldest_10_active_permits_anonymized": [
+    {
+      "permit_num": "87 251012 BLD",
+      "revision_num": "00",
+      "application_date": "1987-04-08",
+      "issued_date": "1987-12-25",
+      "age_days": 14496,
+      "age_years": 39.69,
+      "status": "Inspection",
+      "permit_type": "Small Residential Projects",
+      "structure_type": "SFD - Semi-Detached",
+      "work": "Addition(s)",
+      "postal_fsa": "M3A",
+      "ward_number": 16,
+      "ward_name": "Don Valley East",
+      "anonymized_descriptor": "SFD - Semi-Detached - Addition(s) in Ward 16 (Don Valley East), FSA M3A (street address anonymized)"
+    },
+    {
+      "permit_num": "89 012287 BLD",
+      "revision_num": "00",
+      "application_date": "1989-01-10",
+      "issued_date": "1989-01-10",
+      "age_days": 13853,
+      "age_years": 37.93,
+      "status": "Permit Issued",
+      "permit_type": "Small Residential Projects",
+      "structure_type": "Unknown",
+      "work": "Unknown",
+      "postal_fsa": "M6R",
+      "ward_number": 4,
+      "ward_name": "Parkdale-High Park",
+      "anonymized_descriptor": "Small Residential Projects - building work in Ward 4 (Parkdale-High Park), FSA M6R (street address anonymized)"
+    },
+    {
+      "permit_num": "89 017264 BLD",
+      "revision_num": "00",
+      "application_date": "1989-04-20",
+      "issued_date": "1989-04-20",
+      "age_days": 13753,
+      "age_years": 37.65,
+      "status": "Inspection",
+      "permit_type": "Small Residential Projects",
+      "structure_type": "Unknown",
+      "work": "Unknown",
+      "postal_fsa": "M4J",
+      "ward_number": 14,
+      "ward_name": "Toronto-Danforth",
+      "anonymized_descriptor": "Small Residential Projects - building work in Ward 14 (Toronto-Danforth), FSA M4J (street address anonymized)"
+    },
+    {
+      "permit_num": "89 017265 PLB",
+      "revision_num": "00",
+      "application_date": "1989-04-20",
+      "issued_date": "1989-04-20",
+      "age_days": 13753,
+      "age_years": 37.65,
+      "status": "Inspection",
+      "permit_type": "Plumbing(PS)",
+      "structure_type": "Unknown",
+      "work": "Unknown",
+      "postal_fsa": "M4J",
+      "ward_number": 14,
+      "ward_name": "Toronto-Danforth",
+      "anonymized_descriptor": "Plumbing(PS) - building work in Ward 14 (Toronto-Danforth), FSA M4J (street address anonymized)"
+    },
+    {
+      "permit_num": "89 251005 BLD",
+      "revision_num": "00",
+      "application_date": "1989-06-15",
+      "issued_date": "1989-12-25",
+      "age_days": 13697,
+      "age_years": 37.5,
+      "status": "Inspection",
+      "permit_type": "Small Residential Projects",
+      "structure_type": "SFD - Detached",
+      "work": "Addition(s)",
+      "postal_fsa": "M5M",
+      "ward_number": 8,
+      "ward_name": "Eglinton-Lawrence",
+      "anonymized_descriptor": "SFD - Detached - Addition(s) in Ward 8 (Eglinton-Lawrence), FSA M5M (street address anonymized)"
+    },
+    {
+      "permit_num": "89 251018 HVA",
+      "revision_num": "00",
+      "application_date": "1989-07-04",
+      "issued_date": "1989-07-25",
+      "age_days": 13678,
+      "age_years": 37.45,
+      "status": "Inspection",
+      "permit_type": "Mechanical(MS)",
+      "structure_type": "SFD - Detached",
+      "work": "HVAC: SFD/Semi/TH",
+      "postal_fsa": "M2N",
+      "ward_number": 18,
+      "ward_name": "Willowdale",
+      "anonymized_descriptor": "SFD - Detached - HVAC: SFD/Semi/TH in Ward 18 (Willowdale), FSA M2N (street address anonymized)"
+    },
+    {
+      "permit_num": "89 251021 PLB",
+      "revision_num": "00",
+      "application_date": "1989-10-06",
+      "issued_date": "1989-10-06",
+      "age_days": 13584,
+      "age_years": 37.19,
+      "status": "Inspection",
+      "permit_type": "Plumbing(PS)",
+      "structure_type": "SFD - Detached",
+      "work": "Building Permit Related(PS)",
+      "postal_fsa": "M2N",
+      "ward_number": 18,
+      "ward_name": "Willowdale",
+      "anonymized_descriptor": "SFD - Detached - Building Permit Related(PS) in Ward 18 (Willowdale), FSA M2N (street address anonymized)"
+    },
+    {
+      "permit_num": "89 026985 BLD",
+      "revision_num": "00",
+      "application_date": "1989-10-26",
+      "issued_date": "1990-07-05",
+      "age_days": 13564,
+      "age_years": 37.14,
+      "status": "Inspection",
+      "permit_type": "Building Additions/Alterations",
+      "structure_type": "Unknown",
+      "work": "Unknown",
+      "postal_fsa": "M6N",
+      "ward_number": 5,
+      "ward_name": "York South-Weston",
+      "anonymized_descriptor": "Building Additions/Alterations - building work in Ward 5 (York South-Weston), FSA M6N (street address anonymized)"
+    },
+    {
+      "permit_num": "89 027575 BLD",
+      "revision_num": "00",
+      "application_date": "1989-11-07",
+      "issued_date": "1990-05-01",
+      "age_days": 13552,
+      "age_years": 37.1,
+      "status": "Inspection",
+      "permit_type": "Building Additions/Alterations",
+      "structure_type": "Unknown",
+      "work": "Unknown",
+      "postal_fsa": "M4M",
+      "ward_number": 14,
+      "ward_name": "Toronto-Danforth",
+      "anonymized_descriptor": "Building Additions/Alterations - building work in Ward 14 (Toronto-Danforth), FSA M4M (street address anonymized)"
+    },
+    {
+      "permit_num": "90 012527 PLB",
+      "revision_num": "00",
+      "application_date": "1990-01-16",
+      "issued_date": "1990-01-17",
+      "age_days": 13482,
+      "age_years": 36.91,
+      "status": "Inspection",
+      "permit_type": "Plumbing(PS)",
+      "structure_type": "Unknown",
+      "work": "Unknown",
+      "postal_fsa": "M4K",
+      "ward_number": 14,
+      "ward_name": "Toronto-Danforth",
+      "anonymized_descriptor": "Plumbing(PS) - building work in Ward 14 (Toronto-Danforth), FSA M4K (street address anonymized)"
+    }
+  ],
+  "survivorship_bias_audit": {
+    "explanation": "Fast, simple building permits finish inspections and exit building-permits-active-permits into building-permits-cleared-permits. Measuring application-to-issuance wait times from the active file alone overstates typical wait times.",
+    "issued_2025_2026_wait_days": {
+      "active_only": {
+        "count": 42174,
+        "median_days": 32.0,
+        "mean_days": 98.5,
+        "p75_days": 73.0,
+        "p90_days": 210.0,
+        "median_years": 0.09,
+        "mean_years": 0.27,
+        "p90_years": 0.57
+      },
+      "cleared_only": {
+        "count": 31331,
+        "median_days": 21.0,
+        "mean_days": 61.5,
+        "p75_days": 46.0,
+        "p90_days": 111.0,
+        "median_years": 0.06,
+        "mean_years": 0.17,
+        "p90_years": 0.3
+      },
+      "combined_active_plus_cleared": {
+        "count": 73505,
+        "median_days": 28.0,
+        "mean_days": 82.7,
+        "p75_days": 60.0,
+        "p90_days": 164.0,
+        "median_years": 0.08,
+        "mean_years": 0.23,
+        "p90_years": 0.45
+      },
+      "active_only_median_bias_days": 4.0,
+      "active_only_median_bias_pct": 14.29,
+      "active_only_p90_bias_days": 46.0,
+      "active_only_p90_bias_pct": 28.05
+    },
+    "applied_2025_2026_issued_wait_days": {
+      "active_only": {
+        "count": 38304,
+        "median_days": 29.0,
+        "mean_days": 50.6,
+        "p75_days": 57.0,
+        "p90_days": 116.0,
+        "median_years": 0.08,
+        "mean_years": 0.14,
+        "p90_years": 0.32
+      },
+      "cleared_only": {
+        "count": 27864,
+        "median_days": 17.0,
+        "mean_days": 29.9,
+        "p75_days": 36.0,
+        "p90_days": 69.0,
+        "median_years": 0.05,
+        "mean_years": 0.08,
+        "p90_years": 0.19
+      },
+      "combined_active_plus_cleared": {
+        "count": 66168,
+        "median_days": 24.0,
+        "mean_days": 41.9,
+        "p75_days": 48.0,
+        "p90_days": 96.0,
+        "median_years": 0.07,
+        "mean_years": 0.11,
+        "p90_years": 0.26
+      }
+    },
+    "active_age_vs_cleared_duration": {
+      "active_all_age_as_of_pull_date": {
+        "count": 184792,
+        "median_days": 2241.0,
+        "mean_days": 2874.7,
+        "p75_days": 4485.0,
+        "p90_days": 6542.0,
+        "median_years": 6.14,
+        "mean_years": 7.87,
+        "p90_years": 17.91
+      },
+      "cleared_since_2017_duration_by_status": {
+        "Closed": {
+          "count": 394985,
+          "median_days": 559.0,
+          "mean_days": 1346.2,
+          "p75_days": 1593.0,
+          "p90_days": 4004.0,
+          "median_years": 1.53,
+          "mean_years": 3.69,
+          "p90_years": 10.96
+        },
+        "Closed - Dormant": {
+          "count": 26337,
+          "median_days": 8062.0,
+          "mean_days": 8206.8,
+          "p75_days": 9342.0,
+          "p90_days": 10333.6,
+          "median_years": 22.07,
+          "mean_years": 22.47,
+          "p90_years": 28.29
+        },
+        "Cancelled": {
+          "count": 44028,
+          "median_days": 241.0,
+          "mean_days": 814.3,
+          "p75_days": 1051.0,
+          "p90_days": 2430.3,
+          "median_years": 0.66,
+          "mean_years": 2.23,
+          "p90_years": 6.65
+        }
+      }
+    },
+    "application_year_cohorts_2015_2026": [
+      {
+        "application_year": 2015,
+        "active_permits": 7709,
+        "cleared_permits": 44476,
+        "total_permits": 52185,
+        "still_open_pct": 14.77,
+        "cleared_closed_count": 41658,
+        "cleared_dormant_count": 0,
+        "cleared_cancelled_count": 2673,
+        "active_only_median_wait_days": 33.0,
+        "cleared_only_median_wait_days": 23.0,
+        "combined_median_wait_days": 25.0,
+        "cleared_median_completion_days": 424.0
+      },
+      {
+        "application_year": 2016,
+        "active_permits": 6829,
+        "cleared_permits": 47778,
+        "total_permits": 54607,
+        "still_open_pct": 12.51,
+        "cleared_closed_count": 44400,
+        "cleared_dormant_count": 0,
+        "cleared_cancelled_count": 3128,
+        "active_only_median_wait_days": 28.0,
+        "cleared_only_median_wait_days": 27.0,
+        "combined_median_wait_days": 27.0,
+        "cleared_median_completion_days": 462.0
+      },
+      {
+        "application_year": 2017,
+        "active_permits": 7413,
+        "cleared_permits": 44343,
+        "total_permits": 51756,
+        "still_open_pct": 14.32,
+        "cleared_closed_count": 40847,
+        "cleared_dormant_count": 1,
+        "cleared_cancelled_count": 3300,
+        "active_only_median_wait_days": 29.0,
+        "cleared_only_median_wait_days": 26.0,
+        "combined_median_wait_days": 27.0,
+        "cleared_median_completion_days": 424.0
+      },
+      {
+        "application_year": 2018,
+        "active_permits": 7826,
+        "cleared_permits": 42842,
+        "total_permits": 50668,
+        "still_open_pct": 15.45,
+        "cleared_closed_count": 39172,
+        "cleared_dormant_count": 5,
+        "cleared_cancelled_count": 3399,
+        "active_only_median_wait_days": 30.0,
+        "cleared_only_median_wait_days": 26.0,
+        "combined_median_wait_days": 27.0,
+        "cleared_median_completion_days": 415.0
+      },
+      {
+        "application_year": 2019,
+        "active_permits": 8711,
+        "cleared_permits": 40493,
+        "total_permits": 49204,
+        "still_open_pct": 17.7,
+        "cleared_closed_count": 37089,
+        "cleared_dormant_count": 1,
+        "cleared_cancelled_count": 3141,
+        "active_only_median_wait_days": 34.0,
+        "cleared_only_median_wait_days": 28.0,
+        "combined_median_wait_days": 29.0,
+        "cleared_median_completion_days": 437.0
+      },
+      {
+        "application_year": 2020,
+        "active_permits": 6952,
+        "cleared_permits": 31734,
+        "total_permits": 38686,
+        "still_open_pct": 17.97,
+        "cleared_closed_count": 29012,
+        "cleared_dormant_count": 0,
+        "cleared_cancelled_count": 2470,
+        "active_only_median_wait_days": 35.0,
+        "cleared_only_median_wait_days": 29.0,
+        "combined_median_wait_days": 30.0,
+        "cleared_median_completion_days": 424.0
+      },
+      {
+        "application_year": 2021,
+        "active_permits": 10154,
+        "cleared_permits": 35149,
+        "total_permits": 45303,
+        "still_open_pct": 22.41,
+        "cleared_closed_count": 31876,
+        "cleared_dormant_count": 0,
+        "cleared_cancelled_count": 2967,
+        "active_only_median_wait_days": 46.0,
+        "cleared_only_median_wait_days": 32.0,
+        "combined_median_wait_days": 34.0,
+        "cleared_median_completion_days": 498.0
+      },
+      {
+        "application_year": 2022,
+        "active_permits": 10141,
+        "cleared_permits": 32723,
+        "total_permits": 42864,
+        "still_open_pct": 23.66,
+        "cleared_closed_count": 29277,
+        "cleared_dormant_count": 0,
+        "cleared_cancelled_count": 3146,
+        "active_only_median_wait_days": 46.0,
+        "cleared_only_median_wait_days": 35.0,
+        "combined_median_wait_days": 37.0,
+        "cleared_median_completion_days": 455.0
+      },
+      {
+        "application_year": 2023,
+        "active_permits": 10930,
+        "cleared_permits": 28992,
+        "total_permits": 39922,
+        "still_open_pct": 27.38,
+        "cleared_closed_count": 24726,
+        "cleared_dormant_count": 0,
+        "cleared_cancelled_count": 3969,
+        "active_only_median_wait_days": 46.0,
+        "cleared_only_median_wait_days": 31.0,
+        "combined_median_wait_days": 34.0,
+        "cleared_median_completion_days": 333.0
+      },
+      {
+        "application_year": 2024,
+        "active_permits": 12984,
+        "cleared_permits": 30268,
+        "total_permits": 43252,
+        "still_open_pct": 30.02,
+        "cleared_closed_count": 24257,
+        "cleared_dormant_count": 0,
+        "cleared_cancelled_count": 5733,
+        "active_only_median_wait_days": 38.0,
+        "cleared_only_median_wait_days": 25.0,
+        "combined_median_wait_days": 29.0,
+        "cleared_median_completion_days": 245.0
+      },
+      {
+        "application_year": 2025,
+        "active_permits": 18152,
+        "cleared_permits": 24956,
+        "total_permits": 43108,
+        "still_open_pct": 42.11,
+        "cleared_closed_count": 19879,
+        "cleared_dormant_count": 0,
+        "cleared_cancelled_count": 4847,
+        "active_only_median_wait_days": 35.0,
+        "cleared_only_median_wait_days": 20.0,
+        "combined_median_wait_days": 27.0,
+        "cleared_median_completion_days": 186.0
+      },
+      {
+        "application_year": 2026,
+        "active_permits": 28698,
+        "cleared_permits": 11043,
+        "total_permits": 39741,
+        "still_open_pct": 72.21,
+        "cleared_closed_count": 7684,
+        "cleared_dormant_count": 0,
+        "cleared_cancelled_count": 3194,
+        "active_only_median_wait_days": 26.0,
+        "cleared_only_median_wait_days": 10.0,
+        "combined_median_wait_days": 22.0,
+        "cleared_median_completion_days": 64.0
+      }
+    ]
+  },
+  "dwelling_unit_deduplication": {
+    "primary_method": "Project-stem deduplication (max DWELLING_UNITS_CREATED per YY NNNNNN stem across trade permits and revisions) removes within-project double-counting while preserving distinct towers/phases on multi-building sites that share one GEO_ID.",
+    "active_permits": {
+      "unique_projects": 96920,
+      "projects_creating_units": 12898,
+      "raw_row_sum_units_created": 282356,
+      "permit_num_dedup_units_created": 280572,
+      "project_stem_dedup_units_created": 278358,
+      "duplicates_removed_by_project_stem": 3998,
+      "address_level_conservative_floor_units_created": 243843,
+      "geoid_nonblank_conservative_floor_units_created": 235760,
+      "blank_geoid_rows": 5390,
+      "raw_row_sum_units_lost": 2512,
+      "permit_num_dedup_units_lost": 2510,
+      "project_stem_dedup_units_lost": 2510,
+      "project_stem_dedup_units_created_pre_2020": 155065,
+      "project_stem_dedup_units_created_2020_plus": 123293,
+      "pre_2020_unit_share_pct": 55.71
+    },
+    "cleared_since_2017_by_status": {
+      "Closed": {
+        "rows": 394986,
+        "unique_projects": 195745,
+        "units_created_raw_sum": 128827,
+        "units_created_project_dedup": 122016,
+        "units_lost_project_dedup": 13251
+      },
+      "Closed - Dormant": {
+        "rows": 26337,
+        "unique_projects": 21750,
+        "units_created_raw_sum": 8960,
+        "units_created_project_dedup": 8813,
+        "units_lost_project_dedup": 53
+      },
+      "Cancelled": {
+        "rows": 44034,
+        "unique_projects": 28442,
+        "units_created_raw_sum": 15837,
+        "units_created_project_dedup": 15517,
+        "units_lost_project_dedup": 1131
+      }
+    }
+  },
+  "active_backlog_breakdown": {
+    "by_application_cohort": [
+      {
+        "cohort": "Pre-2000 (1987-1999)",
+        "active_permits": 1192,
+        "share_pct": 0.65
+      },
+      {
+        "cohort": "2000-2009",
+        "active_permits": 20478,
+        "share_pct": 11.08
+      },
+      {
+        "cohort": "2010-2014",
+        "active_permits": 26623,
+        "share_pct": 14.41
+      },
+      {
+        "cohort": "2015-2019",
+        "active_permits": 38488,
+        "share_pct": 20.83
+      },
+      {
+        "cohort": "2020-2024",
+        "active_permits": 51161,
+        "share_pct": 27.69
+      },
+      {
+        "cohort": "2025-2026",
+        "active_permits": 46850,
+        "share_pct": 25.35
+      }
+    ],
+    "all_active_status_top10": [
+      {
+        "status": "Inspection",
+        "count": 110175,
+        "share_pct": 59.62
+      },
+      {
+        "status": "Permit Issued",
+        "count": 35018,
+        "share_pct": 18.95
+      },
+      {
+        "status": "Revision Issued",
+        "count": 19591,
+        "share_pct": 10.6
+      },
+      {
+        "status": "Revocation Pending",
+        "count": 4333,
+        "share_pct": 2.34
+      },
+      {
+        "status": "Examiner's Notice Sent",
+        "count": 2910,
+        "share_pct": 1.57
+      },
+      {
+        "status": "Issuance Pending",
+        "count": 2586,
+        "share_pct": 1.4
+      },
+      {
+        "status": "Under Review ",
+        "count": 2069,
+        "share_pct": 1.12
+      },
+      {
+        "status": "Application On Hold",
+        "count": 1803,
+        "share_pct": 0.98
+      },
+      {
+        "status": "Not Started",
+        "count": 1060,
+        "share_pct": 0.57
+      },
+      {
+        "status": "Work Not Started",
+        "count": 1008,
+        "share_pct": 0.55
+      }
+    ],
+    "pre_2020_status_top10": [
+      {
+        "status": "Inspection",
+        "count": 62881,
+        "share_pct": 72.46
+      },
+      {
+        "status": "Permit Issued",
+        "count": 10178,
+        "share_pct": 11.73
+      },
+      {
+        "status": "Revision Issued",
+        "count": 8514,
+        "share_pct": 9.81
+      },
+      {
+        "status": "Revocation Pending",
+        "count": 2013,
+        "share_pct": 2.32
+      },
+      {
+        "status": "Application On Hold",
+        "count": 990,
+        "share_pct": 1.14
+      },
+      {
+        "status": "Work Not Started",
+        "count": 572,
+        "share_pct": 0.66
+      },
+      {
+        "status": "Examiner's Notice Sent",
+        "count": 300,
+        "share_pct": 0.35
+      },
+      {
+        "status": "Under Review ",
+        "count": 269,
+        "share_pct": 0.31
+      },
+      {
+        "status": "Pending Cancellation",
+        "count": 215,
+        "share_pct": 0.25
+      },
+      {
+        "status": "Issuance Pending",
+        "count": 196,
+        "share_pct": 0.23
+      }
+    ],
+    "pre_2020_permit_types_top10": [
+      {
+        "permit_type": "Small Residential Projects",
+        "count": 19781,
+        "share_pct": 22.79
+      },
+      {
+        "permit_type": "Plumbing(PS)",
+        "count": 18351,
+        "share_pct": 21.15
+      },
+      {
+        "permit_type": "Building Additions/Alterations",
+        "count": 16283,
+        "share_pct": 18.76
+      },
+      {
+        "permit_type": "Mechanical(MS)",
+        "count": 15144,
+        "share_pct": 17.45
+      },
+      {
+        "permit_type": "New Houses",
+        "count": 4998,
+        "share_pct": 5.76
+      },
+      {
+        "permit_type": "Drain and Site Service",
+        "count": 4595,
+        "share_pct": 5.29
+      },
+      {
+        "permit_type": "Fire/Security Upgrade",
+        "count": 3158,
+        "share_pct": 3.64
+      },
+      {
+        "permit_type": "Residential Building Permit",
+        "count": 1726,
+        "share_pct": 1.99
+      },
+      {
+        "permit_type": "New Building",
+        "count": 1271,
+        "share_pct": 1.46
+      },
+      {
+        "permit_type": "Non-Residential Building Permit",
+        "count": 412,
+        "share_pct": 0.47
+      }
+    ],
+    "pre_2020_structure_types_top10": [
+      {
+        "structure_type": "SFD - Detached",
+        "count": 30971,
+        "share_pct": 35.69
+      },
+      {
+        "structure_type": "SFD - Semi-Detached",
+        "count": 6633,
+        "share_pct": 7.64
+      },
+      {
+        "structure_type": "Office",
+        "count": 6521,
+        "share_pct": 7.51
+      },
+      {
+        "structure_type": "Apartment Building",
+        "count": 5561,
+        "share_pct": 6.41
+      },
+      {
+        "structure_type": "SFD - Townhouse",
+        "count": 4549,
+        "share_pct": 5.24
+      },
+      {
+        "structure_type": "Retail Store",
+        "count": 3894,
+        "share_pct": 4.49
+      },
+      {
+        "structure_type": "Multiple Unit Building",
+        "count": 3304,
+        "share_pct": 3.81
+      },
+      {
+        "structure_type": "Multiple Use/Non Residential",
+        "count": 2100,
+        "share_pct": 2.42
+      },
+      {
+        "structure_type": "Industrial",
+        "count": 1972,
+        "share_pct": 2.27
+      },
+      {
+        "structure_type": "Other",
+        "count": 1770,
+        "share_pct": 2.04
+      }
+    ],
+    "by_ward_25_model": [
+      {
+        "ward_number": 11,
+        "ward_name": "University-Rosedale",
+        "active_permits": 15060,
+        "share_of_25_wards_pct": 8.16,
+        "pre_2020_active_permits": 7089,
+        "pre_2020_share_of_ward_pct": 47.07,
+        "median_age_years": 6.18,
+        "rank": 1
+      },
+      {
+        "ward_number": 3,
+        "ward_name": "Etobicoke-Lakeshore",
+        "active_permits": 12604,
+        "share_of_25_wards_pct": 6.83,
+        "pre_2020_active_permits": 6187,
+        "pre_2020_share_of_ward_pct": 49.09,
+        "median_age_years": 6.63,
+        "rank": 2
+      },
+      {
+        "ward_number": 10,
+        "ward_name": "Spadina-Fort York",
+        "active_permits": 12257,
+        "share_of_25_wards_pct": 6.64,
+        "pre_2020_active_permits": 5910,
+        "pre_2020_share_of_ward_pct": 48.22,
+        "median_age_years": 6.5,
+        "rank": 3
+      },
+      {
+        "ward_number": 14,
+        "ward_name": "Toronto-Danforth",
+        "active_permits": 11970,
+        "share_of_25_wards_pct": 6.49,
+        "pre_2020_active_permits": 6092,
+        "pre_2020_share_of_ward_pct": 50.89,
+        "median_age_years": 7.18,
+        "rank": 4
+      },
+      {
+        "ward_number": 4,
+        "ward_name": "Parkdale-High Park",
+        "active_permits": 11165,
+        "share_of_25_wards_pct": 6.05,
+        "pre_2020_active_permits": 5669,
+        "pre_2020_share_of_ward_pct": 50.77,
+        "median_age_years": 7.14,
+        "rank": 5
+      },
+      {
+        "ward_number": 8,
+        "ward_name": "Eglinton-Lawrence",
+        "active_permits": 10636,
+        "share_of_25_wards_pct": 5.77,
+        "pre_2020_active_permits": 5538,
+        "pre_2020_share_of_ward_pct": 52.07,
+        "median_age_years": 7.19,
+        "rank": 6
+      },
+      {
+        "ward_number": 19,
+        "ward_name": "Beaches-East York",
+        "active_permits": 9397,
+        "share_of_25_wards_pct": 5.09,
+        "pre_2020_active_permits": 4734,
+        "pre_2020_share_of_ward_pct": 50.38,
+        "median_age_years": 7.05,
+        "rank": 7
+      },
+      {
+        "ward_number": 9,
+        "ward_name": "Davenport",
+        "active_permits": 8561,
+        "share_of_25_wards_pct": 4.64,
+        "pre_2020_active_permits": 3405,
+        "pre_2020_share_of_ward_pct": 39.77,
+        "median_age_years": 4.72,
+        "rank": 8
+      },
+      {
+        "ward_number": 12,
+        "ward_name": "Toronto-St. Paul's",
+        "active_permits": 8538,
+        "share_of_25_wards_pct": 4.63,
+        "pre_2020_active_permits": 3868,
+        "pre_2020_share_of_ward_pct": 45.3,
+        "median_age_years": 5.71,
+        "rank": 9
+      },
+      {
+        "ward_number": 13,
+        "ward_name": "Toronto Centre",
+        "active_permits": 7595,
+        "share_of_25_wards_pct": 4.12,
+        "pre_2020_active_permits": 3564,
+        "pre_2020_share_of_ward_pct": 46.93,
+        "median_age_years": 6.08,
+        "rank": 10
+      },
+      {
+        "ward_number": 15,
+        "ward_name": "Don Valley West",
+        "active_permits": 7522,
+        "share_of_25_wards_pct": 4.08,
+        "pre_2020_active_permits": 3142,
+        "pre_2020_share_of_ward_pct": 41.77,
+        "median_age_years": 5.1,
+        "rank": 11
+      },
+      {
+        "ward_number": 2,
+        "ward_name": "Etobicoke Centre",
+        "active_permits": 7331,
+        "share_of_25_wards_pct": 3.97,
+        "pre_2020_active_permits": 3963,
+        "pre_2020_share_of_ward_pct": 54.06,
+        "median_age_years": 8.08,
+        "rank": 12
+      },
+      {
+        "ward_number": 5,
+        "ward_name": "York South-Weston",
+        "active_permits": 7173,
+        "share_of_25_wards_pct": 3.89,
+        "pre_2020_active_permits": 3179,
+        "pre_2020_share_of_ward_pct": 44.32,
+        "median_age_years": 5.63,
+        "rank": 13
+      },
+      {
+        "ward_number": 20,
+        "ward_name": "Scarborough Southwest",
+        "active_permits": 6453,
+        "share_of_25_wards_pct": 3.5,
+        "pre_2020_active_permits": 2338,
+        "pre_2020_share_of_ward_pct": 36.23,
+        "median_age_years": 4.48,
+        "rank": 14
+      },
+      {
+        "ward_number": 18,
+        "ward_name": "Willowdale",
+        "active_permits": 6260,
+        "share_of_25_wards_pct": 3.39,
+        "pre_2020_active_permits": 2601,
+        "pre_2020_share_of_ward_pct": 41.55,
+        "median_age_years": 4.61,
+        "rank": 15
+      },
+      {
+        "ward_number": 6,
+        "ward_name": "York Centre",
+        "active_permits": 5912,
+        "share_of_25_wards_pct": 3.21,
+        "pre_2020_active_permits": 3311,
+        "pre_2020_share_of_ward_pct": 56.0,
+        "median_age_years": 7.64,
+        "rank": 16
+      },
+      {
+        "ward_number": 1,
+        "ward_name": "Etobicoke North",
+        "active_permits": 5842,
+        "share_of_25_wards_pct": 3.17,
+        "pre_2020_active_permits": 3272,
+        "pre_2020_share_of_ward_pct": 56.01,
+        "median_age_years": 8.31,
+        "rank": 17
+      },
+      {
+        "ward_number": 21,
+        "ward_name": "Scarborough Centre",
+        "active_permits": 5518,
+        "share_of_25_wards_pct": 2.99,
+        "pre_2020_active_permits": 2247,
+        "pre_2020_share_of_ward_pct": 40.72,
+        "median_age_years": 5.23,
+        "rank": 18
+      },
+      {
+        "ward_number": 7,
+        "ward_name": "Humber River-Black Creek",
+        "active_permits": 4088,
+        "share_of_25_wards_pct": 2.22,
+        "pre_2020_active_permits": 1936,
+        "pre_2020_share_of_ward_pct": 47.36,
+        "median_age_years": 6.35,
+        "rank": 19
+      },
+      {
+        "ward_number": 23,
+        "ward_name": "Scarborough North",
+        "active_permits": 4080,
+        "share_of_25_wards_pct": 2.21,
+        "pre_2020_active_permits": 1471,
+        "pre_2020_share_of_ward_pct": 36.05,
+        "median_age_years": 5.57,
+        "rank": 20
+      },
+      {
+        "ward_number": 16,
+        "ward_name": "Don Valley East",
+        "active_permits": 3645,
+        "share_of_25_wards_pct": 1.98,
+        "pre_2020_active_permits": 1410,
+        "pre_2020_share_of_ward_pct": 38.68,
+        "median_age_years": 4.74,
+        "rank": 21
+      },
+      {
+        "ward_number": 17,
+        "ward_name": "Don Valley North",
+        "active_permits": 3595,
+        "share_of_25_wards_pct": 1.95,
+        "pre_2020_active_permits": 1678,
+        "pre_2020_share_of_ward_pct": 46.68,
+        "median_age_years": 6.13,
+        "rank": 22
+      },
+      {
+        "ward_number": 22,
+        "ward_name": "Scarborough-Agincourt",
+        "active_permits": 3474,
+        "share_of_25_wards_pct": 1.88,
+        "pre_2020_active_permits": 1941,
+        "pre_2020_share_of_ward_pct": 55.87,
+        "median_age_years": 7.82,
+        "rank": 23
+      },
+      {
+        "ward_number": 25,
+        "ward_name": "Scarborough-Rouge Park",
+        "active_permits": 3066,
+        "share_of_25_wards_pct": 1.66,
+        "pre_2020_active_permits": 1018,
+        "pre_2020_share_of_ward_pct": 33.2,
+        "median_age_years": 4.48,
+        "rank": 24
+      },
+      {
+        "ward_number": 24,
+        "ward_name": "Scarborough-Guildwood",
+        "active_permits": 2717,
+        "share_of_25_wards_pct": 1.47,
+        "pre_2020_active_permits": 914,
+        "pre_2020_share_of_ward_pct": 33.64,
+        "median_age_years": 4.17,
+        "rank": 25
+      }
+    ],
+    "ward_grid_audit": {
+      "mapped_to_25_wards_rows": 184459,
+      "legacy_ward_gt_25_rows": 293,
+      "blank_or_unparsed_ward_grid_rows": 40
+    }
+  },
+  "data_integrity_and_traps": {
+    "cleared_cross_file_exact_duplicates_removed": 17,
+    "active_and_cleared_overlap_permit_rev": 1639,
+    "active_and_cleared_overlap_permit_rev_type": 29,
+    "active_and_cleared_overlap_note": "Most (PERMIT_NUM, REVISION_NUM) overlaps are closed Conditional Permits sharing a permit number with the active full building permit.",
+    "future_dated_completed_date_rows_excluded": 1,
+    "future_dated_completed_date_max_raw": "2028-11-03",
+    "negative_wait_days_active_excluded": 9,
+    "negative_wait_days_cleared_excluded": 838,
+    "negative_completion_days_cleared_excluded": 148,
+    "redacted_est_const_cost_rows": 80511,
+    "non_numeric_est_const_cost_rows": 83379,
+    "active_est_const_cost_valid_sum_billions": 142.17
+  },
+  "caveats": [
+    "Open permits are unclosed administrative files, not necessarily active construction sites. 72.46% of pre-2020 active permits sit in Inspection status, where construction may have finished years ago without a final closure sign-off.",
+    "Survivorship bias: measuring 2025-2026 issuance wait times from active permits alone gives a 32.0-day median (210.0-day p90), whereas combining active and cleared permits lowers the true median to 28.0 days (164.0-day p90).",
+    "Residential unit deduplication: summing raw active permit rows yields 282,356 dwelling units created; project-stem deduplication yields 278,358 (of which 55.71% belong to pre-2020 applications). Address-level and GEO_ID-level floors are lower (243,843 and 235,760) because some master-planned multi-tower sites share one GEO_ID while some revised re-applications also reuse a GEO_ID.",
+    "Privacy guardrail: private residential street addresses are stripped from all outputs. The 1987 oldest active permit is reported only by permit metadata, Ward 16 (Don Valley East), and 3-character postal FSA (M3A).",
+    "Legacy dates and codes: the 1987-12-25 issued date on the oldest active permit (and 1989-12-25 on another legacy North York permit) likely reflects a pre-amalgamation database migration placeholder; 293 active rows retain legacy WARD_GRID ward numbers above 25."
+  ]
+}

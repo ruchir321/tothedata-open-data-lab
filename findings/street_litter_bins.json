@@ -1,0 +1,3141 @@
+{
+  "schema_version": "1.0",
+  "study": "study_street_litter_bins",
+  "title": "Toronto Street Litter Bins, 311 Overflow, and the 2027 Astral Cliff",
+  "pull_timestamp_utc": "2026-12-22T03:00:27Z",
+  "attribution": "Contains information licensed under the Open Government Licence - Toronto.",
+  "non_affiliation": "Independent civic research, not affiliated with or endorsed by the City of Toronto.",
+  "toronto_population_2021": 2761285,
+  "sources": {
+    "litter_bin_collection_frequency": {
+      "package_slug": "litter-bin-collection-frequency",
+      "resource_id": "96bceac9-c1c5-4cbf-92b7-b26108e87e8d",
+      "resource_name": "Litter Bin Collection Frequency - 4326.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/e0256b00-e2c7-4167-bba3-86383216c8ef/resource/96bceac9-c1c5-4cbf-92b7-b26108e87e8d/download/litter-bin-collection-frequency-4326.csv",
+      "last_refreshed": "2026-11-23 20:51:18.995602",
+      "refresh_rate": "Semi-annually",
+      "local_file": "data/raw/study_street_litter_bins/litter_bin_collection_frequency_4326.csv",
+      "size_bytes": 1997986,
+      "sha256": "d9650c4463cb2d804049ca98e3964b194147f0207c1b7b91ae4ef8ed0202383e"
+    },
+    "street_furniture_litter_receptacle": {
+      "package_slug": "street-furniture-litter-receptacle",
+      "resource_id": "94b21ed8-1a5a-4f51-810f-d8a4664dd89a",
+      "resource_name": "Street furniture-Litter receptacle data - 4326.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/394435b5-e408-45f0-8ec7-43b14252d0a1/resource/94b21ed8-1a5a-4f51-810f-d8a4664dd89a/download/street-furniture-litter-receptacle-data-4326.csv",
+      "last_refreshed": "2026-11-24 18:45:08.650186",
+      "refresh_rate": "Semi-annually",
+      "local_file": "data/raw/study_street_litter_bins/street_furniture_litter_receptacle_4326.csv",
+      "size_bytes": 2099712,
+      "sha256": "1ece5438d1eba1202114efa54b9a3d7e76c7708349e51ce44486cc603087d2a2"
+    },
+    "ward_populations_2021": {
+      "package_slug": "ward-profiles-25-ward-model",
+      "resource_id": "16a31e1d-b4d9-4cf0-b5b3-2e3937cb4121",
+      "resource_name": "2023-WardProfiles-2011-2021-CensusData",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/6678e1a6-d25f-4dff-b2b7-aa8f042bc2eb/resource/16a31e1d-b4d9-4cf0-b5b3-2e3937cb4121/download/2023-wardprofiles-2011-2021-censusdata_rev0719.xlsx",
+      "last_refreshed": "2024-07-22 19:13:51.799851",
+      "refresh_rate": "As available",
+      "local_file": "data/raw/study_street_litter_bins/ward_profiles_2021.xlsx",
+      "size_bytes": 540936,
+      "sha256": "2e01e86c0be60a1198c928a9b21ea466841f3544d9de6a90113f44b0230545fb"
+    },
+    "ward_names_25": {
+      "package_slug": "ward-profiles-25-ward-model",
+      "resource_id": "ea4cc466-bd4d-40c6-a616-7abfa9d7398f",
+      "resource_name": "25-WardNames-Numbers",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/6678e1a6-d25f-4dff-b2b7-aa8f042bc2eb/resource/ea4cc466-bd4d-40c6-a616-7abfa9d7398f/download/25-wardnames-numbers.xlsx",
+      "last_refreshed": "2024-07-22 19:13:51.799851",
+      "refresh_rate": "As available",
+      "local_file": "data/raw/study_street_litter_bins/25_ward_names_numbers.xlsx",
+      "size_bytes": 10675,
+      "sha256": "607e50ce67532853e47c1ce793c7310dcd348c7d5fb013e963668994f03f2d5b"
+    },
+    "tobids_awarded_contracts": {
+      "package_slug": "tobids-awarded-contracts",
+      "resource_id": "81be799c-0fae-4a29-9458-0dc3ef471ca5",
+      "resource_name": "Awarded Contracts.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/f78fe449-53f4-4962-9ec8-8f7eeece1072/resource/81be799c-0fae-4a29-9458-0dc3ef471ca5/download/awarded-contracts.csv",
+      "last_refreshed": "2026-12-21 16:06:23.176867",
+      "refresh_rate": "Daily",
+      "local_file": "data/raw/study_street_litter_bins/tobids_awarded_contracts.csv",
+      "size_bytes": 6688541,
+      "sha256": "3121537c285ac4af6f0a56506715531e6a763b13aaff35df44844ea2979b7d61"
+    },
+    "311_sr_2023": {
+      "package_slug": "311-service-requests-customer-initiated",
+      "resource_id": "079766f3-815d-4257-8731-5ff6b0c84c13",
+      "resource_name": "311 Service Requests 2023",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/2e54bc0e-4399-4076-b717-351df5918ae7/resource/079766f3-815d-4257-8731-5ff6b0c84c13/download/sr2023.zip",
+      "last_refreshed": "2026-12-08 21:00:18",
+      "refresh_rate": "Monthly",
+      "local_file": "data/raw/study_street_litter_bins/sr2023.zip",
+      "size_bytes": 5824653,
+      "sha256": "3e2a1be287497a0e6ee829c9d8819dd6dae9cf6e64ba96b31a3b8d9163308fb5"
+    },
+    "311_sr_2024": {
+      "package_slug": "311-service-requests-customer-initiated",
+      "resource_id": "f46b640d-d465-4f8b-9db5-5000a08295cd",
+      "resource_name": "311 Service Requests 2024",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/2e54bc0e-4399-4076-b717-351df5918ae7/resource/f46b640d-d465-4f8b-9db5-5000a08295cd/download/sr2024.zip",
+      "last_refreshed": "2026-12-08 21:00:18",
+      "refresh_rate": "Monthly",
+      "local_file": "data/raw/study_street_litter_bins/sr2024.zip",
+      "size_bytes": 6125259,
+      "sha256": "a07600bd9abb047b37da1af399fc89ded1ab64362e151b9ad83bb4d06071d7e1"
+    },
+    "311_sr_2025": {
+      "package_slug": "311-service-requests-customer-initiated",
+      "resource_id": "f3db05ab-2588-4159-89f7-56c74d1d8201",
+      "resource_name": "311 Service Requests 2025",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/2e54bc0e-4399-4076-b717-351df5918ae7/resource/f3db05ab-2588-4159-89f7-56c74d1d8201/download/sr2025.zip",
+      "last_refreshed": "2026-12-08 21:00:18",
+      "refresh_rate": "Monthly",
+      "local_file": "data/raw/study_street_litter_bins/sr2025.zip",
+      "size_bytes": 7141517,
+      "sha256": "304937c625b998641064e30c1a772029e0614b88a98575453cebd4add96e2f31"
+    },
+    "311_sr_2026": {
+      "package_slug": "311-service-requests-customer-initiated",
+      "resource_id": "99b7f283-7345-4f5a-a126-d078ed4f3419",
+      "resource_name": "311 Service Requests 2026",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/2e54bc0e-4399-4076-b717-351df5918ae7/resource/99b7f283-7345-4f5a-a126-d078ed4f3419/download/sr2026.zip",
+      "last_refreshed": "2026-12-08 21:00:18",
+      "refresh_rate": "Monthly",
+      "local_file": "data/raw/study_street_litter_bins/sr2026.zip",
+      "size_bytes": 7436827,
+      "sha256": "4aaaf3a739e16fce7a7fee629b74724802db6bf81059c67d948bc6df0b1f7cce"
+    },
+    "civic_lens_pages": {
+      "council_roster": {
+        "url": "https://civic-lens.ca/ontario/toronto/toronto/council.md",
+        "local_file": "data/raw/study_street_litter_bins/civic_lens/council_roster.md",
+        "size_bytes": 6163,
+        "sha256": "804801831832434ee428dc619c33470e52f8a12afc920000e8bcc2bfc8e10572"
+      },
+      "council_2026_12_09": {
+        "url": "https://civic-lens.ca/ontario/toronto/toronto/meetings/2026-12-09-city-council.md",
+        "local_file": "data/raw/study_street_litter_bins/civic_lens/council_2026_12_09.md",
+        "size_bytes": 44348,
+        "sha256": "5fada07f4143e170a228378a7f2035c68322bdcf7a8b63cbfe7e8884914bd84d"
+      },
+      "exec_2026_12_01": {
+        "url": "https://civic-lens.ca/ontario/toronto/toronto/meetings/2026-12-01-executive-committee.md",
+        "local_file": "data/raw/study_street_litter_bins/civic_lens/exec_2026_12_01.md",
+        "size_bytes": 22132,
+        "sha256": "ace414fc6576057a70bfa4c3aebb1a872f4b8d4d1bf2f602d806ee1cd3783ee3"
+      },
+      "council_2026_02_04": {
+        "url": "https://civic-lens.ca/ontario/toronto/toronto/meetings/2026-02-04-city-council-36.md",
+        "local_file": "data/raw/study_street_litter_bins/civic_lens/council_2026_02_04.md",
+        "size_bytes": 35837,
+        "sha256": "050725613303b75f31a949f7bbd57b4ba099cc6c095cefcba6c69d763e1e3ca6"
+      }
+    },
+    "city_ex1_2_pdfs": {
+      "ex1_2_staff_report.pdf": {
+        "url": "https://www.toronto.ca/legdocs/mmis/2027/ex/bgrd/backgroundfile-291159.pdf",
+        "local_file": "data/raw/study_street_litter_bins/council_docs/ex1_2_staff_report.pdf",
+        "size_bytes": 192299,
+        "sha256": "36f819f71f87001864ca7e6a5b3102c4893a2b091beffdb10797606d544985a3"
+      },
+      "ex1_2_att1_design_evolution.pdf": {
+        "url": "https://www.toronto.ca/legdocs/mmis/2027/ex/bgrd/backgroundfile-291125.pdf",
+        "local_file": "data/raw/study_street_litter_bins/council_docs/ex1_2_att1_design_evolution.pdf",
+        "size_bytes": 218206,
+        "sha256": "24e1a63d29512b6f15c74d5e7d5b0ecc06c39262b02bae6e08f7678367e9f886"
+      },
+      "ex1_2_att2_inspections_sla.pdf": {
+        "url": "https://www.toronto.ca/legdocs/mmis/2027/ex/bgrd/backgroundfile-291166.pdf",
+        "local_file": "data/raw/study_street_litter_bins/council_docs/ex1_2_att2_inspections_sla.pdf",
+        "size_bytes": 99559,
+        "sha256": "7cb9865f172c510c5d6c8ba8d3fbab443dbf317007d9ca889068355f02a62c2c"
+      },
+      "ex1_2_att3_collection_info.pdf": {
+        "url": "https://www.toronto.ca/legdocs/mmis/2027/ex/bgrd/backgroundfile-291167.pdf",
+        "local_file": "data/raw/study_street_litter_bins/council_docs/ex1_2_att3_collection_info.pdf",
+        "size_bytes": 101359,
+        "sha256": "2f32bd1e19bccd6aed1e385f78885343e672c6bb85d9bd0612bf3271827a0739"
+      },
+      "ex1_2_uoft_trash_team.pdf": {
+        "url": "https://www.toronto.ca/legdocs/mmis/2027/ex/comm/communicationfile-219518.pdf",
+        "local_file": "data/raw/study_street_litter_bins/council_docs/ex1_2_uoft_trash_team.pdf",
+        "size_bytes": 4113917,
+        "sha256": "d7d3664dab8864bffd83a53ba72cbf05f9f9fed703c782cfab590fc0605ed817"
+      }
+    }
+  },
+  "litter_bins_inventory": {
+    "total_bins_swms": 10469,
+    "total_bins_street_furniture": 10457,
+    "reconciliation_swms_vs_street_furniture": {
+      "shared_bin_ids": 9256,
+      "only_in_swms_count": 1213,
+      "only_in_swms_status_breakdown": {
+        "Existing": 1042,
+        "Temporarily Removed": 171
+      },
+      "only_in_swms_sample": [
+        "LR-05829",
+        "LR-05837",
+        "LR-05882",
+        "LR-05895",
+        "LR-05896",
+        "LR-05897",
+        "LR-05905",
+        "LR-05913",
+        "LR-05927",
+        "LR-05951",
+        "LR-05952",
+        "LR-05966",
+        "LR-05996",
+        "LR-05997",
+        "LR-06001"
+      ],
+      "only_in_street_furniture_count": 1201,
+      "only_in_street_furniture_asset_breakdown": {
+        "WR5": 1180,
+        "WR3": 3,
+        "WR2": 5,
+        "WR1": 6,
+        "WR4": 7
+      },
+      "only_in_street_furniture_sample": [
+        "LR-06619",
+        "LR-06792",
+        "LR-07514",
+        "LR-07735",
+        "LR-08361",
+        "LR-08899",
+        "LR-11121",
+        "LR-11294",
+        "LR-12108",
+        "LR-12119",
+        "LR-13368",
+        "LR-13483",
+        "LR-13561",
+        "LR-13796",
+        "LR-13922"
+      ],
+      "status_mismatches_on_shared": 712,
+      "status_mismatch_pairs_swms_to_transp": {
+        "Temporarily Removed -> Existing": 518,
+        "Existing -> Temporarily Removed": 194
+      },
+      "asset_type_mismatches_on_shared": 132,
+      "asset_mismatch_pairs_swms_to_transp": {
+        "WR1 -> WR2": 44,
+        "WR1 -> WR4": 41,
+        "WR2 -> WR4": 35,
+        "WR3 -> WR4": 3,
+        "WR2 -> WR5": 3,
+        "WR1 -> WR5": 2,
+        "WR4 -> WR5": 2,
+        "WR3 -> WR1": 1,
+        "WR4 -> WR1": 1
+      },
+      "transp_status_counts": {
+        "Existing": 9822,
+        "Temporarily Removed": 635
+      },
+      "transp_removed_pct": 6.07,
+      "swms_rows_blank_ward": 1
+    },
+    "status_counts": {
+      "Existing": 9357,
+      "Temporarily Removed": 1112
+    },
+    "removed_citywide_pct": 10.62,
+    "days_serviced_all": {
+      "1": 1339,
+      "3": 1996,
+      "4": 1028,
+      "5": 3257,
+      "7": 2849
+    },
+    "days_serviced_existing": {
+      "1": 1286,
+      "3": 1761,
+      "4": 938,
+      "5": 2905,
+      "7": 2467
+    },
+    "weekly_scheduled_collections_all_rows": 47667,
+    "weekly_scheduled_collections_existing_only": 42115,
+    "weekly_scheduled_collections_on_removed_bins": 5552,
+    "annualized_collections_existing_52wk": 2189980,
+    "open_data_vs_staff_report_asset_types": {
+      "staff_report_july_2026_total": 10472,
+      "open_data_nov_2026_total": 10469,
+      "wr5_staff_report": 2501,
+      "wr5_open_data": 0,
+      "wr1_wr2_excess_in_open_data": 2518,
+      "rows": [
+        {
+          "asset_type": "WR1",
+          "year_introduced": 2007,
+          "material": "Plastic",
+          "liners": "1 litter, 1 recycling",
+          "staff_report_july_2026_qty": 2188,
+          "transp_open_data_nov_2026_qty": 2719,
+          "swms_open_data_nov_2026_all_qty": 3185,
+          "swms_open_data_nov_2026_existing_qty": 2846,
+          "delta_swms_minus_staff_report": 997,
+          "delta_transp_minus_staff_report": 531
+        },
+        {
+          "asset_type": "WR2",
+          "year_introduced": 2007,
+          "material": "Plastic",
+          "liners": "1 litter, 2 recycling",
+          "staff_report_july_2026_qty": 2952,
+          "transp_open_data_nov_2026_qty": 3742,
+          "swms_open_data_nov_2026_all_qty": 4473,
+          "swms_open_data_nov_2026_existing_qty": 3940,
+          "delta_swms_minus_staff_report": 1521,
+          "delta_transp_minus_staff_report": 790
+        },
+        {
+          "asset_type": "WR3",
+          "year_introduced": 2013,
+          "material": "Metal (slimmer)",
+          "liners": "1 litter, 1 recycling",
+          "staff_report_july_2026_qty": 475,
+          "transp_open_data_nov_2026_qty": 475,
+          "swms_open_data_nov_2026_all_qty": 486,
+          "swms_open_data_nov_2026_existing_qty": 448,
+          "delta_swms_minus_staff_report": 11,
+          "delta_transp_minus_staff_report": 0
+        },
+        {
+          "asset_type": "WR4",
+          "year_introduced": 2015,
+          "material": "Metal (slimmer)",
+          "liners": "1 litter, 2 recycling",
+          "staff_report_july_2026_qty": 2356,
+          "transp_open_data_nov_2026_qty": 2334,
+          "swms_open_data_nov_2026_all_qty": 2325,
+          "swms_open_data_nov_2026_existing_qty": 2123,
+          "delta_swms_minus_staff_report": -31,
+          "delta_transp_minus_staff_report": -22
+        },
+        {
+          "asset_type": "WR5",
+          "year_introduced": 2024,
+          "material": "Metal (14-in openings)",
+          "liners": "2 litter, 1 recycling",
+          "staff_report_july_2026_qty": 2501,
+          "transp_open_data_nov_2026_qty": 1187,
+          "swms_open_data_nov_2026_all_qty": 0,
+          "swms_open_data_nov_2026_existing_qty": 0,
+          "delta_swms_minus_staff_report": -2501,
+          "delta_transp_minus_staff_report": -1314
+        }
+      ]
+    },
+    "ellesmere_yard_spatial_audit": {
+      "depot_name": "Ellesmere Yard (2000 Midland Avenue, Ward 21)",
+      "depot_lat": 43.7764,
+      "depot_lon": -79.277,
+      "existing_bins_centroid_lat": 43.70573,
+      "existing_bins_centroid_lon": -79.40215,
+      "depot_to_existing_centroid_km": 12.76,
+      "collection_weighted_centroid_lat": 43.69542,
+      "collection_weighted_centroid_lon": -79.40576,
+      "depot_to_weighted_centroid_km": 13.72,
+      "depot_to_sankofa_square_km": 15.74,
+      "existing_bins_mean_km": 14.79,
+      "existing_bins_median_km": 15.26,
+      "existing_bins_p90_km": 24.62,
+      "existing_7day_bins_mean_km": 15.99,
+      "existing_7day_bins_median_km": 15.92,
+      "existing_bins_within_10km_pct": 26.0,
+      "existing_bins_over_15km_pct": 51.9
+    },
+    "downtown_corridor_audit": {
+      "bbox": {
+        "label": "Downtown Core (Queen St to College St, Spadina Ave to Yonge St)",
+        "lat_min": 43.65,
+        "lat_max": 43.661,
+        "lon_min": -79.401,
+        "lon_max": -79.378
+      },
+      "total_bins": 297,
+      "existing_bins": 238,
+      "temporarily_removed": 59,
+      "removed_pct": 19.9,
+      "days_serviced_7_count": 291,
+      "sankofa_square_500m": {
+        "total_bins": 143,
+        "existing": 117,
+        "temporarily_removed": 26,
+        "removed_pct": 18.2
+      },
+      "sankofa_square_1km": {
+        "total_bins": 479,
+        "existing": 391,
+        "temporarily_removed": 88,
+        "removed_pct": 18.4
+      }
+    },
+    "bia_stats": {
+      "total_bias_with_bins": 86,
+      "total_bins_in_bias": 3128,
+      "bia_share_of_all_bins_pct": 29.9,
+      "top_15_by_bin_count": [
+        {
+          "bia": "St. Lawrence Market Neighbourhood",
+          "total_bins": 145,
+          "existing_bins": 128,
+          "temporarily_removed": 17,
+          "removed_pct": 11.7,
+          "pct_7day_serviced": 84.8
+        },
+        {
+          "bia": "DuKe Heights",
+          "total_bins": 133,
+          "existing_bins": 114,
+          "temporarily_removed": 19,
+          "removed_pct": 14.3,
+          "pct_7day_serviced": 0.0
+        },
+        {
+          "bia": "Toronto Downtown West",
+          "total_bins": 132,
+          "existing_bins": 91,
+          "temporarily_removed": 41,
+          "removed_pct": 31.1,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "Downtown Yonge",
+          "total_bins": 112,
+          "existing_bins": 90,
+          "temporarily_removed": 22,
+          "removed_pct": 19.6,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "Emery Village",
+          "total_bins": 107,
+          "existing_bins": 85,
+          "temporarily_removed": 22,
+          "removed_pct": 20.6,
+          "pct_7day_serviced": 0.0
+        },
+        {
+          "bia": "Willowdale",
+          "total_bins": 97,
+          "existing_bins": 92,
+          "temporarily_removed": 5,
+          "removed_pct": 5.2,
+          "pct_7day_serviced": 69.1
+        },
+        {
+          "bia": "Financial District",
+          "total_bins": 93,
+          "existing_bins": 69,
+          "temporarily_removed": 24,
+          "removed_pct": 25.8,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "The Waterfront",
+          "total_bins": 90,
+          "existing_bins": 86,
+          "temporarily_removed": 4,
+          "removed_pct": 4.4,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "Danforth Mosaic",
+          "total_bins": 68,
+          "existing_bins": 67,
+          "temporarily_removed": 1,
+          "removed_pct": 1.5,
+          "pct_7day_serviced": 79.4
+        },
+        {
+          "bia": "The Beach",
+          "total_bins": 61,
+          "existing_bins": 56,
+          "temporarily_removed": 5,
+          "removed_pct": 8.2,
+          "pct_7day_serviced": 91.8
+        },
+        {
+          "bia": "Bloor-Yorkville",
+          "total_bins": 60,
+          "existing_bins": 50,
+          "temporarily_removed": 10,
+          "removed_pct": 16.7,
+          "pct_7day_serviced": 90.0
+        },
+        {
+          "bia": "Bloor Street",
+          "total_bins": 53,
+          "existing_bins": 43,
+          "temporarily_removed": 10,
+          "removed_pct": 18.9,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "CityPlace and Fort York",
+          "total_bins": 51,
+          "existing_bins": 48,
+          "temporarily_removed": 3,
+          "removed_pct": 5.9,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "Historic Queen East",
+          "total_bins": 47,
+          "existing_bins": 38,
+          "temporarily_removed": 9,
+          "removed_pct": 19.1,
+          "pct_7day_serviced": 57.4
+        },
+        {
+          "bia": "Parkdale Village",
+          "total_bins": 47,
+          "existing_bins": 41,
+          "temporarily_removed": 6,
+          "removed_pct": 12.8,
+          "pct_7day_serviced": 44.7
+        }
+      ],
+      "top_15_by_removed_pct_min30": [
+        {
+          "bia": "The Eglinton Way",
+          "total_bins": 30,
+          "existing_bins": 14,
+          "temporarily_removed": 16,
+          "removed_pct": 53.3,
+          "pct_7day_serviced": 0.0
+        },
+        {
+          "bia": "Toronto Downtown West",
+          "total_bins": 132,
+          "existing_bins": 91,
+          "temporarily_removed": 41,
+          "removed_pct": 31.1,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "York-Eglinton",
+          "total_bins": 31,
+          "existing_bins": 22,
+          "temporarily_removed": 9,
+          "removed_pct": 29.0,
+          "pct_7day_serviced": 0.0
+        },
+        {
+          "bia": "Mount Pleasant Village",
+          "total_bins": 33,
+          "existing_bins": 24,
+          "temporarily_removed": 9,
+          "removed_pct": 27.3,
+          "pct_7day_serviced": 57.6
+        },
+        {
+          "bia": "Financial District",
+          "total_bins": 93,
+          "existing_bins": 69,
+          "temporarily_removed": 24,
+          "removed_pct": 25.8,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "Emery Village",
+          "total_bins": 107,
+          "existing_bins": 85,
+          "temporarily_removed": 22,
+          "removed_pct": 20.6,
+          "pct_7day_serviced": 0.0
+        },
+        {
+          "bia": "Downtown Yonge",
+          "total_bins": 112,
+          "existing_bins": 90,
+          "temporarily_removed": 22,
+          "removed_pct": 19.6,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "Queen Street West",
+          "total_bins": 46,
+          "existing_bins": 37,
+          "temporarily_removed": 9,
+          "removed_pct": 19.6,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "Historic Queen East",
+          "total_bins": 47,
+          "existing_bins": 38,
+          "temporarily_removed": 9,
+          "removed_pct": 19.1,
+          "pct_7day_serviced": 57.4
+        },
+        {
+          "bia": "Bloor Street",
+          "total_bins": 53,
+          "existing_bins": 43,
+          "temporarily_removed": 10,
+          "removed_pct": 18.9,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "Chinatown",
+          "total_bins": 38,
+          "existing_bins": 31,
+          "temporarily_removed": 7,
+          "removed_pct": 18.4,
+          "pct_7day_serviced": 100.0
+        },
+        {
+          "bia": "Bloor-Yorkville",
+          "total_bins": 60,
+          "existing_bins": 50,
+          "temporarily_removed": 10,
+          "removed_pct": 16.7,
+          "pct_7day_serviced": 90.0
+        },
+        {
+          "bia": "DuKe Heights",
+          "total_bins": 133,
+          "existing_bins": 114,
+          "temporarily_removed": 19,
+          "removed_pct": 14.3,
+          "pct_7day_serviced": 0.0
+        },
+        {
+          "bia": "Shop The Queensway",
+          "total_bins": 38,
+          "existing_bins": 33,
+          "temporarily_removed": 5,
+          "removed_pct": 13.2,
+          "pct_7day_serviced": 0.0
+        },
+        {
+          "bia": "Parkdale Village",
+          "total_bins": 47,
+          "existing_bins": 41,
+          "temporarily_removed": 6,
+          "removed_pct": 12.8,
+          "pct_7day_serviced": 44.7
+        }
+      ]
+    },
+    "by_ward": {
+      "1": {
+        "total_bins": 531,
+        "existing_bins": 470,
+        "temporarily_removed": 61,
+        "removed_pct": 11.49,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 55.5,
+        "weekly_collections_existing": 1794,
+        "bia_bins": 24,
+        "bia_share_pct": 4.5,
+        "open_data_wr1_wr2_pct": 78.7,
+        "mean_km_from_ellesmere": 25.52
+      },
+      "2": {
+        "total_bins": 373,
+        "existing_bins": 359,
+        "temporarily_removed": 14,
+        "removed_pct": 3.75,
+        "existing_7day_bins": 3,
+        "existing_7day_pct": 0.8,
+        "existing_5plus_day_pct": 26.7,
+        "weekly_collections_existing": 1159,
+        "bia_bins": 5,
+        "bia_share_pct": 1.3,
+        "open_data_wr1_wr2_pct": 80.7,
+        "mean_km_from_ellesmere": 25.29
+      },
+      "3": {
+        "total_bins": 607,
+        "existing_bins": 577,
+        "temporarily_removed": 30,
+        "removed_pct": 4.94,
+        "existing_7day_bins": 191,
+        "existing_7day_pct": 33.1,
+        "existing_5plus_day_pct": 87.5,
+        "weekly_collections_existing": 3021,
+        "bia_bins": 198,
+        "bia_share_pct": 32.6,
+        "open_data_wr1_wr2_pct": 69.0,
+        "mean_km_from_ellesmere": 25.93
+      },
+      "4": {
+        "total_bins": 432,
+        "existing_bins": 400,
+        "temporarily_removed": 32,
+        "removed_pct": 7.41,
+        "existing_7day_bins": 110,
+        "existing_7day_pct": 27.5,
+        "existing_5plus_day_pct": 77.0,
+        "weekly_collections_existing": 1858,
+        "bia_bins": 186,
+        "bia_share_pct": 43.1,
+        "open_data_wr1_wr2_pct": 67.8,
+        "mean_km_from_ellesmere": 20.32
+      },
+      "5": {
+        "total_bins": 444,
+        "existing_bins": 415,
+        "temporarily_removed": 29,
+        "removed_pct": 6.53,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 77.3,
+        "weekly_collections_existing": 1699,
+        "bia_bins": 107,
+        "bia_share_pct": 24.1,
+        "open_data_wr1_wr2_pct": 78.2,
+        "mean_km_from_ellesmere": 19.9
+      },
+      "6": {
+        "total_bins": 450,
+        "existing_bins": 415,
+        "temporarily_removed": 35,
+        "removed_pct": 7.78,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 81.7,
+        "weekly_collections_existing": 1771,
+        "bia_bins": 154,
+        "bia_share_pct": 34.2,
+        "open_data_wr1_wr2_pct": 76.9,
+        "mean_km_from_ellesmere": 15.55
+      },
+      "7": {
+        "total_bins": 415,
+        "existing_bins": 338,
+        "temporarily_removed": 77,
+        "removed_pct": 18.55,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 55.6,
+        "weekly_collections_existing": 1260,
+        "bia_bins": 120,
+        "bia_share_pct": 28.9,
+        "open_data_wr1_wr2_pct": 81.0,
+        "mean_km_from_ellesmere": 20.24
+      },
+      "8": {
+        "total_bins": 450,
+        "existing_bins": 370,
+        "temporarily_removed": 80,
+        "removed_pct": 17.78,
+        "existing_7day_bins": 43,
+        "existing_7day_pct": 11.6,
+        "existing_5plus_day_pct": 84.3,
+        "weekly_collections_existing": 1704,
+        "bia_bins": 107,
+        "bia_share_pct": 23.8,
+        "open_data_wr1_wr2_pct": 80.9,
+        "mean_km_from_ellesmere": 14.39
+      },
+      "9": {
+        "total_bins": 462,
+        "existing_bins": 436,
+        "temporarily_removed": 26,
+        "removed_pct": 5.63,
+        "existing_7day_bins": 77,
+        "existing_7day_pct": 17.7,
+        "existing_5plus_day_pct": 80.3,
+        "weekly_collections_existing": 1990,
+        "bia_bins": 246,
+        "bia_share_pct": 53.2,
+        "open_data_wr1_wr2_pct": 79.0,
+        "mean_km_from_ellesmere": 17.95
+      },
+      "10": {
+        "total_bins": 705,
+        "existing_bins": 568,
+        "temporarily_removed": 137,
+        "removed_pct": 19.43,
+        "existing_7day_bins": 548,
+        "existing_7day_pct": 96.5,
+        "existing_5plus_day_pct": 98.8,
+        "weekly_collections_existing": 3908,
+        "bia_bins": 494,
+        "bia_share_pct": 70.1,
+        "open_data_wr1_wr2_pct": 58.9,
+        "mean_km_from_ellesmere": 17.51
+      },
+      "11": {
+        "total_bins": 607,
+        "existing_bins": 510,
+        "temporarily_removed": 97,
+        "removed_pct": 15.98,
+        "existing_7day_bins": 431,
+        "existing_7day_pct": 84.5,
+        "existing_5plus_day_pct": 88.0,
+        "weekly_collections_existing": 3168,
+        "bia_bins": 323,
+        "bia_share_pct": 53.2,
+        "open_data_wr1_wr2_pct": 58.2,
+        "mean_km_from_ellesmere": 15.79
+      },
+      "12": {
+        "total_bins": 417,
+        "existing_bins": 365,
+        "temporarily_removed": 52,
+        "removed_pct": 12.47,
+        "existing_7day_bins": 53,
+        "existing_7day_pct": 14.5,
+        "existing_5plus_day_pct": 73.2,
+        "weekly_collections_existing": 1539,
+        "bia_bins": 227,
+        "bia_share_pct": 54.4,
+        "open_data_wr1_wr2_pct": 73.9,
+        "mean_km_from_ellesmere": 14.54
+      },
+      "13": {
+        "total_bins": 624,
+        "existing_bins": 550,
+        "temporarily_removed": 74,
+        "removed_pct": 11.86,
+        "existing_7day_bins": 328,
+        "existing_7day_pct": 59.6,
+        "existing_5plus_day_pct": 98.2,
+        "weekly_collections_existing": 3366,
+        "bia_bins": 336,
+        "bia_share_pct": 53.8,
+        "open_data_wr1_wr2_pct": 47.8,
+        "mean_km_from_ellesmere": 15.29
+      },
+      "14": {
+        "total_bins": 496,
+        "existing_bins": 438,
+        "temporarily_removed": 58,
+        "removed_pct": 11.69,
+        "existing_7day_bins": 309,
+        "existing_7day_pct": 70.5,
+        "existing_5plus_day_pct": 75.8,
+        "weekly_collections_existing": 2454,
+        "bia_bins": 186,
+        "bia_share_pct": 37.5,
+        "open_data_wr1_wr2_pct": 70.4,
+        "mean_km_from_ellesmere": 12.36
+      },
+      "15": {
+        "total_bins": 303,
+        "existing_bins": 275,
+        "temporarily_removed": 28,
+        "removed_pct": 9.24,
+        "existing_7day_bins": 63,
+        "existing_7day_pct": 22.9,
+        "existing_5plus_day_pct": 54.9,
+        "weekly_collections_existing": 1227,
+        "bia_bins": 60,
+        "bia_share_pct": 19.8,
+        "open_data_wr1_wr2_pct": 71.3,
+        "mean_km_from_ellesmere": 10.33
+      },
+      "16": {
+        "total_bins": 296,
+        "existing_bins": 252,
+        "temporarily_removed": 44,
+        "removed_pct": 14.86,
+        "existing_7day_bins": 1,
+        "existing_7day_pct": 0.4,
+        "existing_5plus_day_pct": 0.4,
+        "weekly_collections_existing": 785,
+        "bia_bins": 3,
+        "bia_share_pct": 1.0,
+        "open_data_wr1_wr2_pct": 81.4,
+        "mean_km_from_ellesmere": 6.34
+      },
+      "17": {
+        "total_bins": 277,
+        "existing_bins": 260,
+        "temporarily_removed": 17,
+        "removed_pct": 6.14,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 0.0,
+        "weekly_collections_existing": 929,
+        "bia_bins": 0,
+        "bia_share_pct": 0.0,
+        "open_data_wr1_wr2_pct": 83.0,
+        "mean_km_from_ellesmere": 6.76
+      },
+      "18": {
+        "total_bins": 327,
+        "existing_bins": 312,
+        "temporarily_removed": 15,
+        "removed_pct": 4.59,
+        "existing_7day_bins": 84,
+        "existing_7day_pct": 26.9,
+        "existing_5plus_day_pct": 49.0,
+        "weekly_collections_existing": 1392,
+        "bia_bins": 97,
+        "bia_share_pct": 29.7,
+        "open_data_wr1_wr2_pct": 82.0,
+        "mean_km_from_ellesmere": 11.26
+      },
+      "19": {
+        "total_bins": 379,
+        "existing_bins": 352,
+        "temporarily_removed": 27,
+        "removed_pct": 7.12,
+        "existing_7day_bins": 184,
+        "existing_7day_pct": 52.3,
+        "existing_5plus_day_pct": 55.7,
+        "weekly_collections_existing": 1700,
+        "bia_bins": 135,
+        "bia_share_pct": 35.6,
+        "open_data_wr1_wr2_pct": 61.7,
+        "mean_km_from_ellesmere": 10.37
+      },
+      "20": {
+        "total_bins": 335,
+        "existing_bins": 307,
+        "temporarily_removed": 28,
+        "removed_pct": 8.36,
+        "existing_7day_bins": 42,
+        "existing_7day_pct": 13.7,
+        "existing_5plus_day_pct": 13.7,
+        "weekly_collections_existing": 1063,
+        "bia_bins": 21,
+        "bia_share_pct": 6.3,
+        "open_data_wr1_wr2_pct": 77.3,
+        "mean_km_from_ellesmere": 7.5
+      },
+      "21": {
+        "total_bins": 390,
+        "existing_bins": 344,
+        "temporarily_removed": 46,
+        "removed_pct": 11.79,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 0.0,
+        "weekly_collections_existing": 1012,
+        "bia_bins": 66,
+        "bia_share_pct": 16.9,
+        "open_data_wr1_wr2_pct": 82.6,
+        "mean_km_from_ellesmere": 3.23
+      },
+      "22": {
+        "total_bins": 284,
+        "existing_bins": 237,
+        "temporarily_removed": 47,
+        "removed_pct": 16.55,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 0.0,
+        "weekly_collections_existing": 833,
+        "bia_bins": 0,
+        "bia_share_pct": 0.0,
+        "open_data_wr1_wr2_pct": 91.2,
+        "mean_km_from_ellesmere": 3.87
+      },
+      "23": {
+        "total_bins": 338,
+        "existing_bins": 303,
+        "temporarily_removed": 35,
+        "removed_pct": 10.36,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 0.0,
+        "weekly_collections_existing": 865,
+        "bia_bins": 33,
+        "bia_share_pct": 9.8,
+        "open_data_wr1_wr2_pct": 82.8,
+        "mean_km_from_ellesmere": 4.2
+      },
+      "24": {
+        "total_bins": 232,
+        "existing_bins": 221,
+        "temporarily_removed": 11,
+        "removed_pct": 4.74,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 0.0,
+        "weekly_collections_existing": 713,
+        "bia_bins": 0,
+        "bia_share_pct": 0.0,
+        "open_data_wr1_wr2_pct": 86.6,
+        "mean_km_from_ellesmere": 5.26
+      },
+      "25": {
+        "total_bins": 294,
+        "existing_bins": 282,
+        "temporarily_removed": 12,
+        "removed_pct": 4.08,
+        "existing_7day_bins": 0,
+        "existing_7day_pct": 0.0,
+        "existing_5plus_day_pct": 0.0,
+        "weekly_collections_existing": 902,
+        "bia_bins": 0,
+        "bia_share_pct": 0.0,
+        "open_data_wr1_wr2_pct": 80.3,
+        "mean_km_from_ellesmere": 8.1
+      }
+    }
+  },
+  "service_requests_311": {
+    "yearly_comparison": {
+      "2023": {
+        "total_311_rows": 414282,
+        "date_min": "2023-01-01 00:10:38.0000000",
+        "date_max": "2023-12-31 23:57:10.0000000",
+        "swms_total": 131305,
+        "swms_jan_oct": 112341,
+        "swms_jan_nov": 122871,
+        "swms_recycling_total": 21971,
+        "swms_recycling_jan_oct": 18765,
+        "overflow_litter_bin_total": 2007,
+        "overflow_litter_bin_jan_oct": 1687,
+        "overflow_litter_bin_jan_nov": 1877,
+        "sidewalk_litter_total": 1532,
+        "sidewalk_litter_jan_oct": 1315,
+        "road_dumping_total": 4259,
+        "road_dumping_jan_oct": 3603,
+        "wrong_setout_mls_total": 2325,
+        "wrong_setout_mls_jan_oct": 1947,
+        "bin_upsize_lg_xl": 5211,
+        "bin_downsize_sm": 1809,
+        "litter_bin_related_types": {
+          "Litter / Bin / Overflow or Not Picked Up": 2007,
+          "Litter / Bin / Reinstall|| Replace Missing": 2,
+          "Litter / Bin / Graffiti on Bin": 1
+        }
+      },
+      "2024": {
+        "total_311_rows": 437043,
+        "date_min": "2024-01-01 00:10:57.0000000",
+        "date_max": "2024-12-31 23:57:01.0000000",
+        "swms_total": 154300,
+        "swms_jan_oct": 131039,
+        "swms_jan_nov": 143457,
+        "swms_recycling_total": 24248,
+        "swms_recycling_jan_oct": 20251,
+        "overflow_litter_bin_total": 1981,
+        "overflow_litter_bin_jan_oct": 1755,
+        "overflow_litter_bin_jan_nov": 1868,
+        "sidewalk_litter_total": 1938,
+        "sidewalk_litter_jan_oct": 1714,
+        "road_dumping_total": 6252,
+        "road_dumping_jan_oct": 5359,
+        "wrong_setout_mls_total": 2429,
+        "wrong_setout_mls_jan_oct": 2102,
+        "bin_upsize_lg_xl": 5506,
+        "bin_downsize_sm": 1872,
+        "litter_bin_related_types": {
+          "Litter / Bin / Overflow or Not Picked Up": 1981,
+          "Litter / Bin / Removal": 2,
+          "Litter / Bin / Reinstall|| Replace Missing": 2
+        }
+      },
+      "2025": {
+        "total_311_rows": 500269,
+        "date_min": "2025-01-01 00:01:05.0000000",
+        "date_max": "2025-12-31 23:59:32.0000000",
+        "swms_total": 170443,
+        "swms_jan_oct": 142510,
+        "swms_jan_nov": 155682,
+        "swms_recycling_total": 28397,
+        "swms_recycling_jan_oct": 23285,
+        "overflow_litter_bin_total": 2301,
+        "overflow_litter_bin_jan_oct": 2051,
+        "overflow_litter_bin_jan_nov": 2185,
+        "sidewalk_litter_total": 2251,
+        "sidewalk_litter_jan_oct": 2038,
+        "road_dumping_total": 6970,
+        "road_dumping_jan_oct": 6023,
+        "wrong_setout_mls_total": 2627,
+        "wrong_setout_mls_jan_oct": 2306,
+        "bin_upsize_lg_xl": 5678,
+        "bin_downsize_sm": 2010,
+        "litter_bin_related_types": {
+          "Litter / Bin / Overflow or Not Picked Up": 2301,
+          "Litter / Bin / Graffiti on Bin": 1,
+          "Litter / Bin / Removal": 1,
+          "Litter / Bin / Relocate": 1
+        }
+      },
+      "2026": {
+        "total_311_rows": 503139,
+        "date_min": "2026-01-01 00:21:51.0000000",
+        "date_max": "2026-11-30 23:56:01.0000000",
+        "swms_total": 121722,
+        "swms_jan_oct": 112841,
+        "swms_jan_nov": 121722,
+        "swms_recycling_total": 731,
+        "swms_recycling_jan_oct": 692,
+        "overflow_litter_bin_total": 2064,
+        "overflow_litter_bin_jan_oct": 1840,
+        "overflow_litter_bin_jan_nov": 2064,
+        "sidewalk_litter_total": 2334,
+        "sidewalk_litter_jan_oct": 2141,
+        "road_dumping_total": 6839,
+        "road_dumping_jan_oct": 6278,
+        "wrong_setout_mls_total": 2861,
+        "wrong_setout_mls_jan_oct": 2671,
+        "bin_upsize_lg_xl": 4671,
+        "bin_downsize_sm": 1498,
+        "litter_bin_related_types": {
+          "Clean up Overflowing Street Litter Bin": 2064,
+          "Litter / Bin / Removal": 1
+        }
+      }
+    },
+    "staff_report_att3_verification": {
+      "staff_report_2025_jan_oct": 2058,
+      "raw_311_2025_jan_oct": 2051,
+      "delta_2025": -7,
+      "staff_report_2026_jan_oct": 2016,
+      "raw_311_2026_jan_oct": 1840,
+      "delta_2026": -176
+    },
+    "yoy_circular_materials_check_jan_oct": {
+      "swms_2025_jan_oct": 142510,
+      "swms_2026_jan_oct": 112841,
+      "swms_yoy_pct": -20.82,
+      "swms_recycling_2025_jan_oct": 23285,
+      "swms_recycling_2026_jan_oct": 692,
+      "swms_recycling_yoy_pct": -97.03
+    },
+    "2026_monthly_swms": {
+      "2026-01": 15097,
+      "2026-02": 9285,
+      "2026-03": 10103,
+      "2026-04": 11007,
+      "2026-05": 11282,
+      "2026-06": 11579,
+      "2026-07": 12093,
+      "2026-08": 10850,
+      "2026-09": 11472,
+      "2026-10": 10073,
+      "2026-11": 8881
+    },
+    "2026_monthly_overflow_bin": {
+      "2026-01": 107,
+      "2026-02": 181,
+      "2026-03": 139,
+      "2026-04": 200,
+      "2026-05": 186,
+      "2026-06": 232,
+      "2026-07": 198,
+      "2026-08": 216,
+      "2026-09": 217,
+      "2026-10": 164,
+      "2026-11": 224
+    },
+    "2026_dow_overflow_bin": {
+      "Mon": 338,
+      "Fri": 312,
+      "Tue": 296,
+      "Wed": 285,
+      "Sat": 282,
+      "Thu": 277,
+      "Sun": 274
+    },
+    "2026_status_overflow_bin": {
+      "Completed": 1232,
+      "Cancelled": 827,
+      "Closed": 3,
+      "Unknown": 2
+    },
+    "2026_top_fsa_overflow_bin": [
+      {
+        "fsa": "Intersection",
+        "count": 893
+      },
+      {
+        "fsa": "M5V",
+        "count": 117
+      },
+      {
+        "fsa": "M5B",
+        "count": 77
+      },
+      {
+        "fsa": "M5A",
+        "count": 53
+      },
+      {
+        "fsa": "M5T",
+        "count": 49
+      },
+      {
+        "fsa": "M2N",
+        "count": 47
+      },
+      {
+        "fsa": "M4C",
+        "count": 31
+      },
+      {
+        "fsa": "M5G",
+        "count": 29
+      },
+      {
+        "fsa": "M4K",
+        "count": 28
+      },
+      {
+        "fsa": "M4M",
+        "count": 24
+      },
+      {
+        "fsa": "M4Y",
+        "count": 23
+      },
+      {
+        "fsa": "M5M",
+        "count": 23
+      },
+      {
+        "fsa": "M5J",
+        "count": 22
+      },
+      {
+        "fsa": "M5E",
+        "count": 22
+      },
+      {
+        "fsa": "M1S",
+        "count": 21
+      }
+    ],
+    "2026_top_fsa_sidewalk_litter": [
+      {
+        "fsa": "Intersection",
+        "count": 1136
+      },
+      {
+        "fsa": "M2N",
+        "count": 92
+      },
+      {
+        "fsa": "M5B",
+        "count": 68
+      },
+      {
+        "fsa": "M6J",
+        "count": 61
+      },
+      {
+        "fsa": "M5A",
+        "count": 54
+      },
+      {
+        "fsa": "M5J",
+        "count": 38
+      },
+      {
+        "fsa": "M4Y",
+        "count": 37
+      },
+      {
+        "fsa": "M5V",
+        "count": 36
+      },
+      {
+        "fsa": "M5H",
+        "count": 33
+      },
+      {
+        "fsa": "M6H",
+        "count": 32
+      },
+      {
+        "fsa": "M5C",
+        "count": 31
+      },
+      {
+        "fsa": "M4C",
+        "count": 23
+      },
+      {
+        "fsa": "M5T",
+        "count": 22
+      },
+      {
+        "fsa": "M4M",
+        "count": 19
+      },
+      {
+        "fsa": "M2M",
+        "count": 19
+      }
+    ],
+    "2026_top_fsa_road_dumping": [
+      {
+        "fsa": "Intersection",
+        "count": 1716
+      },
+      {
+        "fsa": "M5A",
+        "count": 292
+      },
+      {
+        "fsa": "M5H",
+        "count": 288
+      },
+      {
+        "fsa": "M6J",
+        "count": 218
+      },
+      {
+        "fsa": "M5J",
+        "count": 176
+      },
+      {
+        "fsa": "M5T",
+        "count": 172
+      },
+      {
+        "fsa": "M6H",
+        "count": 166
+      },
+      {
+        "fsa": "M5B",
+        "count": 162
+      },
+      {
+        "fsa": "M6G",
+        "count": 154
+      },
+      {
+        "fsa": "M5V",
+        "count": 127
+      },
+      {
+        "fsa": "M5C",
+        "count": 127
+      },
+      {
+        "fsa": "M5S",
+        "count": 100
+      },
+      {
+        "fsa": "M4C",
+        "count": 97
+      },
+      {
+        "fsa": "M5E",
+        "count": 97
+      },
+      {
+        "fsa": "M6P",
+        "count": 96
+      }
+    ],
+    "2026_top_intersections_overflow_bin": [
+      {
+        "intersection": "Cherry St & Front St E",
+        "count": 8
+      },
+      {
+        "intersection": "Brookmere Rd & Kipling Ave",
+        "count": 7
+      },
+      {
+        "intersection": "Adelaide St W & Widmer St",
+        "count": 6
+      },
+      {
+        "intersection": "Broadview Ave & Mountstephen St",
+        "count": 6
+      },
+      {
+        "intersection": "Chipping Rd & Don Mills Rd",
+        "count": 6
+      },
+      {
+        "intersection": "Dufferin St & St Clair Ave W",
+        "count": 6
+      },
+      {
+        "intersection": "Roncesvalles Ave & Wright Ave",
+        "count": 6
+      },
+      {
+        "intersection": "Fred Bland Cres & McCowan Rd",
+        "count": 6
+      },
+      {
+        "intersection": "Jane St & Wilson Ave",
+        "count": 6
+      },
+      {
+        "intersection": "Broadoaks Dr & Keele St",
+        "count": 6
+      },
+      {
+        "intersection": "Grant St & Kintyre Ave",
+        "count": 6
+      },
+      {
+        "intersection": "Dundas St E & Munro St",
+        "count": 5
+      },
+      {
+        "intersection": "Kipling Ave & Wingrove Hill",
+        "count": 5
+      },
+      {
+        "intersection": "Bloor St W & Islington Ave",
+        "count": 5
+      },
+      {
+        "intersection": "Livingston Rd & Westlake Rd",
+        "count": 5
+      },
+      {
+        "intersection": "Steeles Ave W & Yonge St",
+        "count": 5
+      },
+      {
+        "intersection": "Lawrence Ave E & Warden Ave",
+        "count": 5
+      },
+      {
+        "intersection": "Avenue Rd & St Germain Ave",
+        "count": 5
+      },
+      {
+        "intersection": "Dufferin St & Eglinton Ave W",
+        "count": 5
+      },
+      {
+        "intersection": "Kingston Rd & Lawrence Ave E",
+        "count": 5
+      }
+    ],
+    "ward_2026": {
+      "1": {
+        "all_swms": 3062,
+        "overflow_bin": 42,
+        "sidewalk_litter": 74,
+        "road_dumping": 100,
+        "wrong_setout_mls": 145,
+        "bin_lid_damaged": 693,
+        "bin_upsize_lg_xl": 164,
+        "bin_downsize_sm": 74
+      },
+      "2": {
+        "all_swms": 4575,
+        "overflow_bin": 36,
+        "sidewalk_litter": 57,
+        "road_dumping": 82,
+        "wrong_setout_mls": 231,
+        "bin_lid_damaged": 955,
+        "bin_upsize_lg_xl": 263,
+        "bin_downsize_sm": 96
+      },
+      "3": {
+        "all_swms": 5394,
+        "overflow_bin": 91,
+        "sidewalk_litter": 92,
+        "road_dumping": 232,
+        "wrong_setout_mls": 85,
+        "bin_lid_damaged": 906,
+        "bin_upsize_lg_xl": 253,
+        "bin_downsize_sm": 67
+      },
+      "4": {
+        "all_swms": 7112,
+        "overflow_bin": 89,
+        "sidewalk_litter": 77,
+        "road_dumping": 295,
+        "wrong_setout_mls": 91,
+        "bin_lid_damaged": 1076,
+        "bin_upsize_lg_xl": 236,
+        "bin_downsize_sm": 38
+      },
+      "5": {
+        "all_swms": 4660,
+        "overflow_bin": 33,
+        "sidewalk_litter": 130,
+        "road_dumping": 227,
+        "wrong_setout_mls": 93,
+        "bin_lid_damaged": 738,
+        "bin_upsize_lg_xl": 208,
+        "bin_downsize_sm": 71
+      },
+      "6": {
+        "all_swms": 3998,
+        "overflow_bin": 58,
+        "sidewalk_litter": 88,
+        "road_dumping": 173,
+        "wrong_setout_mls": 103,
+        "bin_lid_damaged": 649,
+        "bin_upsize_lg_xl": 185,
+        "bin_downsize_sm": 53
+      },
+      "7": {
+        "all_swms": 2904,
+        "overflow_bin": 37,
+        "sidewalk_litter": 63,
+        "road_dumping": 179,
+        "wrong_setout_mls": 129,
+        "bin_lid_damaged": 450,
+        "bin_upsize_lg_xl": 173,
+        "bin_downsize_sm": 65
+      },
+      "8": {
+        "all_swms": 6096,
+        "overflow_bin": 110,
+        "sidewalk_litter": 85,
+        "road_dumping": 209,
+        "wrong_setout_mls": 88,
+        "bin_lid_damaged": 1102,
+        "bin_upsize_lg_xl": 256,
+        "bin_downsize_sm": 55
+      },
+      "9": {
+        "all_swms": 7900,
+        "overflow_bin": 51,
+        "sidewalk_litter": 112,
+        "road_dumping": 410,
+        "wrong_setout_mls": 153,
+        "bin_lid_damaged": 1024,
+        "bin_upsize_lg_xl": 314,
+        "bin_downsize_sm": 69
+      },
+      "10": {
+        "all_swms": 4044,
+        "overflow_bin": 283,
+        "sidewalk_litter": 310,
+        "road_dumping": 960,
+        "wrong_setout_mls": 66,
+        "bin_lid_damaged": 168,
+        "bin_upsize_lg_xl": 63,
+        "bin_downsize_sm": 9
+      },
+      "11": {
+        "all_swms": 7449,
+        "overflow_bin": 166,
+        "sidewalk_litter": 134,
+        "road_dumping": 659,
+        "wrong_setout_mls": 141,
+        "bin_lid_damaged": 847,
+        "bin_upsize_lg_xl": 190,
+        "bin_downsize_sm": 28
+      },
+      "12": {
+        "all_swms": 6242,
+        "overflow_bin": 73,
+        "sidewalk_litter": 41,
+        "road_dumping": 140,
+        "wrong_setout_mls": 69,
+        "bin_lid_damaged": 1082,
+        "bin_upsize_lg_xl": 209,
+        "bin_downsize_sm": 43
+      },
+      "13": {
+        "all_swms": 4539,
+        "overflow_bin": 265,
+        "sidewalk_litter": 334,
+        "road_dumping": 1014,
+        "wrong_setout_mls": 85,
+        "bin_lid_damaged": 42,
+        "bin_upsize_lg_xl": 24,
+        "bin_downsize_sm": 11
+      },
+      "14": {
+        "all_swms": 7334,
+        "overflow_bin": 153,
+        "sidewalk_litter": 95,
+        "road_dumping": 363,
+        "wrong_setout_mls": 71,
+        "bin_lid_damaged": 795,
+        "bin_upsize_lg_xl": 229,
+        "bin_downsize_sm": 62
+      },
+      "15": {
+        "all_swms": 5046,
+        "overflow_bin": 59,
+        "sidewalk_litter": 38,
+        "road_dumping": 105,
+        "wrong_setout_mls": 31,
+        "bin_lid_damaged": 590,
+        "bin_upsize_lg_xl": 200,
+        "bin_downsize_sm": 60
+      },
+      "16": {
+        "all_swms": 2696,
+        "overflow_bin": 38,
+        "sidewalk_litter": 53,
+        "road_dumping": 82,
+        "wrong_setout_mls": 35,
+        "bin_lid_damaged": 389,
+        "bin_upsize_lg_xl": 110,
+        "bin_downsize_sm": 31
+      },
+      "17": {
+        "all_swms": 3539,
+        "overflow_bin": 22,
+        "sidewalk_litter": 31,
+        "road_dumping": 103,
+        "wrong_setout_mls": 143,
+        "bin_lid_damaged": 570,
+        "bin_upsize_lg_xl": 182,
+        "bin_downsize_sm": 82
+      },
+      "18": {
+        "all_swms": 3935,
+        "overflow_bin": 92,
+        "sidewalk_litter": 158,
+        "road_dumping": 180,
+        "wrong_setout_mls": 79,
+        "bin_lid_damaged": 543,
+        "bin_upsize_lg_xl": 187,
+        "bin_downsize_sm": 64
+      },
+      "19": {
+        "all_swms": 7298,
+        "overflow_bin": 77,
+        "sidewalk_litter": 89,
+        "road_dumping": 277,
+        "wrong_setout_mls": 80,
+        "bin_lid_damaged": 737,
+        "bin_upsize_lg_xl": 231,
+        "bin_downsize_sm": 63
+      },
+      "20": {
+        "all_swms": 5434,
+        "overflow_bin": 60,
+        "sidewalk_litter": 81,
+        "road_dumping": 271,
+        "wrong_setout_mls": 170,
+        "bin_lid_damaged": 778,
+        "bin_upsize_lg_xl": 233,
+        "bin_downsize_sm": 67
+      },
+      "21": {
+        "all_swms": 4210,
+        "overflow_bin": 41,
+        "sidewalk_litter": 41,
+        "road_dumping": 163,
+        "wrong_setout_mls": 164,
+        "bin_lid_damaged": 738,
+        "bin_upsize_lg_xl": 177,
+        "bin_downsize_sm": 80
+      },
+      "22": {
+        "all_swms": 2890,
+        "overflow_bin": 71,
+        "sidewalk_litter": 54,
+        "road_dumping": 120,
+        "wrong_setout_mls": 136,
+        "bin_lid_damaged": 508,
+        "bin_upsize_lg_xl": 119,
+        "bin_downsize_sm": 67
+      },
+      "23": {
+        "all_swms": 3004,
+        "overflow_bin": 34,
+        "sidewalk_litter": 29,
+        "road_dumping": 132,
+        "wrong_setout_mls": 156,
+        "bin_lid_damaged": 628,
+        "bin_upsize_lg_xl": 120,
+        "bin_downsize_sm": 83
+      },
+      "24": {
+        "all_swms": 3639,
+        "overflow_bin": 46,
+        "sidewalk_litter": 30,
+        "road_dumping": 157,
+        "wrong_setout_mls": 132,
+        "bin_lid_damaged": 706,
+        "bin_upsize_lg_xl": 163,
+        "bin_downsize_sm": 63
+      },
+      "25": {
+        "all_swms": 4722,
+        "overflow_bin": 37,
+        "sidewalk_litter": 38,
+        "road_dumping": 206,
+        "wrong_setout_mls": 185,
+        "bin_lid_damaged": 827,
+        "bin_upsize_lg_xl": 182,
+        "bin_downsize_sm": 97
+      }
+    }
+  },
+  "civic_lens_council_votes": {
+    "council_roster_ward_count": 25,
+    "ward_to_councillor_dec_2026": {
+      "1": "Vincent Crisanti",
+      "2": "Stephen Holyday",
+      "3": "Amber Morley",
+      "4": "Diana Chan McNally",
+      "5": "Chiara Padovani",
+      "6": "James Pasternak",
+      "7": "Anthony Perruzza",
+      "8": "Mike Colle",
+      "9": "Alejandra Bravo",
+      "10": "Ausma Malik",
+      "11": "Mike Layton",
+      "12": "Josh Matlow",
+      "13": "Curran Stikuts",
+      "14": "Sara Ehrhardt",
+      "15": "Rachel Chernos Lin",
+      "16": "Jon Burnside",
+      "17": "Shelley Carroll",
+      "18": "Lily Cheng",
+      "19": "Nate Erskine-Smith",
+      "20": "Parthi Kandavel",
+      "21": "Michael Thompson",
+      "22": "Nick Mantas",
+      "23": "Shaun Chen",
+      "24": "Paul Ainslie",
+      "25": "Neethan Shan"
+    },
+    "ex1_2_dec_2026_chow_referral": {
+      "outcome": "Recorded",
+      "tally": "18–2",
+      "mover": "Olivia Chow",
+      "in_favour": [
+        "Alejandra Bravo",
+        "Amber Morley",
+        "Ausma Malik",
+        "Chiara Padovani",
+        "Curran Stikuts",
+        "Diana Chan McNally",
+        "Jon Burnside",
+        "Lily Cheng",
+        "Michael Thompson",
+        "Mike Layton",
+        "Nate Erskine-Smith",
+        "Neethan Shan",
+        "Olivia Chow",
+        "Paul Ainslie",
+        "Rachel Chernos Lin",
+        "Sara Ehrhardt",
+        "Shaun Chen",
+        "Vincent Crisanti"
+      ],
+      "opposed": [
+        "James Pasternak",
+        "Stephen Holyday"
+      ],
+      "in_favour_wards": [
+        1,
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25
+      ],
+      "opposed_wards": [
+        2,
+        6
+      ]
+    },
+    "ex1_2_dec_2026_cheng_amendment": {
+      "outcome": "Carried",
+      "tally": "19–1",
+      "mover": "Lily Cheng",
+      "in_favour": [
+        "Alejandra Bravo",
+        "Amber Morley",
+        "Ausma Malik",
+        "Chiara Padovani",
+        "Curran Stikuts",
+        "Diana Chan McNally",
+        "James Pasternak",
+        "Jon Burnside",
+        "Lily Cheng",
+        "Michael Thompson",
+        "Mike Layton",
+        "Nate Erskine-Smith",
+        "Neethan Shan",
+        "Olivia Chow",
+        "Paul Ainslie",
+        "Rachel Chernos Lin",
+        "Sara Ehrhardt",
+        "Shaun Chen",
+        "Vincent Crisanti"
+      ],
+      "opposed": [
+        "Stephen Holyday"
+      ],
+      "in_favour_wards": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25
+      ],
+      "opposed_wards": [
+        2
+      ]
+    },
+    "ex1_2_dec_2026_holyday_extend_astral": {
+      "outcome": "Defeated",
+      "tally": "7–13",
+      "mover": "Stephen Holyday",
+      "in_favour": [
+        "James Pasternak",
+        "Jon Burnside",
+        "Lily Cheng",
+        "Michael Thompson",
+        "Rachel Chernos Lin",
+        "Stephen Holyday",
+        "Vincent Crisanti"
+      ],
+      "opposed": [
+        "Alejandra Bravo",
+        "Amber Morley",
+        "Ausma Malik",
+        "Chiara Padovani",
+        "Curran Stikuts",
+        "Diana Chan McNally",
+        "Mike Layton",
+        "Nate Erskine-Smith",
+        "Neethan Shan",
+        "Olivia Chow",
+        "Paul Ainslie",
+        "Sara Ehrhardt",
+        "Shaun Chen"
+      ],
+      "in_favour_wards": [
+        1,
+        2,
+        6,
+        15,
+        16,
+        18,
+        21
+      ],
+      "opposed_wards": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        13,
+        14,
+        19,
+        23,
+        24,
+        25
+      ],
+      "absent_wards": [
+        7,
+        8,
+        12,
+        17,
+        20,
+        22
+      ],
+      "absent_councillors": [
+        "Anthony Perruzza",
+        "Mike Colle",
+        "Josh Matlow",
+        "Shelley Carroll",
+        "Parthi Kandavel",
+        "Nick Mantas"
+      ]
+    },
+    "ia36_1_feb_2026_saxe_blue_bin_litter": {
+      "outcome": "Defeated",
+      "tally": "9–15",
+      "mover": "Dianne Saxe",
+      "in_favour": [
+        "Dianne Saxe",
+        "James Pasternak",
+        "Jon Burnside",
+        "Josh Matlow",
+        "Lily Cheng",
+        "Michael Thompson",
+        "Parthi Kandavel",
+        "Paul Ainslie",
+        "Vincent Crisanti"
+      ],
+      "opposed": [
+        "Alejandra Bravo",
+        "Amber Morley",
+        "Anthony Perruzza",
+        "Chris Moise",
+        "Frances Nunziata",
+        "Gord Perks",
+        "Jamaal Myers",
+        "Mike Colle",
+        "Neethan Shan",
+        "Nick Mantas",
+        "Olivia Chow",
+        "Paula Fletcher",
+        "Rachel Chernos Lin",
+        "Shelley Carroll",
+        "Stephen Holyday"
+      ],
+      "in_favour_wards": [
+        1,
+        6,
+        12,
+        16,
+        18,
+        20,
+        21,
+        24
+      ],
+      "opposed_wards": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        15,
+        17,
+        22,
+        25
+      ]
+    }
+  },
+  "tobids_swms_contracts": {
+    "total_tobids_rows": 7875,
+    "columns": [
+      "_id",
+      "Document Number",
+      "RFx (Solicitation) Type",
+      "High Level Category",
+      "Award",
+      "Award Authority Obtained Date",
+      "Division",
+      "Buyer Name",
+      "Buyer Email",
+      "Buyer Phone Number",
+      "Solicitation Document Description",
+      "Supplier Address",
+      "Wards"
+    ],
+    "swms_unique_documents": 284,
+    "swms_total_disclosed_cad": 1653493941.91,
+    "litter_or_street_furniture_contracts": [
+      {
+        "document_number": "5644258660",
+        "rfx_type": "RFP",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-07-17",
+        "suppliers": [
+          "AET GROUP INC"
+        ],
+        "award_amount_cad": 2436900.0,
+        "description_preview": "This RFP is an invitation by the City of Toronto (the “City”) to prospective suppliers to submit Bids for the delivery of Waste Composition Audits for Single Family, Multi-Residential, Litter, Litter Bin, Parks, and Non-Residential Waste Ma"
+      },
+      {
+        "document_number": "5388639327",
+        "rfx_type": "RFQ",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-03-09",
+        "suppliers": [
+          "SQM JANITORIAL SERVICES INC"
+        ],
+        "award_amount_cad": 221982.0,
+        "description_preview": "Request for Quotations for Pressure Washing and Graffiti Removal of Bins in City Parks. RFQ response deadline December 16, 2025 12.00 PM Toronto Local Time. Pre-Bid meeting information: N/A"
+      },
+      {
+        "document_number": "5166709872",
+        "rfx_type": "RFP",
+        "division": "Transportation Services",
+        "award_date": "2025-08-28",
+        "suppliers": [
+          "Ernst & Young LLP"
+        ],
+        "award_amount_cad": 403261.88,
+        "description_preview": "Request for Proposals for Street Furniture Business Review and Advisory Services within the City of Toronto"
+      }
+    ],
+    "recent_swms_contracts_top15": [
+      {
+        "document_number": "5840332838",
+        "rfx_type": "RFP",
+        "division": "311 Toronto,Children's Services,City Clerk's Office,City Manager's Office,City Planning,Court Services,Economic Development & Culture,Employment & Social Services,Engineering & Construction Services,Environment & Climate,Fire Services,Housing Secretariat,Legal Services,Municipal Licensing & Standards,Parks, Forestry & Recreation,Purchasing & Materials Management,Revenue Services,Seniors Services and Long-Term Care,Shelter, Support & Housing Administration,Social Development, Finance & Administration,Solid Waste Management Services,Technology Services,Toronto Building,Toronto Paramedic Services,Toronto Public Health,Toronto Water,Transportation Services",
+        "award_date": "2026-11-26",
+        "suppliers": [
+          "ALL LANGUAGES LTD"
+        ],
+        "award_amount_cad": 466733.58,
+        "description_preview": "This RFP is an invitation by the City of Toronto (the “City”) to prospective suppliers to submit Bids for the Provision of Translation, Proofreading, Layout, Formatting and Revision Services to Provide Residents Access to the City's Program"
+      },
+      {
+        "document_number": "5723499543",
+        "rfx_type": "RFQ",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-11-06",
+        "suppliers": [
+          "RECYC-MATELAS/MATTRESSES INC"
+        ],
+        "award_amount_cad": 2441867.0,
+        "description_preview": "This Request for Quotation (the “RFQ”) is an invitation by the City of Toronto (the “City”) to prospective Suppliers to submit bids for Processing Services to disassemble up to 3,700 tonnes of Mattresses annually and recover component parts"
+      },
+      {
+        "document_number": "5521920369",
+        "rfx_type": "RFQ",
+        "division": "Parks, Forestry & Recreation,Solid Waste Management Services,Toronto Water,Transportation Services",
+        "award_date": "2026-10-16",
+        "suppliers": [
+          "ONTARIO REDIMIX, A DIVISION OF CRH CANADA GROUP INC"
+        ],
+        "award_amount_cad": 285804.05,
+        "description_preview": "The scope of this RFQ includes the supply, delivery and unloading of Portland Cement Ready Mixed Concrete to various locations within the City of Toronto, as and when required."
+      },
+      {
+        "document_number": "5638028942",
+        "rfx_type": "RFT",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-10-13",
+        "suppliers": [
+          "MARTINWAY CONTRACTING LTD"
+        ],
+        "award_amount_cad": 7140575.0,
+        "description_preview": "The Work, as further described in Part 3 (DRAWINGS AND SPECIFICATIONS) and the Contract (the \"Project\"). In brief summary, the Work is comprised of but not limited to Operations and Training Modular Building Construction at Keele Valley Clo"
+      },
+      {
+        "document_number": "5520561557",
+        "rfx_type": "NRFP",
+        "division": "Children's Services,Corporate Real Estate Management,Fire Services,Municipal Licensing & Standards,Shelter, Support & Housing Administration,Solid Waste Management Services",
+        "award_date": "2026-10-07",
+        "suppliers": [
+          "SUNSHINE GROUNDS CARE 2192222 ONTARIO INC",
+          "FOREST RIDGE LANDSCAPING INC",
+          "MR. MOW IT ALL CORP."
+        ],
+        "award_amount_cad": 1519930.07,
+        "description_preview": "See Part 3"
+      },
+      {
+        "document_number": "5634455529",
+        "rfx_type": "RFT",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-10-06",
+        "suppliers": [
+          "7850891 CANADA INC EGNATIA PAVING"
+        ],
+        "award_amount_cad": 4593056.0,
+        "description_preview": "The Work, as further described in Part 3 (DRAWINGS AND SPECIFICATIONS) and the Contract (the \"Project\"). In brief summary, the Work is comprised of but not limited to Dufferin Transfer Station & Dufferin Maintenance Yard – Pavement Rehabili"
+      },
+      {
+        "document_number": "5591727909",
+        "rfx_type": "RFQ",
+        "division": "Municipal Licensing & Standards,Seniors Services and Long-Term Care,Solid Waste Management Services,Toronto Public Health",
+        "award_date": "2026-10-06",
+        "suppliers": [
+          "LEVITT-SAFETY LIMITED"
+        ],
+        "award_amount_cad": 288487.5,
+        "description_preview": "This Request for Quotation is an invitation by the City of Toronto to prospective Suppliers to submit Bids for quantitative respirator fit testing services for various City divisions."
+      },
+      {
+        "document_number": "5753439024",
+        "rfx_type": "RFQ",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-09-24",
+        "suppliers": [
+          "PEFFERLAW PEAT PRODUCTS INC."
+        ],
+        "award_amount_cad": 1773682.0,
+        "description_preview": "This Request for Quotation (the “RFQ”) is an invitation by the City of Toronto (the “City”) to prospective Suppliers to submit bids for Processing Services for up to 15,000 tonnes annually of Yard Waste Material with City Haulage Services ("
+      },
+      {
+        "document_number": "5538317789",
+        "rfx_type": "RFP",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-09-23",
+        "suppliers": [
+          "WSP CANADA INC"
+        ],
+        "award_amount_cad": 1915970.0,
+        "description_preview": "This RFP is an invitation by the City of Toronto (the “City”) to prospective suppliers to submit Bids for Hydrogeological Services for Brock West Landfill, as further described in Part 3 (Requirements for Deliverables) and Part 2 the Agreem"
+      },
+      {
+        "document_number": "5458147466",
+        "rfx_type": "RFT",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-09-08",
+        "suppliers": [
+          "AINSWORTH INC."
+        ],
+        "award_amount_cad": 3795323.0,
+        "description_preview": "This RFT is an invitation by the City: For for Electrical Upgrade Project at Commissioners Transfer Station to prospective Suppliers to submit bids for the performance of the Work, as further described in Part 3 (DRAWINGS AND SPECIFICATIONS"
+      },
+      {
+        "document_number": "5782645604",
+        "rfx_type": "OTP",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-09-01",
+        "suppliers": [
+          "T&W Bauman Enterprises Inc.,"
+        ],
+        "award_amount_cad": 34632.0,
+        "description_preview": "Offers are invited for the provision of all labour, material, and equipment required for the purchase, pick-up, transport, and recycling of scrap lead-acid automotive batteries from various City of Toronto Solid Waste Management Transfer St"
+      },
+      {
+        "document_number": "5670291719",
+        "rfx_type": "RFQ",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-08-27",
+        "suppliers": [
+          "EXCEL FUEL INC"
+        ],
+        "award_amount_cad": 2670209.0,
+        "description_preview": "This Request for Quotation (the “RFQ”) is an invitation by the City of Toronto (the “City”) to prospective Suppliers to submit bids for the non-exclusive supply of mobile Pressurized Hot Water Washing, Degreasing and Aluminum Brightening of"
+      },
+      {
+        "document_number": "5470683139",
+        "rfx_type": "RFT",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-08-26",
+        "suppliers": [
+          "SUTHERLAND-SCHULTZ LTD"
+        ],
+        "award_amount_cad": 1098791.0,
+        "description_preview": "This RFT is an invitation by the City to prospective Suppliers to submit bids for the performance of the Work, as further described in Part 3 (DRAWINGS AND SPECIFICATIONS) and the Contract (the \"Project\"). In brief summary, the Work include"
+      },
+      {
+        "document_number": "5515298140",
+        "rfx_type": "RFP",
+        "division": "Solid Waste Management Services",
+        "award_date": "2026-08-25",
+        "suppliers": [
+          "WSP CANADA INC"
+        ],
+        "award_amount_cad": 5129940.0,
+        "description_preview": "This RFP is an invitation by the City of Toronto (the “City”) to prospective suppliers to submit Bids for Keele Valley Landfill Regulatory Site Reporting (2026-30), as further described in Part 3 (Requirements for Deliverables)"
+      },
+      {
+        "document_number": "5654537710",
+        "rfx_type": "RFQ",
+        "division": "Corporate Real Estate Management,Fire Services,Fleet Services,Parks, Forestry & Recreation,Solid Waste Management Services,Toronto Water",
+        "award_date": "2026-07-27",
+        "suppliers": [
+          "BLOWIT LTD"
+        ],
+        "award_amount_cad": 200777.0,
+        "description_preview": "The City of Toronto’s various divisions are bringing forward a Request for Quotations for the non-exclusive supply and delivery of Welding Gases, other Industrial Gases and Ancillary Supplies as further explained in the RFQ documents."
+      }
+    ]
+  },
+  "program_unit_economics": {
+    "ten_year_operating_cost_cad": 438400000,
+    "years": 10,
+    "span": "2027-2036",
+    "new_swms_ftes": 105,
+    "new_fleet_ftes": 3,
+    "total_new_ftes": 108,
+    "dedicated_vehicles": 60,
+    "astral_contract_expiry": "2027-08-31",
+    "swms_takeover_target": "2027-09-01",
+    "primary_depot_name": "Ellesmere Yard (2000 Midland Avenue, Ward 21)",
+    "primary_depot_lat": 43.7764,
+    "primary_depot_lon": -79.277,
+    "annualized_operating_cost_cad": 43840000.0,
+    "cost_per_total_bin_per_year_cad": 4187.6,
+    "cost_per_existing_bin_per_year_cad": 4685.26,
+    "existing_bins_per_swms_fte": 89.1,
+    "existing_bins_per_vehicle": 155.9,
+    "swms_2026_approved_gross_operating_cad": 406468378,
+    "ex1_2_annual_share_of_2026_swms_operating_pct": 10.79,
+    "swms_2026_2035_capital_plan_cad": 1454654720
+  },
+  "statistical_cross_checks": {
+    "ward_correlations_25": {
+      "removed_pct_vs_overflow_per_10k": {
+        "n": 25,
+        "pearson_r": 0.4472,
+        "pearson_p": 0.0234,
+        "spearman_rho": 0.3812,
+        "spearman_p": 0.062,
+        "x_label": "removed_pct",
+        "y_label": "overflow_per_10k"
+      },
+      "removed_pct_vs_overflow_per_100_bins": {
+        "n": 25,
+        "pearson_r": 0.4628,
+        "pearson_p": 0.0206,
+        "spearman_rho": 0.4038,
+        "spearman_p": 0.0497,
+        "x_label": "removed_pct",
+        "y_label": "overflow_per_100_existing_bins"
+      },
+      "existing_bins_per_10k_vs_overflow_per_10k": {
+        "n": 25,
+        "pearson_r": 0.6407,
+        "pearson_p": 0.0003,
+        "spearman_rho": 0.4593,
+        "spearman_p": 0.0234,
+        "x_label": "existing_bins_per_10k",
+        "y_label": "overflow_per_10k"
+      },
+      "existing_bins_per_10k_vs_sidewalk_litter_per_10k": {
+        "n": 25,
+        "pearson_r": 0.6357,
+        "pearson_p": 0.0004,
+        "spearman_rho": 0.6582,
+        "spearman_p": 0.0004,
+        "x_label": "existing_bins_per_10k",
+        "y_label": "sidewalk_litter_per_10k"
+      },
+      "existing_7day_pct_vs_overflow_per_100_bins": {
+        "n": 25,
+        "pearson_r": 0.7995,
+        "pearson_p": 0.0001,
+        "spearman_rho": 0.7241,
+        "spearman_p": 0.0001,
+        "x_label": "existing_7day_pct",
+        "y_label": "overflow_per_100_existing_bins"
+      },
+      "bia_share_pct_vs_overflow_per_100_bins": {
+        "n": 25,
+        "pearson_r": 0.5738,
+        "pearson_p": 0.0026,
+        "spearman_rho": 0.4749,
+        "spearman_p": 0.0182,
+        "x_label": "bia_share_pct",
+        "y_label": "overflow_per_100_existing_bins"
+      },
+      "km_from_ellesmere_vs_existing_bins": {
+        "n": 25,
+        "pearson_r": 0.6975,
+        "pearson_p": 0.0002,
+        "spearman_rho": 0.7578,
+        "spearman_p": 0.0001,
+        "x_label": "mean_km_from_ellesmere",
+        "y_label": "existing_bins"
+      },
+      "km_from_ellesmere_vs_overflow_per_10k": {
+        "n": 25,
+        "pearson_r": 0.1334,
+        "pearson_p": 0.5316,
+        "spearman_rho": 0.0892,
+        "spearman_p": 0.6679,
+        "x_label": "mean_km_from_ellesmere",
+        "y_label": "overflow_per_10k"
+      },
+      "wrong_setout_mls_vs_overflow_per_10k": {
+        "n": 25,
+        "pearson_r": -0.3861,
+        "pearson_p": 0.0583,
+        "spearman_rho": -0.4774,
+        "spearman_p": 0.0164,
+        "x_label": "wrong_setout_mls_per_10k",
+        "y_label": "overflow_per_10k"
+      }
+    },
+    "holyday_astral_extension_vote_comparison": {
+      "overflow_per_10k": {
+        "n_group1": 7,
+        "n_group2": 12,
+        "mean_group1": 4.79,
+        "median_group1": 4.03,
+        "mean_group2": 9.66,
+        "median_group2": 6.8,
+        "diff_means": -4.88,
+        "ratio_means": 2.02,
+        "perm_p_two_sided": 0.0976
+      },
+      "overflow_per_100_existing_bins": {
+        "n_group1": 7,
+        "n_group2": 12,
+        "mean_group1": 15.84,
+        "median_group1": 13.98,
+        "mean_group2": 24.18,
+        "median_group2": 21.34,
+        "diff_means": -8.34,
+        "ratio_means": 1.53,
+        "perm_p_two_sided": 0.1656
+      },
+      "sidewalk_litter_per_10k": {
+        "n_group1": 7,
+        "n_group2": 12,
+        "mean_group1": 6.58,
+        "median_group1": 5.62,
+        "mean_group2": 10.62,
+        "median_group2": 8.64,
+        "diff_means": -4.04,
+        "ratio_means": 1.61,
+        "perm_p_two_sided": 0.22
+      },
+      "road_dumping_per_10k": {
+        "n_group1": 7,
+        "n_group2": 12,
+        "mean_group1": 11.55,
+        "median_group1": 10.39,
+        "mean_group2": 36.28,
+        "median_group2": 26.85,
+        "diff_means": -24.73,
+        "ratio_means": 3.14,
+        "perm_p_two_sided": 0.016
+      },
+      "removed_pct": {
+        "n_group1": 7,
+        "n_group2": 12,
+        "mean_group1": 9.07,
+        "median_group1": 9.24,
+        "mean_group2": 9.15,
+        "median_group2": 7.27,
+        "diff_means": -0.08,
+        "ratio_means": 1.01,
+        "perm_p_two_sided": 0.9717
+      },
+      "existing_bins": {
+        "n_group1": 7,
+        "n_group2": 12,
+        "mean_group1": 346.71,
+        "median_group1": 344.0,
+        "mean_group2": 421.0,
+        "median_group2": 425.5,
+        "diff_means": -74.29,
+        "ratio_means": 1.21,
+        "perm_p_two_sided": 0.1504
+      },
+      "existing_7day_pct": {
+        "n_group1": 7,
+        "n_group2": 12,
+        "mean_group1": 7.29,
+        "median_group1": 0.4,
+        "mean_group2": 36.81,
+        "median_group2": 30.3,
+        "diff_means": -29.52,
+        "ratio_means": 5.05,
+        "perm_p_two_sided": 0.0485
+      },
+      "mean_km_from_ellesmere": {
+        "n_group1": 7,
+        "n_group2": 12,
+        "mean_group1": 13.93,
+        "median_group1": 11.26,
+        "mean_group2": 14.41,
+        "median_group2": 15.54,
+        "diff_means": -0.48,
+        "ratio_means": 1.03,
+        "perm_p_two_sided": 0.8894
+      },
+      "wrong_setout_mls_per_10k": {
+        "n_group1": 7,
+        "n_group2": 12,
+        "mean_group1": 10.02,
+        "median_group1": 9.59,
+        "mean_group2": 10.43,
+        "median_group2": 8.36,
+        "diff_means": -0.41,
+        "ratio_means": 1.04,
+        "perm_p_two_sided": 0.8629
+      },
+      "group_summaries": {
+        "in_favour_wards": [
+          "01 Etobicoke North (Vincent Crisanti)",
+          "02 Etobicoke Centre (Stephen Holyday)",
+          "06 York Centre (James Pasternak)",
+          "15 Don Valley West (Rachel Chernos Lin)",
+          "16 Don Valley East (Jon Burnside)",
+          "18 Willowdale (Lily Cheng)",
+          "21 Scarborough Centre (Michael Thompson)"
+        ],
+        "opposed_wards": [
+          "03 Etobicoke-Lakeshore (Amber Morley)",
+          "04 Parkdale-High Park (Diana Chan McNally)",
+          "05 York South-Weston (Chiara Padovani)",
+          "09 Davenport (Alejandra Bravo)",
+          "10 Spadina-Fort York (Ausma Malik)",
+          "11 University-Rosedale (Mike Layton)",
+          "13 Toronto Centre (Curran Stikuts)",
+          "14 Toronto-Danforth (Sara Ehrhardt)",
+          "19 Beaches-East York (Nate Erskine-Smith)",
+          "23 Scarborough North (Shaun Chen)",
+          "24 Scarborough-Guildwood (Paul Ainslie)",
+          "25 Scarborough-Rouge Park (Neethan Shan)"
+        ],
+        "absent_wards": [
+          "07 Humber River-Black Creek (Anthony Perruzza)",
+          "08 Eglinton-Lawrence (Mike Colle)",
+          "12 Toronto-St. Paul's (Josh Matlow)",
+          "17 Don Valley North (Shelley Carroll)",
+          "20 Scarborough Southwest (Parthi Kandavel)",
+          "22 Scarborough-Agincourt (Nick Mantas)"
+        ]
+      }
+    }
+  },
+  "wards_25_table": [
+    {
+      "ward_number": 13,
+      "ward_name": "Toronto Centre",
+      "population_2021": 116930,
+      "councillor_dec_2026": "Curran Stikuts",
+      "total_bins": 624,
+      "existing_bins": 550,
+      "temporarily_removed": 74,
+      "removed_pct": 11.86,
+      "existing_bins_per_10k": 47.04,
+      "existing_7day_pct": 59.6,
+      "weekly_collections_existing": 3366,
+      "bia_share_pct": 53.8,
+      "open_data_wr1_wr2_pct": 47.8,
+      "mean_km_from_ellesmere": 15.29,
+      "overflow_bin_2026_ytd": 265,
+      "overflow_per_10k": 22.66,
+      "overflow_per_100_existing_bins": 48.18,
+      "sidewalk_litter_2026_ytd": 334,
+      "sidewalk_litter_per_10k": 28.56,
+      "road_dumping_2026_ytd": 1014,
+      "road_dumping_per_10k": 86.72,
+      "wrong_setout_mls_2026_ytd": 85,
+      "wrong_setout_mls_per_10k": 7.27,
+      "all_swms_2026_ytd": 4539,
+      "all_swms_per_10k": 388.18,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 10,
+      "ward_name": "Spadina-Fort York",
+      "population_2021": 135400,
+      "councillor_dec_2026": "Ausma Malik",
+      "total_bins": 705,
+      "existing_bins": 568,
+      "temporarily_removed": 137,
+      "removed_pct": 19.43,
+      "existing_bins_per_10k": 41.95,
+      "existing_7day_pct": 96.5,
+      "weekly_collections_existing": 3908,
+      "bia_share_pct": 70.1,
+      "open_data_wr1_wr2_pct": 58.9,
+      "mean_km_from_ellesmere": 17.51,
+      "overflow_bin_2026_ytd": 283,
+      "overflow_per_10k": 20.9,
+      "overflow_per_100_existing_bins": 49.82,
+      "sidewalk_litter_2026_ytd": 310,
+      "sidewalk_litter_per_10k": 22.9,
+      "road_dumping_2026_ytd": 960,
+      "road_dumping_per_10k": 70.9,
+      "wrong_setout_mls_2026_ytd": 66,
+      "wrong_setout_mls_per_10k": 4.87,
+      "all_swms_2026_ytd": 4044,
+      "all_swms_per_10k": 298.67,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 11,
+      "ward_name": "University-Rosedale",
+      "population_2021": 102385,
+      "councillor_dec_2026": "Mike Layton",
+      "total_bins": 607,
+      "existing_bins": 510,
+      "temporarily_removed": 97,
+      "removed_pct": 15.98,
+      "existing_bins_per_10k": 49.81,
+      "existing_7day_pct": 84.5,
+      "weekly_collections_existing": 3168,
+      "bia_share_pct": 53.2,
+      "open_data_wr1_wr2_pct": 58.2,
+      "mean_km_from_ellesmere": 15.79,
+      "overflow_bin_2026_ytd": 166,
+      "overflow_per_10k": 16.21,
+      "overflow_per_100_existing_bins": 32.55,
+      "sidewalk_litter_2026_ytd": 134,
+      "sidewalk_litter_per_10k": 13.09,
+      "road_dumping_2026_ytd": 659,
+      "road_dumping_per_10k": 64.36,
+      "wrong_setout_mls_2026_ytd": 141,
+      "wrong_setout_mls_per_10k": 13.77,
+      "all_swms_2026_ytd": 7449,
+      "all_swms_per_10k": 727.55,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 14,
+      "ward_name": "Toronto-Danforth",
+      "population_2021": 104555,
+      "councillor_dec_2026": "Sara Ehrhardt",
+      "total_bins": 496,
+      "existing_bins": 438,
+      "temporarily_removed": 58,
+      "removed_pct": 11.69,
+      "existing_bins_per_10k": 41.89,
+      "existing_7day_pct": 70.5,
+      "weekly_collections_existing": 2454,
+      "bia_share_pct": 37.5,
+      "open_data_wr1_wr2_pct": 70.4,
+      "mean_km_from_ellesmere": 12.36,
+      "overflow_bin_2026_ytd": 153,
+      "overflow_per_10k": 14.63,
+      "overflow_per_100_existing_bins": 34.93,
+      "sidewalk_litter_2026_ytd": 95,
+      "sidewalk_litter_per_10k": 9.09,
+      "road_dumping_2026_ytd": 363,
+      "road_dumping_per_10k": 34.72,
+      "wrong_setout_mls_2026_ytd": 71,
+      "wrong_setout_mls_per_10k": 6.79,
+      "all_swms_2026_ytd": 7334,
+      "all_swms_per_10k": 701.45,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 8,
+      "ward_name": "Eglinton-Lawrence",
+      "population_2021": 114820,
+      "councillor_dec_2026": "Mike Colle",
+      "total_bins": 450,
+      "existing_bins": 370,
+      "temporarily_removed": 80,
+      "removed_pct": 17.78,
+      "existing_bins_per_10k": 32.22,
+      "existing_7day_pct": 11.6,
+      "weekly_collections_existing": 1704,
+      "bia_share_pct": 23.8,
+      "open_data_wr1_wr2_pct": 80.9,
+      "mean_km_from_ellesmere": 14.39,
+      "overflow_bin_2026_ytd": 110,
+      "overflow_per_10k": 9.58,
+      "overflow_per_100_existing_bins": 29.73,
+      "sidewalk_litter_2026_ytd": 85,
+      "sidewalk_litter_per_10k": 7.4,
+      "road_dumping_2026_ytd": 209,
+      "road_dumping_per_10k": 18.2,
+      "wrong_setout_mls_2026_ytd": 88,
+      "wrong_setout_mls_per_10k": 7.66,
+      "all_swms_2026_ytd": 6096,
+      "all_swms_per_10k": 530.92,
+      "vote_ex1_2_chow_referral": "Absent",
+      "vote_ex1_2_cheng_amendment": "Absent",
+      "vote_ex1_2_holyday_extend_astral": "Absent"
+    },
+    {
+      "ward_number": 4,
+      "ward_name": "Parkdale-High Park",
+      "population_2021": 104715,
+      "councillor_dec_2026": "Diana Chan McNally",
+      "total_bins": 432,
+      "existing_bins": 400,
+      "temporarily_removed": 32,
+      "removed_pct": 7.41,
+      "existing_bins_per_10k": 38.2,
+      "existing_7day_pct": 27.5,
+      "weekly_collections_existing": 1858,
+      "bia_share_pct": 43.1,
+      "open_data_wr1_wr2_pct": 67.8,
+      "mean_km_from_ellesmere": 20.32,
+      "overflow_bin_2026_ytd": 89,
+      "overflow_per_10k": 8.5,
+      "overflow_per_100_existing_bins": 22.25,
+      "sidewalk_litter_2026_ytd": 77,
+      "sidewalk_litter_per_10k": 7.35,
+      "road_dumping_2026_ytd": 295,
+      "road_dumping_per_10k": 28.17,
+      "wrong_setout_mls_2026_ytd": 91,
+      "wrong_setout_mls_per_10k": 8.69,
+      "all_swms_2026_ytd": 7112,
+      "all_swms_per_10k": 679.18,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 18,
+      "ward_name": "Willowdale",
+      "population_2021": 117130,
+      "councillor_dec_2026": "Lily Cheng",
+      "total_bins": 327,
+      "existing_bins": 312,
+      "temporarily_removed": 15,
+      "removed_pct": 4.59,
+      "existing_bins_per_10k": 26.64,
+      "existing_7day_pct": 26.9,
+      "weekly_collections_existing": 1392,
+      "bia_share_pct": 29.7,
+      "open_data_wr1_wr2_pct": 82.0,
+      "mean_km_from_ellesmere": 11.26,
+      "overflow_bin_2026_ytd": 92,
+      "overflow_per_10k": 7.85,
+      "overflow_per_100_existing_bins": 29.49,
+      "sidewalk_litter_2026_ytd": 158,
+      "sidewalk_litter_per_10k": 13.49,
+      "road_dumping_2026_ytd": 180,
+      "road_dumping_per_10k": 15.37,
+      "wrong_setout_mls_2026_ytd": 79,
+      "wrong_setout_mls_per_10k": 6.74,
+      "all_swms_2026_ytd": 3935,
+      "all_swms_per_10k": 335.95,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "In Favour"
+    },
+    {
+      "ward_number": 19,
+      "ward_name": "Beaches-East York",
+      "population_2021": 108500,
+      "councillor_dec_2026": "Nate Erskine-Smith",
+      "total_bins": 379,
+      "existing_bins": 352,
+      "temporarily_removed": 27,
+      "removed_pct": 7.12,
+      "existing_bins_per_10k": 32.44,
+      "existing_7day_pct": 52.3,
+      "weekly_collections_existing": 1700,
+      "bia_share_pct": 35.6,
+      "open_data_wr1_wr2_pct": 61.7,
+      "mean_km_from_ellesmere": 10.37,
+      "overflow_bin_2026_ytd": 77,
+      "overflow_per_10k": 7.1,
+      "overflow_per_100_existing_bins": 21.88,
+      "sidewalk_litter_2026_ytd": 89,
+      "sidewalk_litter_per_10k": 8.2,
+      "road_dumping_2026_ytd": 277,
+      "road_dumping_per_10k": 25.53,
+      "wrong_setout_mls_2026_ytd": 80,
+      "wrong_setout_mls_per_10k": 7.37,
+      "all_swms_2026_ytd": 7298,
+      "all_swms_per_10k": 672.63,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 22,
+      "ward_name": "Scarborough-Agincourt",
+      "population_2021": 103690,
+      "councillor_dec_2026": "Nick Mantas",
+      "total_bins": 284,
+      "existing_bins": 237,
+      "temporarily_removed": 47,
+      "removed_pct": 16.55,
+      "existing_bins_per_10k": 22.86,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 833,
+      "bia_share_pct": 0.0,
+      "open_data_wr1_wr2_pct": 91.2,
+      "mean_km_from_ellesmere": 3.87,
+      "overflow_bin_2026_ytd": 71,
+      "overflow_per_10k": 6.85,
+      "overflow_per_100_existing_bins": 29.96,
+      "sidewalk_litter_2026_ytd": 54,
+      "sidewalk_litter_per_10k": 5.21,
+      "road_dumping_2026_ytd": 120,
+      "road_dumping_per_10k": 11.57,
+      "wrong_setout_mls_2026_ytd": 136,
+      "wrong_setout_mls_per_10k": 13.12,
+      "all_swms_2026_ytd": 2890,
+      "all_swms_per_10k": 278.72,
+      "vote_ex1_2_chow_referral": "Absent",
+      "vote_ex1_2_cheng_amendment": "Absent",
+      "vote_ex1_2_holyday_extend_astral": "Absent"
+    },
+    {
+      "ward_number": 3,
+      "ward_name": "Etobicoke-Lakeshore",
+      "population_2021": 139920,
+      "councillor_dec_2026": "Amber Morley",
+      "total_bins": 607,
+      "existing_bins": 577,
+      "temporarily_removed": 30,
+      "removed_pct": 4.94,
+      "existing_bins_per_10k": 41.24,
+      "existing_7day_pct": 33.1,
+      "weekly_collections_existing": 3021,
+      "bia_share_pct": 32.6,
+      "open_data_wr1_wr2_pct": 69.0,
+      "mean_km_from_ellesmere": 25.93,
+      "overflow_bin_2026_ytd": 91,
+      "overflow_per_10k": 6.5,
+      "overflow_per_100_existing_bins": 15.77,
+      "sidewalk_litter_2026_ytd": 92,
+      "sidewalk_litter_per_10k": 6.58,
+      "road_dumping_2026_ytd": 232,
+      "road_dumping_per_10k": 16.58,
+      "wrong_setout_mls_2026_ytd": 85,
+      "wrong_setout_mls_per_10k": 6.07,
+      "all_swms_2026_ytd": 5394,
+      "all_swms_per_10k": 385.51,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 12,
+      "ward_name": "Toronto-St. Paul's",
+      "population_2021": 114095,
+      "councillor_dec_2026": "Josh Matlow",
+      "total_bins": 417,
+      "existing_bins": 365,
+      "temporarily_removed": 52,
+      "removed_pct": 12.47,
+      "existing_bins_per_10k": 31.99,
+      "existing_7day_pct": 14.5,
+      "weekly_collections_existing": 1539,
+      "bia_share_pct": 54.4,
+      "open_data_wr1_wr2_pct": 73.9,
+      "mean_km_from_ellesmere": 14.54,
+      "overflow_bin_2026_ytd": 73,
+      "overflow_per_10k": 6.4,
+      "overflow_per_100_existing_bins": 20.0,
+      "sidewalk_litter_2026_ytd": 41,
+      "sidewalk_litter_per_10k": 3.59,
+      "road_dumping_2026_ytd": 140,
+      "road_dumping_per_10k": 12.27,
+      "wrong_setout_mls_2026_ytd": 69,
+      "wrong_setout_mls_per_10k": 6.05,
+      "all_swms_2026_ytd": 6242,
+      "all_swms_per_10k": 547.09,
+      "vote_ex1_2_chow_referral": "Absent",
+      "vote_ex1_2_cheng_amendment": "Absent",
+      "vote_ex1_2_holyday_extend_astral": "Absent"
+    },
+    {
+      "ward_number": 15,
+      "ward_name": "Don Valley West",
+      "population_2021": 101025,
+      "councillor_dec_2026": "Rachel Chernos Lin",
+      "total_bins": 303,
+      "existing_bins": 275,
+      "temporarily_removed": 28,
+      "removed_pct": 9.24,
+      "existing_bins_per_10k": 27.22,
+      "existing_7day_pct": 22.9,
+      "weekly_collections_existing": 1227,
+      "bia_share_pct": 19.8,
+      "open_data_wr1_wr2_pct": 71.3,
+      "mean_km_from_ellesmere": 10.33,
+      "overflow_bin_2026_ytd": 59,
+      "overflow_per_10k": 5.84,
+      "overflow_per_100_existing_bins": 21.45,
+      "sidewalk_litter_2026_ytd": 38,
+      "sidewalk_litter_per_10k": 3.76,
+      "road_dumping_2026_ytd": 105,
+      "road_dumping_per_10k": 10.39,
+      "wrong_setout_mls_2026_ytd": 31,
+      "wrong_setout_mls_per_10k": 3.07,
+      "all_swms_2026_ytd": 5046,
+      "all_swms_per_10k": 499.48,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "In Favour"
+    },
+    {
+      "ward_number": 20,
+      "ward_name": "Scarborough Southwest",
+      "population_2021": 110095,
+      "councillor_dec_2026": "Parthi Kandavel",
+      "total_bins": 335,
+      "existing_bins": 307,
+      "temporarily_removed": 28,
+      "removed_pct": 8.36,
+      "existing_bins_per_10k": 27.89,
+      "existing_7day_pct": 13.7,
+      "weekly_collections_existing": 1063,
+      "bia_share_pct": 6.3,
+      "open_data_wr1_wr2_pct": 77.3,
+      "mean_km_from_ellesmere": 7.5,
+      "overflow_bin_2026_ytd": 60,
+      "overflow_per_10k": 5.45,
+      "overflow_per_100_existing_bins": 19.54,
+      "sidewalk_litter_2026_ytd": 81,
+      "sidewalk_litter_per_10k": 7.36,
+      "road_dumping_2026_ytd": 271,
+      "road_dumping_per_10k": 24.62,
+      "wrong_setout_mls_2026_ytd": 170,
+      "wrong_setout_mls_per_10k": 15.44,
+      "all_swms_2026_ytd": 5434,
+      "all_swms_per_10k": 493.57,
+      "vote_ex1_2_chow_referral": "Absent",
+      "vote_ex1_2_cheng_amendment": "Absent",
+      "vote_ex1_2_holyday_extend_astral": "Absent"
+    },
+    {
+      "ward_number": 6,
+      "ward_name": "York Centre",
+      "population_2021": 107355,
+      "councillor_dec_2026": "James Pasternak",
+      "total_bins": 450,
+      "existing_bins": 415,
+      "temporarily_removed": 35,
+      "removed_pct": 7.78,
+      "existing_bins_per_10k": 38.66,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 1771,
+      "bia_share_pct": 34.2,
+      "open_data_wr1_wr2_pct": 76.9,
+      "mean_km_from_ellesmere": 15.55,
+      "overflow_bin_2026_ytd": 58,
+      "overflow_per_10k": 5.4,
+      "overflow_per_100_existing_bins": 13.98,
+      "sidewalk_litter_2026_ytd": 88,
+      "sidewalk_litter_per_10k": 8.2,
+      "road_dumping_2026_ytd": 173,
+      "road_dumping_per_10k": 16.11,
+      "wrong_setout_mls_2026_ytd": 103,
+      "wrong_setout_mls_per_10k": 9.59,
+      "all_swms_2026_ytd": 3998,
+      "all_swms_per_10k": 372.41,
+      "vote_ex1_2_chow_referral": "Opposed",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "In Favour"
+    },
+    {
+      "ward_number": 9,
+      "ward_name": "Davenport",
+      "population_2021": 104730,
+      "councillor_dec_2026": "Alejandra Bravo",
+      "total_bins": 462,
+      "existing_bins": 436,
+      "temporarily_removed": 26,
+      "removed_pct": 5.63,
+      "existing_bins_per_10k": 41.63,
+      "existing_7day_pct": 17.7,
+      "weekly_collections_existing": 1990,
+      "bia_share_pct": 53.2,
+      "open_data_wr1_wr2_pct": 79.0,
+      "mean_km_from_ellesmere": 17.95,
+      "overflow_bin_2026_ytd": 51,
+      "overflow_per_10k": 4.87,
+      "overflow_per_100_existing_bins": 11.7,
+      "sidewalk_litter_2026_ytd": 112,
+      "sidewalk_litter_per_10k": 10.69,
+      "road_dumping_2026_ytd": 410,
+      "road_dumping_per_10k": 39.15,
+      "wrong_setout_mls_2026_ytd": 153,
+      "wrong_setout_mls_per_10k": 14.61,
+      "all_swms_2026_ytd": 7900,
+      "all_swms_per_10k": 754.32,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 24,
+      "ward_name": "Scarborough-Guildwood",
+      "population_2021": 102755,
+      "councillor_dec_2026": "Paul Ainslie",
+      "total_bins": 232,
+      "existing_bins": 221,
+      "temporarily_removed": 11,
+      "removed_pct": 4.74,
+      "existing_bins_per_10k": 21.51,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 713,
+      "bia_share_pct": 0.0,
+      "open_data_wr1_wr2_pct": 86.6,
+      "mean_km_from_ellesmere": 5.26,
+      "overflow_bin_2026_ytd": 46,
+      "overflow_per_10k": 4.48,
+      "overflow_per_100_existing_bins": 20.81,
+      "sidewalk_litter_2026_ytd": 30,
+      "sidewalk_litter_per_10k": 2.92,
+      "road_dumping_2026_ytd": 157,
+      "road_dumping_per_10k": 15.28,
+      "wrong_setout_mls_2026_ytd": 132,
+      "wrong_setout_mls_per_10k": 12.85,
+      "all_swms_2026_ytd": 3639,
+      "all_swms_per_10k": 354.14,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 16,
+      "ward_name": "Don Valley East",
+      "population_2021": 94335,
+      "councillor_dec_2026": "Jon Burnside",
+      "total_bins": 296,
+      "existing_bins": 252,
+      "temporarily_removed": 44,
+      "removed_pct": 14.86,
+      "existing_bins_per_10k": 26.71,
+      "existing_7day_pct": 0.4,
+      "weekly_collections_existing": 785,
+      "bia_share_pct": 1.0,
+      "open_data_wr1_wr2_pct": 81.4,
+      "mean_km_from_ellesmere": 6.34,
+      "overflow_bin_2026_ytd": 38,
+      "overflow_per_10k": 4.03,
+      "overflow_per_100_existing_bins": 15.08,
+      "sidewalk_litter_2026_ytd": 53,
+      "sidewalk_litter_per_10k": 5.62,
+      "road_dumping_2026_ytd": 82,
+      "road_dumping_per_10k": 8.69,
+      "wrong_setout_mls_2026_ytd": 35,
+      "wrong_setout_mls_per_10k": 3.71,
+      "all_swms_2026_ytd": 2696,
+      "all_swms_per_10k": 285.79,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "In Favour"
+    },
+    {
+      "ward_number": 21,
+      "ward_name": "Scarborough Centre",
+      "population_2021": 111560,
+      "councillor_dec_2026": "Michael Thompson",
+      "total_bins": 390,
+      "existing_bins": 344,
+      "temporarily_removed": 46,
+      "removed_pct": 11.79,
+      "existing_bins_per_10k": 30.84,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 1012,
+      "bia_share_pct": 16.9,
+      "open_data_wr1_wr2_pct": 82.6,
+      "mean_km_from_ellesmere": 3.23,
+      "overflow_bin_2026_ytd": 41,
+      "overflow_per_10k": 3.68,
+      "overflow_per_100_existing_bins": 11.92,
+      "sidewalk_litter_2026_ytd": 41,
+      "sidewalk_litter_per_10k": 3.68,
+      "road_dumping_2026_ytd": 163,
+      "road_dumping_per_10k": 14.61,
+      "wrong_setout_mls_2026_ytd": 164,
+      "wrong_setout_mls_per_10k": 14.7,
+      "all_swms_2026_ytd": 4210,
+      "all_swms_per_10k": 377.38,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "In Favour"
+    },
+    {
+      "ward_number": 1,
+      "ward_name": "Etobicoke North",
+      "population_2021": 115120,
+      "councillor_dec_2026": "Vincent Crisanti",
+      "total_bins": 531,
+      "existing_bins": 470,
+      "temporarily_removed": 61,
+      "removed_pct": 11.49,
+      "existing_bins_per_10k": 40.83,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 1794,
+      "bia_share_pct": 4.5,
+      "open_data_wr1_wr2_pct": 78.7,
+      "mean_km_from_ellesmere": 25.52,
+      "overflow_bin_2026_ytd": 42,
+      "overflow_per_10k": 3.65,
+      "overflow_per_100_existing_bins": 8.94,
+      "sidewalk_litter_2026_ytd": 74,
+      "sidewalk_litter_per_10k": 6.43,
+      "road_dumping_2026_ytd": 100,
+      "road_dumping_per_10k": 8.69,
+      "wrong_setout_mls_2026_ytd": 145,
+      "wrong_setout_mls_per_10k": 12.6,
+      "all_swms_2026_ytd": 3062,
+      "all_swms_per_10k": 265.98,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "In Favour"
+    },
+    {
+      "ward_number": 25,
+      "ward_name": "Scarborough-Rouge Park",
+      "population_2021": 101485,
+      "councillor_dec_2026": "Neethan Shan",
+      "total_bins": 294,
+      "existing_bins": 282,
+      "temporarily_removed": 12,
+      "removed_pct": 4.08,
+      "existing_bins_per_10k": 27.79,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 902,
+      "bia_share_pct": 0.0,
+      "open_data_wr1_wr2_pct": 80.3,
+      "mean_km_from_ellesmere": 8.1,
+      "overflow_bin_2026_ytd": 37,
+      "overflow_per_10k": 3.65,
+      "overflow_per_100_existing_bins": 13.12,
+      "sidewalk_litter_2026_ytd": 38,
+      "sidewalk_litter_per_10k": 3.74,
+      "road_dumping_2026_ytd": 206,
+      "road_dumping_per_10k": 20.3,
+      "wrong_setout_mls_2026_ytd": 185,
+      "wrong_setout_mls_per_10k": 18.23,
+      "all_swms_2026_ytd": 4722,
+      "all_swms_per_10k": 465.29,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 23,
+      "ward_name": "Scarborough North",
+      "population_2021": 94025,
+      "councillor_dec_2026": "Shaun Chen",
+      "total_bins": 338,
+      "existing_bins": 303,
+      "temporarily_removed": 35,
+      "removed_pct": 10.36,
+      "existing_bins_per_10k": 32.23,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 865,
+      "bia_share_pct": 9.8,
+      "open_data_wr1_wr2_pct": 82.8,
+      "mean_km_from_ellesmere": 4.2,
+      "overflow_bin_2026_ytd": 34,
+      "overflow_per_10k": 3.62,
+      "overflow_per_100_existing_bins": 11.22,
+      "sidewalk_litter_2026_ytd": 29,
+      "sidewalk_litter_per_10k": 3.08,
+      "road_dumping_2026_ytd": 132,
+      "road_dumping_per_10k": 14.04,
+      "wrong_setout_mls_2026_ytd": 156,
+      "wrong_setout_mls_per_10k": 16.59,
+      "all_swms_2026_ytd": 3004,
+      "all_swms_per_10k": 319.49,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 7,
+      "ward_name": "Humber River-Black Creek",
+      "population_2021": 111200,
+      "councillor_dec_2026": "Anthony Perruzza",
+      "total_bins": 415,
+      "existing_bins": 338,
+      "temporarily_removed": 77,
+      "removed_pct": 18.55,
+      "existing_bins_per_10k": 30.4,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 1260,
+      "bia_share_pct": 28.9,
+      "open_data_wr1_wr2_pct": 81.0,
+      "mean_km_from_ellesmere": 20.24,
+      "overflow_bin_2026_ytd": 37,
+      "overflow_per_10k": 3.33,
+      "overflow_per_100_existing_bins": 10.95,
+      "sidewalk_litter_2026_ytd": 63,
+      "sidewalk_litter_per_10k": 5.67,
+      "road_dumping_2026_ytd": 179,
+      "road_dumping_per_10k": 16.1,
+      "wrong_setout_mls_2026_ytd": 129,
+      "wrong_setout_mls_per_10k": 11.6,
+      "all_swms_2026_ytd": 2904,
+      "all_swms_per_10k": 261.15,
+      "vote_ex1_2_chow_referral": "Absent",
+      "vote_ex1_2_cheng_amendment": "Absent",
+      "vote_ex1_2_holyday_extend_astral": "Absent"
+    },
+    {
+      "ward_number": 2,
+      "ward_name": "Etobicoke Centre",
+      "population_2021": 117200,
+      "councillor_dec_2026": "Stephen Holyday",
+      "total_bins": 373,
+      "existing_bins": 359,
+      "temporarily_removed": 14,
+      "removed_pct": 3.75,
+      "existing_bins_per_10k": 30.63,
+      "existing_7day_pct": 0.8,
+      "weekly_collections_existing": 1159,
+      "bia_share_pct": 1.3,
+      "open_data_wr1_wr2_pct": 80.7,
+      "mean_km_from_ellesmere": 25.29,
+      "overflow_bin_2026_ytd": 36,
+      "overflow_per_10k": 3.07,
+      "overflow_per_100_existing_bins": 10.03,
+      "sidewalk_litter_2026_ytd": 57,
+      "sidewalk_litter_per_10k": 4.86,
+      "road_dumping_2026_ytd": 82,
+      "road_dumping_per_10k": 7.0,
+      "wrong_setout_mls_2026_ytd": 231,
+      "wrong_setout_mls_per_10k": 19.71,
+      "all_swms_2026_ytd": 4575,
+      "all_swms_per_10k": 390.36,
+      "vote_ex1_2_chow_referral": "Opposed",
+      "vote_ex1_2_cheng_amendment": "Opposed",
+      "vote_ex1_2_holyday_extend_astral": "In Favour"
+    },
+    {
+      "ward_number": 5,
+      "ward_name": "York South-Weston",
+      "population_2021": 115675,
+      "councillor_dec_2026": "Chiara Padovani",
+      "total_bins": 444,
+      "existing_bins": 415,
+      "temporarily_removed": 29,
+      "removed_pct": 6.53,
+      "existing_bins_per_10k": 35.88,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 1699,
+      "bia_share_pct": 24.1,
+      "open_data_wr1_wr2_pct": 78.2,
+      "mean_km_from_ellesmere": 19.9,
+      "overflow_bin_2026_ytd": 33,
+      "overflow_per_10k": 2.85,
+      "overflow_per_100_existing_bins": 7.95,
+      "sidewalk_litter_2026_ytd": 130,
+      "sidewalk_litter_per_10k": 11.24,
+      "road_dumping_2026_ytd": 227,
+      "road_dumping_per_10k": 19.62,
+      "wrong_setout_mls_2026_ytd": 93,
+      "wrong_setout_mls_per_10k": 8.04,
+      "all_swms_2026_ytd": 4660,
+      "all_swms_per_10k": 402.85,
+      "vote_ex1_2_chow_referral": "In Favour",
+      "vote_ex1_2_cheng_amendment": "In Favour",
+      "vote_ex1_2_holyday_extend_astral": "Opposed"
+    },
+    {
+      "ward_number": 17,
+      "ward_name": "Don Valley North",
+      "population_2021": 112590,
+      "councillor_dec_2026": "Shelley Carroll",
+      "total_bins": 277,
+      "existing_bins": 260,
+      "temporarily_removed": 17,
+      "removed_pct": 6.14,
+      "existing_bins_per_10k": 23.09,
+      "existing_7day_pct": 0.0,
+      "weekly_collections_existing": 929,
+      "bia_share_pct": 0.0,
+      "open_data_wr1_wr2_pct": 83.0,
+      "mean_km_from_ellesmere": 6.76,
+      "overflow_bin_2026_ytd": 22,
+      "overflow_per_10k": 1.95,
+      "overflow_per_100_existing_bins": 8.46,
+      "sidewalk_litter_2026_ytd": 31,
+      "sidewalk_litter_per_10k": 2.75,
+      "road_dumping_2026_ytd": 103,
+      "road_dumping_per_10k": 9.15,
+      "wrong_setout_mls_2026_ytd": 143,
+      "wrong_setout_mls_per_10k": 12.7,
+      "all_swms_2026_ytd": 3539,
+      "all_swms_per_10k": 314.33,
+      "vote_ex1_2_chow_referral": "Absent",
+      "vote_ex1_2_cheng_amendment": "Absent",
+      "vote_ex1_2_holyday_extend_astral": "Absent"
+    }
+  ]
+}

@@ -3,8 +3,8 @@
   "title": "Toronto's Vertical Condo Hotels: Short-Term Rental Registration Audit",
   "attribution": "Contains information licensed under the Open Government Licence - Toronto.",
   "provenance": {
-    "pull_date": "2026-12-12",
-    "pull_timestamp_utc": "2026-12-12T19:12:29Z",
+    "pull_date": "2026-12-23",
+    "pull_timestamp_utc": "2026-12-23T13:25:14Z",
     "ckan_portal": "https://ckan0.cf.opendata.inter.prod-toronto.ca",
     "datasets": {
       "short_term_rentals": {
@@ -12,10 +12,10 @@
         "package_id": "2ab20f80-3599-486a-8f8a-9cb59117977c",
         "resource_id": "9c235257-b09f-441e-bcad-1495607f9a82",
         "resource_name": "short-term-rental-registrations-data.csv",
-        "last_modified": "2026-12-12T15:00:13.036849",
-        "package_last_refreshed": "2026-12-12 15:00:14.672923",
+        "last_modified": "2026-12-23T12:03:16.289394",
+        "package_last_refreshed": "2026-12-23 12:03:19.000857",
         "raw_file": "data/raw/ep03_short_term_rentals/short_term_rental_registrations.csv",
-        "sha256": "e91645f5a83494b8e476c08e03d77f1154a88ac2579e1993cdb7236f2452d3bd"
+        "sha256": "087bc2ca22e8bb56e4f6a6026984eb4a4b30a79900163321b6bb318339ad019e"
       },
       "ward_names_reference": {
         "dataset_slug": "ward-profiles-25-ward-model",
@@ -30,9 +30,9 @@
     }
   },
   "row_audit": {
-    "total_active_rows": 8564,
-    "unique_record_ids": 8564,
-    "unique_registration_numbers": 8564,
+    "total_active_rows": 8490,
+    "unique_record_ids": 8490,
+    "unique_registration_numbers": 8490,
     "duplicate_registration_number_count": 0,
     "missing_ward_count": 0,
     "missing_address_count": 0,
@@ -46,24 +46,24 @@
     }
   },
   "address_normalization_audit": {
-    "raw_unique_addresses": 4908,
-    "strip_upper_unique_addresses": 4890,
-    "whitespace_collapsed_unique_addresses": 4889,
-    "canonical_suffix_direction_unique_addresses": 4884,
+    "raw_unique_addresses": 4894,
+    "strip_upper_unique_addresses": 4876,
+    "whitespace_collapsed_unique_addresses": 4875,
+    "canonical_suffix_direction_unique_addresses": 4870,
     "total_fragmented_strings_merged": 24,
     "merges_from_case_and_edge_whitespace": 18,
     "merges_from_internal_whitespace": 1,
     "merges_from_suffix_or_punctuation": 5,
     "canonical_addresses_with_multiple_raw_spellings": 20,
-    "rows_in_fragmented_canonical_groups": 811,
+    "rows_in_fragmented_canonical_groups": 806,
     "condo_tower_fragmentation_examples": [
       {
         "canonical_address": "251 JARVIS ST",
         "ward_name": "Toronto Centre",
-        "condominium_registrations": 270,
-        "all_registrations_at_address": 289,
+        "condominium_registrations": 267,
+        "all_registrations_at_address": 286,
         "raw_spelling_variants": {
-          "251 Jarvis St": 287,
+          "251 Jarvis St": 284,
           "251 JARVIS ST": 1,
           "251 Jarvis st": 1
         }
@@ -81,20 +81,20 @@
       {
         "canonical_address": "12 YORK ST",
         "ward_name": "Spadina-Fort York",
-        "condominium_registrations": 137,
-        "all_registrations_at_address": 143,
+        "condominium_registrations": 139,
+        "all_registrations_at_address": 145,
         "raw_spelling_variants": {
-          "12 York St": 142,
+          "12 York St": 144,
           "12 York st": 1
         }
       },
       {
         "canonical_address": "955 BAY ST",
         "ward_name": "Toronto Centre",
-        "condominium_registrations": 69,
-        "all_registrations_at_address": 73,
+        "condominium_registrations": 67,
+        "all_registrations_at_address": 71,
         "raw_spelling_variants": {
-          "955 Bay St": 72,
+          "955 Bay St": 70,
           "955 BAY ST": 1
         }
       },
@@ -119,16 +119,6 @@
         }
       },
       {
-        "canonical_address": "85 BLOOR ST E",
-        "ward_name": "University-Rosedale",
-        "condominium_registrations": 11,
-        "all_registrations_at_address": 11,
-        "raw_spelling_variants": {
-          "85 Bloor St E": 10,
-          "85 BLOOR ST E": 1
-        }
-      },
-      {
         "canonical_address": "1 CONCORD CITYPLACE WAY",
         "ward_name": "Spadina-Fort York",
         "condominium_registrations": 10,
@@ -138,6 +128,16 @@
           "1 Concord CityPlace Way": 2,
           "1 Concord CityPlace way": 1,
           "1 Concord Cityplace way": 1
+        }
+      },
+      {
+        "canonical_address": "85 BLOOR ST E",
+        "ward_name": "University-Rosedale",
+        "condominium_registrations": 10,
+        "all_registrations_at_address": 10,
+        "raw_spelling_variants": {
+          "85 Bloor St E": 9,
+          "85 BLOOR ST E": 1
         }
       }
     ]
@@ -150,45 +150,45 @@
     "by_year": [
       {
         "registration_year": "2020",
-        "registrations": 343,
-        "share_of_city_pct": 4.01
+        "registrations": 341,
+        "share_of_city_pct": 4.02
       },
       {
         "registration_year": "2021",
-        "registrations": 250,
+        "registrations": 248,
         "share_of_city_pct": 2.92
       },
       {
         "registration_year": "2022",
-        "registrations": 660,
+        "registrations": 655,
         "share_of_city_pct": 7.71
       },
       {
         "registration_year": "2023",
-        "registrations": 909,
-        "share_of_city_pct": 10.61
+        "registrations": 903,
+        "share_of_city_pct": 10.64
       },
       {
         "registration_year": "2024",
-        "registrations": 1188,
-        "share_of_city_pct": 13.87
+        "registrations": 1167,
+        "share_of_city_pct": 13.75
       },
       {
         "registration_year": "2025",
-        "registrations": 1432,
-        "share_of_city_pct": 16.72
+        "registrations": 1383,
+        "share_of_city_pct": 16.29
       },
       {
         "registration_year": "2026",
-        "registrations": 3782,
-        "share_of_city_pct": 44.16
+        "registrations": 3793,
+        "share_of_city_pct": 44.68
       }
     ],
     "by_yyyy_mm": {
       "2020-09": 65,
       "2020-10": 92,
-      "2020-11": 65,
-      "2020-12": 121,
+      "2020-11": 64,
+      "2020-12": 120,
       "2021-01": 33,
       "2021-02": 12,
       "2021-03": 13,
@@ -200,7 +200,7 @@
       "2021-09": 20,
       "2021-10": 15,
       "2021-11": 27,
-      "2021-12": 25,
+      "2021-12": 23,
       "2022-01": 19,
       "2022-02": 26,
       "2022-03": 54,
@@ -211,83 +211,83 @@
       "2022-08": 69,
       "2022-09": 52,
       "2022-10": 75,
-      "2022-11": 78,
-      "2022-12": 43,
+      "2022-11": 76,
+      "2022-12": 40,
       "2023-01": 64,
       "2023-02": 61,
       "2023-03": 83,
-      "2023-04": 80,
+      "2023-04": 79,
       "2023-05": 105,
-      "2023-06": 100,
+      "2023-06": 99,
       "2023-07": 70,
-      "2023-08": 78,
+      "2023-08": 76,
       "2023-09": 70,
       "2023-10": 83,
       "2023-11": 66,
-      "2023-12": 49,
+      "2023-12": 47,
       "2024-01": 69,
-      "2024-02": 86,
+      "2024-02": 85,
       "2024-03": 92,
-      "2024-04": 115,
-      "2024-05": 128,
-      "2024-06": 106,
+      "2024-04": 111,
+      "2024-05": 126,
+      "2024-06": 105,
       "2024-07": 105,
       "2024-08": 118,
-      "2024-09": 106,
-      "2024-10": 85,
-      "2024-11": 78,
-      "2024-12": 100,
-      "2025-01": 78,
+      "2024-09": 102,
+      "2024-10": 87,
+      "2024-11": 76,
+      "2024-12": 91,
+      "2025-01": 77,
       "2025-02": 81,
       "2025-03": 93,
       "2025-04": 99,
-      "2025-05": 106,
-      "2025-06": 119,
-      "2025-07": 132,
+      "2025-05": 105,
+      "2025-06": 117,
+      "2025-07": 128,
       "2025-08": 118,
-      "2025-09": 112,
-      "2025-10": 165,
-      "2025-11": 158,
-      "2025-12": 171,
+      "2025-09": 111,
+      "2025-10": 160,
+      "2025-11": 155,
+      "2025-12": 139,
       "2026-01": 159,
-      "2026-02": 337,
-      "2026-03": 562,
-      "2026-04": 619,
-      "2026-05": 597,
-      "2026-06": 370,
-      "2026-07": 228,
-      "2026-08": 264,
-      "2026-09": 204,
-      "2026-10": 204,
-      "2026-11": 194,
-      "2026-12": 44
+      "2026-02": 332,
+      "2026-03": 553,
+      "2026-04": 613,
+      "2026-05": 588,
+      "2026-06": 368,
+      "2026-07": 223,
+      "2026-08": 259,
+      "2026-09": 203,
+      "2026-10": 199,
+      "2026-11": 196,
+      "2026-12": 100
     }
   },
   "property_type_breakdown": [
     {
       "property_type": "Condominium",
-      "registrations": 3579,
-      "share_of_city_pct": 41.79
+      "registrations": 3529,
+      "share_of_city_pct": 41.57
     },
     {
       "property_type": "Single/Semi-detached House",
-      "registrations": 3283,
-      "share_of_city_pct": 38.33
+      "registrations": 3273,
+      "share_of_city_pct": 38.55
     },
     {
       "property_type": "Apartment",
-      "registrations": 674,
-      "share_of_city_pct": 7.87
+      "registrations": 664,
+      "share_of_city_pct": 7.82
     },
     {
       "property_type": "Townhouse/ Row House",
-      "registrations": 582,
-      "share_of_city_pct": 6.8
+      "registrations": 579,
+      "share_of_city_pct": 6.82
     },
     {
       "property_type": "Duplex/Triplex/Fourplex",
-      "registrations": 445,
-      "share_of_city_pct": 5.2
+      "registrations": 444,
+      "share_of_city_pct": 5.23
     },
     {
       "property_type": "Single-family detached",
@@ -299,98 +299,98 @@
     {
       "ward_number": 10,
       "ward_name": "Spadina-Fort York",
-      "registrations": 2602,
-      "share_of_city_pct": 30.38,
-      "condominium_registrations": 2124,
-      "condominium_share_of_ward_pct": 81.63,
+      "registrations": 2555,
+      "share_of_city_pct": 30.09,
+      "condominium_registrations": 2088,
+      "condominium_share_of_ward_pct": 81.72,
       "rank": 1
     },
     {
       "ward_number": 13,
       "ward_name": "Toronto Centre",
-      "registrations": 936,
-      "share_of_city_pct": 10.93,
-      "condominium_registrations": 637,
-      "condominium_share_of_ward_pct": 68.06,
+      "registrations": 929,
+      "share_of_city_pct": 10.94,
+      "condominium_registrations": 632,
+      "condominium_share_of_ward_pct": 68.03,
       "rank": 2
     },
     {
       "ward_number": 11,
       "ward_name": "University-Rosedale",
-      "registrations": 806,
-      "share_of_city_pct": 9.41,
-      "condominium_registrations": 337,
-      "condominium_share_of_ward_pct": 41.81,
+      "registrations": 795,
+      "share_of_city_pct": 9.36,
+      "condominium_registrations": 333,
+      "condominium_share_of_ward_pct": 41.89,
       "rank": 3
     },
     {
       "ward_number": 9,
       "ward_name": "Davenport",
-      "registrations": 567,
-      "share_of_city_pct": 6.62,
-      "condominium_registrations": 31,
-      "condominium_share_of_ward_pct": 5.47,
+      "registrations": 566,
+      "share_of_city_pct": 6.67,
+      "condominium_registrations": 30,
+      "condominium_share_of_ward_pct": 5.3,
       "rank": 4
     },
     {
       "ward_number": 4,
       "ward_name": "Parkdale-High Park",
-      "registrations": 405,
+      "registrations": 402,
       "share_of_city_pct": 4.73,
-      "condominium_registrations": 17,
-      "condominium_share_of_ward_pct": 4.2,
+      "condominium_registrations": 16,
+      "condominium_share_of_ward_pct": 3.98,
       "rank": 5
     },
     {
       "ward_number": 14,
       "ward_name": "Toronto-Danforth",
-      "registrations": 396,
-      "share_of_city_pct": 4.62,
+      "registrations": 398,
+      "share_of_city_pct": 4.69,
       "condominium_registrations": 19,
-      "condominium_share_of_ward_pct": 4.8,
+      "condominium_share_of_ward_pct": 4.77,
       "rank": 6
     },
     {
       "ward_number": 3,
       "ward_name": "Etobicoke-Lakeshore",
-      "registrations": 360,
-      "share_of_city_pct": 4.2,
+      "registrations": 359,
+      "share_of_city_pct": 4.23,
       "condominium_registrations": 117,
-      "condominium_share_of_ward_pct": 32.5,
+      "condominium_share_of_ward_pct": 32.59,
       "rank": 7
     },
     {
       "ward_number": 19,
       "ward_name": "Beaches-East York",
-      "registrations": 318,
+      "registrations": 315,
       "share_of_city_pct": 3.71,
       "condominium_registrations": 8,
-      "condominium_share_of_ward_pct": 2.52,
+      "condominium_share_of_ward_pct": 2.54,
       "rank": 8
     },
     {
       "ward_number": 18,
       "ward_name": "Willowdale",
-      "registrations": 280,
-      "share_of_city_pct": 3.27,
-      "condominium_registrations": 82,
-      "condominium_share_of_ward_pct": 29.29,
+      "registrations": 279,
+      "share_of_city_pct": 3.29,
+      "condominium_registrations": 81,
+      "condominium_share_of_ward_pct": 29.03,
       "rank": 9
     },
     {
       "ward_number": 12,
       "ward_name": "Toronto-St. Paul's",
-      "registrations": 226,
+      "registrations": 224,
       "share_of_city_pct": 2.64,
       "condominium_registrations": 55,
-      "condominium_share_of_ward_pct": 24.34,
+      "condominium_share_of_ward_pct": 24.55,
       "rank": 10
     },
     {
       "ward_number": 20,
       "ward_name": "Scarborough Southwest",
       "registrations": 185,
-      "share_of_city_pct": 2.16,
+      "share_of_city_pct": 2.18,
       "condominium_registrations": 8,
       "condominium_share_of_ward_pct": 4.32,
       "rank": 11
@@ -398,98 +398,98 @@
     {
       "ward_number": 5,
       "ward_name": "York South-Weston",
-      "registrations": 160,
+      "registrations": 159,
       "share_of_city_pct": 1.87,
-      "condominium_registrations": 14,
-      "condominium_share_of_ward_pct": 8.75,
+      "condominium_registrations": 13,
+      "condominium_share_of_ward_pct": 8.18,
       "rank": 12
-    },
-    {
-      "ward_number": 2,
-      "ward_name": "Etobicoke Centre",
-      "registrations": 146,
-      "share_of_city_pct": 1.7,
-      "condominium_registrations": 19,
-      "condominium_share_of_ward_pct": 13.01,
-      "rank": 13
     },
     {
       "ward_number": 8,
       "ward_name": "Eglinton-Lawrence",
-      "registrations": 146,
-      "share_of_city_pct": 1.7,
+      "registrations": 148,
+      "share_of_city_pct": 1.74,
       "condominium_registrations": 19,
-      "condominium_share_of_ward_pct": 13.01,
+      "condominium_share_of_ward_pct": 12.84,
+      "rank": 13
+    },
+    {
+      "ward_number": 2,
+      "ward_name": "Etobicoke Centre",
+      "registrations": 145,
+      "share_of_city_pct": 1.71,
+      "condominium_registrations": 19,
+      "condominium_share_of_ward_pct": 13.1,
       "rank": 14
     },
     {
       "ward_number": 6,
       "ward_name": "York Centre",
-      "registrations": 137,
-      "share_of_city_pct": 1.6,
+      "registrations": 138,
+      "share_of_city_pct": 1.63,
       "condominium_registrations": 19,
-      "condominium_share_of_ward_pct": 13.87,
+      "condominium_share_of_ward_pct": 13.77,
       "rank": 15
     },
     {
       "ward_number": 17,
       "ward_name": "Don Valley North",
-      "registrations": 129,
-      "share_of_city_pct": 1.51,
-      "condominium_registrations": 13,
-      "condominium_share_of_ward_pct": 10.08,
+      "registrations": 127,
+      "share_of_city_pct": 1.5,
+      "condominium_registrations": 12,
+      "condominium_share_of_ward_pct": 9.45,
       "rank": 16
     },
     {
       "ward_number": 15,
       "ward_name": "Don Valley West",
-      "registrations": 112,
-      "share_of_city_pct": 1.31,
+      "registrations": 113,
+      "share_of_city_pct": 1.33,
       "condominium_registrations": 4,
-      "condominium_share_of_ward_pct": 3.57,
+      "condominium_share_of_ward_pct": 3.54,
       "rank": 17
     },
     {
       "ward_number": 21,
       "ward_name": "Scarborough Centre",
-      "registrations": 103,
+      "registrations": 102,
       "share_of_city_pct": 1.2,
       "condominium_registrations": 6,
-      "condominium_share_of_ward_pct": 5.83,
+      "condominium_share_of_ward_pct": 5.88,
       "rank": 18
     },
     {
       "ward_number": 22,
       "ward_name": "Scarborough-Agincourt",
-      "registrations": 93,
-      "share_of_city_pct": 1.09,
+      "registrations": 94,
+      "share_of_city_pct": 1.11,
       "condominium_registrations": 16,
-      "condominium_share_of_ward_pct": 17.2,
+      "condominium_share_of_ward_pct": 17.02,
       "rank": 19
     },
     {
       "ward_number": 1,
       "ward_name": "Etobicoke North",
-      "registrations": 87,
-      "share_of_city_pct": 1.02,
+      "registrations": 86,
+      "share_of_city_pct": 1.01,
       "condominium_registrations": 4,
-      "condominium_share_of_ward_pct": 4.6,
+      "condominium_share_of_ward_pct": 4.65,
       "rank": 20
     },
     {
       "ward_number": 25,
       "ward_name": "Scarborough-Rouge Park",
-      "registrations": 84,
-      "share_of_city_pct": 0.98,
+      "registrations": 85,
+      "share_of_city_pct": 1.0,
       "condominium_registrations": 4,
-      "condominium_share_of_ward_pct": 4.76,
+      "condominium_share_of_ward_pct": 4.71,
       "rank": 21
     },
     {
       "ward_number": 7,
       "ward_name": "Humber River-Black Creek",
       "registrations": 74,
-      "share_of_city_pct": 0.86,
+      "share_of_city_pct": 0.87,
       "condominium_registrations": 5,
       "condominium_share_of_ward_pct": 6.76,
       "rank": 22
@@ -498,7 +498,7 @@
       "ward_number": 16,
       "ward_name": "Don Valley East",
       "registrations": 73,
-      "share_of_city_pct": 0.85,
+      "share_of_city_pct": 0.86,
       "condominium_registrations": 16,
       "condominium_share_of_ward_pct": 21.92,
       "rank": 23
@@ -507,7 +507,7 @@
       "ward_number": 24,
       "ward_name": "Scarborough-Guildwood",
       "registrations": 73,
-      "share_of_city_pct": 0.85,
+      "share_of_city_pct": 0.86,
       "condominium_registrations": 4,
       "condominium_share_of_ward_pct": 5.48,
       "rank": 24
@@ -516,7 +516,7 @@
       "ward_number": 23,
       "ward_name": "Scarborough North",
       "registrations": 66,
-      "share_of_city_pct": 0.77,
+      "share_of_city_pct": 0.78,
       "condominium_registrations": 1,
       "condominium_share_of_ward_pct": 1.52,
       "rank": 25
@@ -528,30 +528,30 @@
         "rank": 1,
         "ward_number": 10,
         "ward_name": "Spadina-Fort York",
-        "registrations": 2602,
-        "share_of_city_pct": 30.38
+        "registrations": 2555,
+        "share_of_city_pct": 30.09
       },
       {
         "rank": 2,
         "ward_number": 13,
         "ward_name": "Toronto Centre",
-        "registrations": 936,
-        "share_of_city_pct": 10.93
+        "registrations": 929,
+        "share_of_city_pct": 10.94
       },
       {
         "rank": 3,
         "ward_number": 11,
         "ward_name": "University-Rosedale",
-        "registrations": 806,
-        "share_of_city_pct": 9.41
+        "registrations": 795,
+        "share_of_city_pct": 9.36
       }
     ],
-    "top_3_combined_registrations": 4344,
-    "top_3_combined_share_of_city_pct": 50.72,
-    "top_3_combined_condominium_registrations": 3098,
-    "top_3_share_of_city_condominiums_pct": 86.56,
-    "remaining_22_wards_registrations": 4220,
-    "remaining_22_wards_share_of_city_pct": 49.28
+    "top_3_combined_registrations": 4279,
+    "top_3_combined_share_of_city_pct": 50.4,
+    "top_3_combined_condominium_registrations": 3053,
+    "top_3_share_of_city_condominiums_pct": 86.51,
+    "remaining_22_wards_registrations": 4211,
+    "remaining_22_wards_share_of_city_pct": 49.6
   },
   "top_15_condominium_towers": [
     {
@@ -560,10 +560,10 @@
       "ward_number": 13,
       "ward_name": "Toronto Centre",
       "postal_code_fsa": "M5B",
-      "condominium_registrations": 270,
-      "pct_of_city": 3.15,
-      "pct_of_condo_strs": 7.54,
-      "all_registrations_at_address": 289,
+      "condominium_registrations": 267,
+      "pct_of_city": 3.14,
+      "pct_of_condo_strs": 7.57,
+      "all_registrations_at_address": 286,
       "all_registrations_pct_of_city": 3.37,
       "non_condo_rows_at_address": 19,
       "non_condo_type_breakdown": {
@@ -576,14 +576,14 @@
       "ward_number": 10,
       "ward_name": "Spadina-Fort York",
       "postal_code_fsa": "M5V",
-      "condominium_registrations": 242,
-      "pct_of_city": 2.83,
-      "pct_of_condo_strs": 6.76,
-      "all_registrations_at_address": 259,
-      "all_registrations_pct_of_city": 3.02,
-      "non_condo_rows_at_address": 17,
+      "condominium_registrations": 238,
+      "pct_of_city": 2.8,
+      "pct_of_condo_strs": 6.74,
+      "all_registrations_at_address": 254,
+      "all_registrations_pct_of_city": 2.99,
+      "non_condo_rows_at_address": 16,
       "non_condo_type_breakdown": {
-        "Apartment": 17
+        "Apartment": 16
       }
     },
     {
@@ -592,11 +592,11 @@
       "ward_number": 10,
       "ward_name": "Spadina-Fort York",
       "postal_code_fsa": "M5V",
-      "condominium_registrations": 196,
-      "pct_of_city": 2.29,
-      "pct_of_condo_strs": 5.48,
-      "all_registrations_at_address": 208,
-      "all_registrations_pct_of_city": 2.43,
+      "condominium_registrations": 188,
+      "pct_of_city": 2.21,
+      "pct_of_condo_strs": 5.33,
+      "all_registrations_at_address": 200,
+      "all_registrations_pct_of_city": 2.36,
       "non_condo_rows_at_address": 12,
       "non_condo_type_breakdown": {
         "Apartment": 12
@@ -609,10 +609,10 @@
       "ward_name": "Spadina-Fort York",
       "postal_code_fsa": "M5J",
       "condominium_registrations": 188,
-      "pct_of_city": 2.2,
-      "pct_of_condo_strs": 5.25,
+      "pct_of_city": 2.21,
+      "pct_of_condo_strs": 5.33,
       "all_registrations_at_address": 194,
-      "all_registrations_pct_of_city": 2.27,
+      "all_registrations_pct_of_city": 2.29,
       "non_condo_rows_at_address": 6,
       "non_condo_type_breakdown": {
         "Apartment": 6
@@ -624,14 +624,14 @@
       "ward_number": 10,
       "ward_name": "Spadina-Fort York",
       "postal_code_fsa": "M5V",
-      "condominium_registrations": 155,
+      "condominium_registrations": 154,
       "pct_of_city": 1.81,
-      "pct_of_condo_strs": 4.33,
-      "all_registrations_at_address": 169,
-      "all_registrations_pct_of_city": 1.97,
-      "non_condo_rows_at_address": 14,
+      "pct_of_condo_strs": 4.36,
+      "all_registrations_at_address": 165,
+      "all_registrations_pct_of_city": 1.94,
+      "non_condo_rows_at_address": 11,
       "non_condo_type_breakdown": {
-        "Apartment": 13,
+        "Apartment": 10,
         "Single/Semi-detached House": 1
       }
     },
@@ -641,11 +641,11 @@
       "ward_number": 10,
       "ward_name": "Spadina-Fort York",
       "postal_code_fsa": "M5J",
-      "condominium_registrations": 137,
-      "pct_of_city": 1.6,
-      "pct_of_condo_strs": 3.83,
-      "all_registrations_at_address": 143,
-      "all_registrations_pct_of_city": 1.67,
+      "condominium_registrations": 139,
+      "pct_of_city": 1.64,
+      "pct_of_condo_strs": 3.94,
+      "all_registrations_at_address": 145,
+      "all_registrations_pct_of_city": 1.71,
       "non_condo_rows_at_address": 6,
       "non_condo_type_breakdown": {
         "Apartment": 6
@@ -657,11 +657,11 @@
       "ward_number": 11,
       "ward_name": "University-Rosedale",
       "postal_code_fsa": "M5R",
-      "condominium_registrations": 136,
-      "pct_of_city": 1.59,
-      "pct_of_condo_strs": 3.8,
-      "all_registrations_at_address": 139,
-      "all_registrations_pct_of_city": 1.62,
+      "condominium_registrations": 137,
+      "pct_of_city": 1.61,
+      "pct_of_condo_strs": 3.88,
+      "all_registrations_at_address": 140,
+      "all_registrations_pct_of_city": 1.65,
       "non_condo_rows_at_address": 3,
       "non_condo_type_breakdown": {
         "Apartment": 3
@@ -673,11 +673,11 @@
       "ward_number": 10,
       "ward_name": "Spadina-Fort York",
       "postal_code_fsa": "M5V",
-      "condominium_registrations": 131,
-      "pct_of_city": 1.53,
-      "pct_of_condo_strs": 3.66,
-      "all_registrations_at_address": 151,
-      "all_registrations_pct_of_city": 1.76,
+      "condominium_registrations": 128,
+      "pct_of_city": 1.51,
+      "pct_of_condo_strs": 3.63,
+      "all_registrations_at_address": 148,
+      "all_registrations_pct_of_city": 1.74,
       "non_condo_rows_at_address": 20,
       "non_condo_type_breakdown": {
         "Apartment": 20
@@ -685,50 +685,50 @@
     },
     {
       "rank": 9,
+      "address": "65 BREMNER BLVD",
+      "ward_number": 10,
+      "ward_name": "Spadina-Fort York",
+      "postal_code_fsa": "M5J",
+      "condominium_registrations": 76,
+      "pct_of_city": 0.9,
+      "pct_of_condo_strs": 2.15,
+      "all_registrations_at_address": 79,
+      "all_registrations_pct_of_city": 0.93,
+      "non_condo_rows_at_address": 3,
+      "non_condo_type_breakdown": {
+        "Apartment": 3
+      }
+    },
+    {
+      "rank": 10,
       "address": "231 FORT YORK BLVD",
       "ward_number": 10,
       "ward_name": "Spadina-Fort York",
       "postal_code_fsa": "M5V",
-      "condominium_registrations": 78,
-      "pct_of_city": 0.91,
-      "pct_of_condo_strs": 2.18,
-      "all_registrations_at_address": 80,
-      "all_registrations_pct_of_city": 0.93,
+      "condominium_registrations": 75,
+      "pct_of_city": 0.88,
+      "pct_of_condo_strs": 2.13,
+      "all_registrations_at_address": 77,
+      "all_registrations_pct_of_city": 0.91,
       "non_condo_rows_at_address": 2,
       "non_condo_type_breakdown": {
         "Apartment": 2
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "address": "832 BAY ST",
       "ward_number": 11,
       "ward_name": "University-Rosedale",
       "postal_code_fsa": "M5S",
-      "condominium_registrations": 77,
-      "pct_of_city": 0.9,
-      "pct_of_condo_strs": 2.15,
-      "all_registrations_at_address": 88,
-      "all_registrations_pct_of_city": 1.03,
-      "non_condo_rows_at_address": 11,
+      "condominium_registrations": 74,
+      "pct_of_city": 0.87,
+      "pct_of_condo_strs": 2.1,
+      "all_registrations_at_address": 83,
+      "all_registrations_pct_of_city": 0.98,
+      "non_condo_rows_at_address": 9,
       "non_condo_type_breakdown": {
-        "Apartment": 11
-      }
-    },
-    {
-      "rank": 11,
-      "address": "65 BREMNER BLVD",
-      "ward_number": 10,
-      "ward_name": "Spadina-Fort York",
-      "postal_code_fsa": "M5J",
-      "condominium_registrations": 77,
-      "pct_of_city": 0.9,
-      "pct_of_condo_strs": 2.15,
-      "all_registrations_at_address": 80,
-      "all_registrations_pct_of_city": 0.93,
-      "non_condo_rows_at_address": 3,
-      "non_condo_type_breakdown": {
-        "Apartment": 3
+        "Apartment": 9
       }
     },
     {
@@ -737,147 +737,147 @@
       "ward_number": 10,
       "ward_name": "Spadina-Fort York",
       "postal_code_fsa": "M5V",
-      "condominium_registrations": 71,
-      "pct_of_city": 0.83,
-      "pct_of_condo_strs": 1.98,
-      "all_registrations_at_address": 75,
-      "all_registrations_pct_of_city": 0.88,
-      "non_condo_rows_at_address": 4,
+      "condominium_registrations": 68,
+      "pct_of_city": 0.8,
+      "pct_of_condo_strs": 1.93,
+      "all_registrations_at_address": 71,
+      "all_registrations_pct_of_city": 0.84,
+      "non_condo_rows_at_address": 3,
       "non_condo_type_breakdown": {
-        "Apartment": 4
+        "Apartment": 3
       }
     },
     {
       "rank": 13,
-      "address": "30 NELSON ST",
-      "ward_number": 10,
-      "ward_name": "Spadina-Fort York",
-      "postal_code_fsa": "M5V",
-      "condominium_registrations": 69,
-      "pct_of_city": 0.81,
-      "pct_of_condo_strs": 1.93,
-      "all_registrations_at_address": 78,
-      "all_registrations_pct_of_city": 0.91,
-      "non_condo_rows_at_address": 9,
-      "non_condo_type_breakdown": {
-        "Apartment": 9
-      }
-    },
-    {
-      "rank": 14,
-      "address": "955 BAY ST",
-      "ward_number": 13,
-      "ward_name": "Toronto Centre",
-      "postal_code_fsa": "M5S",
-      "condominium_registrations": 69,
-      "pct_of_city": 0.81,
-      "pct_of_condo_strs": 1.93,
-      "all_registrations_at_address": 73,
-      "all_registrations_pct_of_city": 0.85,
-      "non_condo_rows_at_address": 4,
-      "non_condo_type_breakdown": {
-        "Apartment": 4
-      }
-    },
-    {
-      "rank": 15,
       "address": "55 BREMNER BLVD",
       "ward_number": 10,
       "ward_name": "Spadina-Fort York",
       "postal_code_fsa": "M5J",
       "condominium_registrations": 68,
-      "pct_of_city": 0.79,
-      "pct_of_condo_strs": 1.9,
+      "pct_of_city": 0.8,
+      "pct_of_condo_strs": 1.93,
       "all_registrations_at_address": 68,
-      "all_registrations_pct_of_city": 0.79,
+      "all_registrations_pct_of_city": 0.8,
       "non_condo_rows_at_address": 0,
       "non_condo_type_breakdown": {}
+    },
+    {
+      "rank": 14,
+      "address": "30 NELSON ST",
+      "ward_number": 10,
+      "ward_name": "Spadina-Fort York",
+      "postal_code_fsa": "M5V",
+      "condominium_registrations": 67,
+      "pct_of_city": 0.79,
+      "pct_of_condo_strs": 1.9,
+      "all_registrations_at_address": 73,
+      "all_registrations_pct_of_city": 0.86,
+      "non_condo_rows_at_address": 6,
+      "non_condo_type_breakdown": {
+        "Apartment": 6
+      }
+    },
+    {
+      "rank": 15,
+      "address": "955 BAY ST",
+      "ward_number": 13,
+      "ward_name": "Toronto Centre",
+      "postal_code_fsa": "M5S",
+      "condominium_registrations": 67,
+      "pct_of_city": 0.79,
+      "pct_of_condo_strs": 1.9,
+      "all_registrations_at_address": 71,
+      "all_registrations_pct_of_city": 0.84,
+      "non_condo_rows_at_address": 4,
+      "non_condo_type_breakdown": {
+        "Apartment": 4
+      }
     }
   ],
   "condo_tower_concentration": {
-    "total_condominium_registrations": 3579,
-    "condominium_share_of_city_pct": 41.79,
-    "unique_condominium_addresses_canonical": 436,
+    "total_condominium_registrations": 3529,
+    "condominium_share_of_city_pct": 41.57,
+    "unique_condominium_addresses_canonical": 432,
     "thresholds_strict_condominium_rows": {
       "ge_10": {
         "min_condo_strs": 10,
         "building_count": 57,
-        "condo_registrations": 2926,
-        "pct_of_condo_strs": 81.75,
-        "pct_of_city_strs": 34.17
+        "condo_registrations": 2889,
+        "pct_of_condo_strs": 81.86,
+        "pct_of_city_strs": 34.03
       },
       "ge_50": {
         "min_condo_strs": 50,
         "building_count": 17,
-        "condo_registrations": 2086,
-        "pct_of_condo_strs": 58.28,
-        "pct_of_city_strs": 24.36
+        "condo_registrations": 2054,
+        "pct_of_condo_strs": 58.2,
+        "pct_of_city_strs": 24.19
       },
       "ge_100": {
         "min_condo_strs": 100,
         "building_count": 8,
-        "condo_registrations": 1455,
-        "pct_of_condo_strs": 40.65,
-        "pct_of_city_strs": 16.99
+        "condo_registrations": 1439,
+        "pct_of_condo_strs": 40.78,
+        "pct_of_city_strs": 16.95
       },
       "ge_200": {
         "min_condo_strs": 200,
         "building_count": 2,
-        "condo_registrations": 512,
+        "condo_registrations": 505,
         "pct_of_condo_strs": 14.31,
-        "pct_of_city_strs": 5.98
+        "pct_of_city_strs": 5.95
       }
     },
     "top_n_condominium_towers": {
       "top_10": {
         "tower_count": 10,
-        "condo_registrations": 1610,
-        "pct_of_condo_strs": 44.98,
-        "pct_of_city_strs": 18.8,
-        "all_registrations_at_same_addresses": 1720,
-        "all_registrations_pct_of_city": 20.08
+        "condo_registrations": 1590,
+        "pct_of_condo_strs": 45.06,
+        "pct_of_city_strs": 18.73,
+        "all_registrations_at_same_addresses": 1688,
+        "all_registrations_pct_of_city": 19.88
       },
       "top_15": {
         "tower_count": 15,
-        "condo_registrations": 1964,
-        "pct_of_condo_strs": 54.88,
-        "pct_of_city_strs": 22.93,
-        "all_registrations_at_same_addresses": 2094,
-        "all_registrations_pct_of_city": 24.45
+        "condo_registrations": 1934,
+        "pct_of_condo_strs": 54.8,
+        "pct_of_city_strs": 22.78,
+        "all_registrations_at_same_addresses": 2054,
+        "all_registrations_pct_of_city": 24.19
       },
       "top_20": {
         "tower_count": 20,
-        "condo_registrations": 2221,
-        "pct_of_condo_strs": 62.06,
-        "pct_of_city_strs": 25.93,
-        "all_registrations_at_same_addresses": 2364,
-        "all_registrations_pct_of_city": 27.6
+        "condo_registrations": 2186,
+        "pct_of_condo_strs": 61.94,
+        "pct_of_city_strs": 25.75,
+        "all_registrations_at_same_addresses": 2321,
+        "all_registrations_pct_of_city": 27.34
       }
     },
     "thresholds_all_rows_at_modal_condo_towers": {
       "ge_10": {
         "min_total_strs_at_condo_tower": 10,
-        "building_count": 58,
-        "total_registrations": 3139,
-        "pct_of_city_strs": 36.65
+        "building_count": 57,
+        "total_registrations": 3081,
+        "pct_of_city_strs": 36.29
       },
       "ge_50": {
         "min_total_strs_at_condo_tower": 50,
         "building_count": 18,
-        "total_registrations": 2277,
-        "pct_of_city_strs": 26.59
+        "total_registrations": 2238,
+        "pct_of_city_strs": 26.36
       },
       "ge_100": {
         "min_total_strs_at_condo_tower": 100,
         "building_count": 8,
-        "total_registrations": 1552,
-        "pct_of_city_strs": 18.12
+        "total_registrations": 1532,
+        "pct_of_city_strs": 18.04
       },
       "ge_200": {
         "min_total_strs_at_condo_tower": 200,
         "building_count": 3,
-        "total_registrations": 756,
-        "pct_of_city_strs": 8.83
+        "total_registrations": 740,
+        "pct_of_city_strs": 8.72
       }
     }
   },

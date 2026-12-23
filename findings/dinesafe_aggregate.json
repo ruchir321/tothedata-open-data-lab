@@ -1,0 +1,597 @@
+{
+  "episode": {
+    "id": "BENCH-DINESAFE",
+    "slug": "dinesafe-aggregate",
+    "title": "DineSafe Toronto Aggregate Inspection Audit (Zero-Defamation Rollup)",
+    "pillar": "Your Block",
+    "generated_at_utc": "2026-12-23T04:23:38Z",
+    "pull_date": "2026-12-23"
+  },
+  "attribution": {
+    "licence": "Contains information licensed under the Open Government Licence - Toronto.",
+    "licence_url": "https://open.toronto.ca/open-data-license/",
+    "non_affiliation": "Independent analysis, not affiliated with or endorsed by the City of Toronto."
+  },
+  "sources": {
+    "dinesafe": {
+      "dataset_slug": "dinesafe",
+      "package_id": "b6b4f3fb-2e2c-47e7-931d-b87d22806948",
+      "package_refresh_rate": "Daily",
+      "package_last_refreshed": "2026-12-22 08:19:26.831363",
+      "license_id": "open-government-licence-toronto",
+      "resource_id": "af0f5b8a-4b73-4a50-8781-65e949792b40",
+      "resource_name": "Dinesafe.csv",
+      "resource_last_modified": "2026-12-22T08:19:23.783431",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/b6b4f3fb-2e2c-47e7-931d-b87d22806948/resource/af0f5b8a-4b73-4a50-8781-65e949792b40/download/dinesafe.csv",
+      "raw_filename": "data/raw/bench_dinesafe_aggregate/dinesafe.csv",
+      "sha256": "5721bcf5d3da0c605e81a0ab4d21a5a77814f6c0fbcae658ad97f906a9de9197",
+      "row_count": 135168
+    }
+  },
+  "headline_metrics": {
+    "raw_infraction_rows": 135168,
+    "unique_inspections": 90522,
+    "unique_establishments": 21067,
+    "min_inspection_date": "2023-11-10",
+    "max_inspection_date": "2026-12-21",
+    "inspection_pass_count": 84940,
+    "inspection_pass_pct": 93.83,
+    "inspection_conditional_count": 5490,
+    "inspection_conditional_pct": 6.06,
+    "inspection_closed_count": 91,
+    "inspection_closed_pct": 0.1,
+    "raw_row_pass_pct": 83.36,
+    "raw_row_conditional_pct": 16.22,
+    "raw_row_closed_pct": 0.42,
+    "raw_vs_dedup_conditional_multiplier": 2.68,
+    "latest_est_pass_count": 20976,
+    "latest_est_pass_pct": 99.57,
+    "latest_est_conditional_count": 87,
+    "latest_est_conditional_pct": 0.41,
+    "latest_est_closed_count": 4,
+    "latest_est_closed_pct": 0.02,
+    "severity_none_count": 55780,
+    "severity_none_pct": 41.27,
+    "severity_minor_count": 48895,
+    "severity_minor_pct": 36.17,
+    "severity_significant_count": 26675,
+    "severity_significant_pct": 19.73,
+    "severity_crucial_count": 3818,
+    "severity_crucial_pct": 2.82,
+    "fined_rows_count": 285,
+    "total_fines_cad": 170497.5,
+    "mean_fine_when_fined_cad": 598.24
+  },
+  "status_audit": {
+    "raw_rows": {
+      "Pass": {
+        "count": 112673,
+        "pct": 83.36
+      },
+      "Conditional Pass": {
+        "count": 21926,
+        "pct": 16.22
+      },
+      "Closed": {
+        "count": 567,
+        "pct": 0.42
+      },
+      "Temporarily Not Operating": {
+        "count": 2,
+        "pct": 0.0
+      }
+    },
+    "unique_inspections": {
+      "Pass": {
+        "count": 84940,
+        "pct": 93.83
+      },
+      "Conditional Pass": {
+        "count": 5490,
+        "pct": 6.06
+      },
+      "Closed": {
+        "count": 91,
+        "pct": 0.1
+      },
+      "Temporarily Not Operating": {
+        "count": 1,
+        "pct": 0.0
+      }
+    },
+    "latest_per_establishment": {
+      "Pass": {
+        "count": 20976,
+        "pct": 99.57
+      },
+      "Conditional Pass": {
+        "count": 87,
+        "pct": 0.41
+      },
+      "Closed": {
+        "count": 4,
+        "pct": 0.02
+      }
+    }
+  },
+  "severity_breakdown": {
+    "NONE/PASS": {
+      "count": 55780,
+      "pct": 41.27
+    },
+    "M - Minor": {
+      "count": 48895,
+      "pct": 36.17
+    },
+    "S - Significant": {
+      "count": 26675,
+      "pct": 19.73
+    },
+    "C - Crucial": {
+      "count": 3818,
+      "pct": 2.82
+    }
+  },
+  "yearly_inspection_trends": [
+    {
+      "year": 2023,
+      "unique_inspections": 3022,
+      "pass_count": 2871,
+      "pass_pct": 95.0,
+      "conditional_pass_count": 151,
+      "conditional_pass_pct": 5.0,
+      "closed_count": 0,
+      "closed_pct": 0.0,
+      "crucial_infractions": 100
+    },
+    {
+      "year": 2024,
+      "unique_inspections": 26148,
+      "pass_count": 24752,
+      "pass_pct": 94.66,
+      "conditional_pass_count": 1375,
+      "conditional_pass_pct": 5.26,
+      "closed_count": 21,
+      "closed_pct": 0.08,
+      "crucial_infractions": 1063
+    },
+    {
+      "year": 2025,
+      "unique_inspections": 28615,
+      "pass_count": 26857,
+      "pass_pct": 93.86,
+      "conditional_pass_count": 1725,
+      "conditional_pass_pct": 6.03,
+      "closed_count": 33,
+      "closed_pct": 0.12,
+      "crucial_infractions": 1226
+    },
+    {
+      "year": 2026,
+      "unique_inspections": 32737,
+      "pass_count": 30460,
+      "pass_pct": 93.04,
+      "conditional_pass_count": 2239,
+      "conditional_pass_pct": 6.84,
+      "closed_count": 37,
+      "closed_pct": 0.11,
+      "crucial_infractions": 1429
+    }
+  ],
+  "top_15_deficiency_categories": [
+    {
+      "rank": 1,
+      "deficiency_category": "5C. Proper maintenance / washing of rooms (including washrooms)",
+      "count": 30511,
+      "share_of_infractions_pct": 38.43,
+      "crucial_count": 0,
+      "significant_count": 0,
+      "minor_count": 30511
+    },
+    {
+      "rank": 2,
+      "deficiency_category": "05. MAINTENANCE / SANITATION OF NON-FOOD CONTACT SURFACES / EQUIPMENT",
+      "count": 18415,
+      "share_of_infractions_pct": 23.2,
+      "crucial_count": 0,
+      "significant_count": 864,
+      "minor_count": 17551
+    },
+    {
+      "rank": 3,
+      "deficiency_category": "3A. Separate and convenient hand washing sink(s)",
+      "count": 4420,
+      "share_of_infractions_pct": 5.57,
+      "crucial_count": 0,
+      "significant_count": 4420,
+      "minor_count": 0
+    },
+    {
+      "rank": 4,
+      "deficiency_category": "03. EMPLOYEE HYGIENE AND HANDWASHING",
+      "count": 3007,
+      "share_of_infractions_pct": 3.79,
+      "crucial_count": 157,
+      "significant_count": 2695,
+      "minor_count": 155
+    },
+    {
+      "rank": 5,
+      "deficiency_category": "04. MAINTENANCE / SANITATION OF FOOD CONTACT SURFACES / UTENSILS / EQUIPMENT",
+      "count": 2908,
+      "share_of_infractions_pct": 3.66,
+      "crucial_count": 0,
+      "significant_count": 2908,
+      "minor_count": 0
+    },
+    {
+      "rank": 6,
+      "deficiency_category": "2C. Proper utensils/equipment and/or procedures used to ensure",
+      "count": 2708,
+      "share_of_infractions_pct": 3.41,
+      "crucial_count": 0,
+      "significant_count": 2708,
+      "minor_count": 0
+    },
+    {
+      "rank": 7,
+      "deficiency_category": "02. FOOD PROTECTED FROM CONTAMINATION",
+      "count": 2223,
+      "share_of_infractions_pct": 2.8,
+      "crucial_count": 826,
+      "significant_count": 1397,
+      "minor_count": 0
+    },
+    {
+      "rank": 8,
+      "deficiency_category": "4C. Provision and proper use of sinks and supplies for manual",
+      "count": 1853,
+      "share_of_infractions_pct": 2.33,
+      "crucial_count": 0,
+      "significant_count": 1853,
+      "minor_count": 0
+    },
+    {
+      "rank": 9,
+      "deficiency_category": "4D. Properly equipped / maintained mechanical washer for",
+      "count": 1825,
+      "share_of_infractions_pct": 2.3,
+      "crucial_count": 0,
+      "significant_count": 1825,
+      "minor_count": 0
+    },
+    {
+      "rank": 10,
+      "deficiency_category": "5B. Accurate indicating and easily readable thermometers",
+      "count": 1672,
+      "share_of_infractions_pct": 2.11,
+      "crucial_count": 0,
+      "significant_count": 1672,
+      "minor_count": 0
+    },
+    {
+      "rank": 11,
+      "deficiency_category": "8A. Adequate pest control",
+      "count": 1409,
+      "share_of_infractions_pct": 1.77,
+      "crucial_count": 0,
+      "significant_count": 1409,
+      "minor_count": 0
+    },
+    {
+      "rank": 12,
+      "deficiency_category": "08. PEST CONTROL",
+      "count": 1221,
+      "share_of_infractions_pct": 1.54,
+      "crucial_count": 0,
+      "significant_count": 1221,
+      "minor_count": 0
+    },
+    {
+      "rank": 13,
+      "deficiency_category": "2B. Food protected from contamination / adulteration (e.g. food",
+      "count": 1009,
+      "share_of_infractions_pct": 1.27,
+      "crucial_count": 1009,
+      "significant_count": 0,
+      "minor_count": 0
+    },
+    {
+      "rank": 14,
+      "deficiency_category": "6B. Provision of sanitary facility supplies",
+      "count": 874,
+      "share_of_infractions_pct": 1.1,
+      "crucial_count": 0,
+      "significant_count": 874,
+      "minor_count": 0
+    },
+    {
+      "rank": 15,
+      "deficiency_category": "06. MAINTENANCE / SANITATION OF SANITARY FACILITIES",
+      "count": 793,
+      "share_of_infractions_pct": 1.0,
+      "crucial_count": 0,
+      "significant_count": 657,
+      "minor_count": 136
+    }
+  ],
+  "top_10_regulation_infractions": [
+    {
+      "rank": 1,
+      "regulation_infraction": "FAIL TO ENSURE EQUIPMENT SURFACE SANITIZED AS NECESSARY - SEC. 22",
+      "count": 12360,
+      "share_of_infractions_pct": 15.57,
+      "crucial_count": 0
+    },
+    {
+      "rank": 2,
+      "regulation_infraction": "FOOD PREMISE NOT MAINTAINED WITH CLEAN FLOORS IN FOOD-HANDLING ROOM - SEC. 7(1)(G)",
+      "count": 10748,
+      "share_of_infractions_pct": 13.54,
+      "crucial_count": 0
+    },
+    {
+      "rank": 3,
+      "regulation_infraction": "FOOD PREMISE NOT MAINTAINED WITH FOOD HANDLING ROOM IN SANITARY CONDITION - SEC. 7(1)(E)",
+      "count": 6436,
+      "share_of_infractions_pct": 8.11,
+      "crucial_count": 0
+    },
+    {
+      "rank": 4,
+      "regulation_infraction": "Fail to protect against entry of pests - Sec. 13(1)",
+      "count": 5603,
+      "share_of_infractions_pct": 7.06,
+      "crucial_count": 0
+    },
+    {
+      "rank": 5,
+      "regulation_infraction": "FAIL TO MAINTAIN HANDWASHING STATIONS (LIQUID SOAP AND PAPER TOWELS) - SEC. 7(3)(C)",
+      "count": 5429,
+      "share_of_infractions_pct": 6.84,
+      "crucial_count": 0
+    },
+    {
+      "rank": 6,
+      "regulation_infraction": "FAIL TO PROVIDE THERMOMETER IN REFRIGERATION EQUIPMENT - SEC. 30(B)",
+      "count": 2103,
+      "share_of_infractions_pct": 2.65,
+      "crucial_count": 0
+    },
+    {
+      "rank": 7,
+      "regulation_infraction": "SANITIZE UTENSILS IN CHLORINE SOLUTION OF LESS THAN 100 P.P.M. OF AVAILABLE CHLORINE - SEC. 19(B)",
+      "count": 1828,
+      "share_of_infractions_pct": 2.3,
+      "crucial_count": 0
+    },
+    {
+      "rank": 8,
+      "regulation_infraction": "OPERATE FOOD PREMISE - MECHANICAL EQUIPMENT NOT MAINTAINED TO PROVIDE SUFFICIENT CHEMICAL SOLUTION RINSE - SEC. 20(1)(A)(II)(B)",
+      "count": 1785,
+      "share_of_infractions_pct": 2.25,
+      "crucial_count": 0
+    },
+    {
+      "rank": 9,
+      "regulation_infraction": "FOOD PREMISE NOT MAINTAINED WITH CLEAN WALLS IN FOOD-HANDLING ROOM - SEC. 7(1)(G)",
+      "count": 1715,
+      "share_of_infractions_pct": 2.16,
+      "crucial_count": 0
+    },
+    {
+      "rank": 10,
+      "regulation_infraction": "Fail to protect against harbouring of pests - Sec. 13(1)",
+      "count": 1702,
+      "share_of_infractions_pct": 2.14,
+      "crucial_count": 0
+    }
+  ],
+  "top_15_fsa_non_pass_rates_min500": [
+    {
+      "fsa": "M9N",
+      "inspections": 829,
+      "unique_establishments": 177,
+      "pass_count": 697,
+      "pass_pct": 84.08,
+      "conditional_pass_count": 128,
+      "conditional_pass_pct": 15.44,
+      "closed_count": 4,
+      "closed_pct": 0.48,
+      "non_pass_pct": 15.92,
+      "rank": 1
+    },
+    {
+      "fsa": "M6A",
+      "inspections": 1419,
+      "unique_establishments": 276,
+      "pass_count": 1269,
+      "pass_pct": 89.43,
+      "conditional_pass_count": 147,
+      "conditional_pass_pct": 10.36,
+      "closed_count": 3,
+      "closed_pct": 0.21,
+      "non_pass_pct": 10.57,
+      "rank": 2
+    },
+    {
+      "fsa": "M1V",
+      "inspections": 2153,
+      "unique_establishments": 573,
+      "pass_count": 1945,
+      "pass_pct": 90.34,
+      "conditional_pass_count": 208,
+      "conditional_pass_pct": 9.66,
+      "closed_count": 0,
+      "closed_pct": 0.0,
+      "non_pass_pct": 9.66,
+      "rank": 3
+    },
+    {
+      "fsa": "M5M",
+      "inspections": 646,
+      "unique_establishments": 125,
+      "pass_count": 585,
+      "pass_pct": 90.56,
+      "conditional_pass_count": 59,
+      "conditional_pass_pct": 9.13,
+      "closed_count": 2,
+      "closed_pct": 0.31,
+      "non_pass_pct": 9.44,
+      "rank": 4
+    },
+    {
+      "fsa": "M4C",
+      "inspections": 1049,
+      "unique_establishments": 293,
+      "pass_count": 951,
+      "pass_pct": 90.66,
+      "conditional_pass_count": 97,
+      "conditional_pass_pct": 9.25,
+      "closed_count": 1,
+      "closed_pct": 0.1,
+      "non_pass_pct": 9.34,
+      "rank": 5
+    },
+    {
+      "fsa": "M4P",
+      "inspections": 978,
+      "unique_establishments": 235,
+      "pass_count": 889,
+      "pass_pct": 90.9,
+      "conditional_pass_count": 89,
+      "conditional_pass_pct": 9.1,
+      "closed_count": 0,
+      "closed_pct": 0.0,
+      "non_pass_pct": 9.1,
+      "rank": 6
+    },
+    {
+      "fsa": "M3M",
+      "inspections": 607,
+      "unique_establishments": 135,
+      "pass_count": 552,
+      "pass_pct": 90.94,
+      "conditional_pass_count": 53,
+      "conditional_pass_pct": 8.73,
+      "closed_count": 1,
+      "closed_pct": 0.16,
+      "non_pass_pct": 8.9,
+      "rank": 7
+    },
+    {
+      "fsa": "M1K",
+      "inspections": 670,
+      "unique_establishments": 163,
+      "pass_count": 611,
+      "pass_pct": 91.19,
+      "conditional_pass_count": 57,
+      "conditional_pass_pct": 8.51,
+      "closed_count": 2,
+      "closed_pct": 0.3,
+      "non_pass_pct": 8.81,
+      "rank": 8
+    },
+    {
+      "fsa": "M6M",
+      "inspections": 992,
+      "unique_establishments": 231,
+      "pass_count": 905,
+      "pass_pct": 91.23,
+      "conditional_pass_count": 87,
+      "conditional_pass_pct": 8.77,
+      "closed_count": 0,
+      "closed_pct": 0.0,
+      "non_pass_pct": 8.77,
+      "rank": 9
+    },
+    {
+      "fsa": "M1J",
+      "inspections": 633,
+      "unique_establishments": 156,
+      "pass_count": 578,
+      "pass_pct": 91.31,
+      "conditional_pass_count": 53,
+      "conditional_pass_pct": 8.37,
+      "closed_count": 2,
+      "closed_pct": 0.32,
+      "non_pass_pct": 8.69,
+      "rank": 10
+    },
+    {
+      "fsa": "M3J",
+      "inspections": 1528,
+      "unique_establishments": 385,
+      "pass_count": 1396,
+      "pass_pct": 91.36,
+      "conditional_pass_count": 129,
+      "conditional_pass_pct": 8.44,
+      "closed_count": 3,
+      "closed_pct": 0.2,
+      "non_pass_pct": 8.64,
+      "rank": 11
+    },
+    {
+      "fsa": "M1B",
+      "inspections": 1059,
+      "unique_establishments": 274,
+      "pass_count": 968,
+      "pass_pct": 91.41,
+      "conditional_pass_count": 90,
+      "conditional_pass_pct": 8.5,
+      "closed_count": 1,
+      "closed_pct": 0.09,
+      "non_pass_pct": 8.59,
+      "rank": 12
+    },
+    {
+      "fsa": "M4J",
+      "inspections": 864,
+      "unique_establishments": 223,
+      "pass_count": 792,
+      "pass_pct": 91.67,
+      "conditional_pass_count": 72,
+      "conditional_pass_pct": 8.33,
+      "closed_count": 0,
+      "closed_pct": 0.0,
+      "non_pass_pct": 8.33,
+      "rank": 13
+    },
+    {
+      "fsa": "M1S",
+      "inspections": 1209,
+      "unique_establishments": 313,
+      "pass_count": 1109,
+      "pass_pct": 91.73,
+      "conditional_pass_count": 90,
+      "conditional_pass_pct": 7.44,
+      "closed_count": 10,
+      "closed_pct": 0.83,
+      "non_pass_pct": 8.27,
+      "rank": 14
+    },
+    {
+      "fsa": "M1H",
+      "inspections": 643,
+      "unique_establishments": 165,
+      "pass_count": 590,
+      "pass_pct": 91.76,
+      "conditional_pass_count": 50,
+      "conditional_pass_pct": 7.78,
+      "closed_count": 3,
+      "closed_pct": 0.47,
+      "non_pass_pct": 8.24,
+      "rank": 15
+    }
+  ],
+  "data_trap_audit": {
+    "row_vs_inspection_note": "Dinesafe.csv emits one row per observed infraction (or 1 row if zero infractions). Counting raw rows (135,168) inflates Conditional Pass from 6.06% (5,490 of 90,522 inspections) to 16.22% (21,926 rows).",
+    "conflicting_status_inspections": 0,
+    "rolling_window_note": "The live Dinesafe.csv feed holds a rolling window from 2023-11-10 to 2026-12-21 (roughly 3 years); 2023 is partial (Nov-Dec only) and should not be compared to full calendar years."
+  },
+  "caveats": [
+    "Strict zero-defamation policy: Individual restaurant names, street addresses, phone numbers, and establishment IDs are completely excluded from this audit. All figures are citywide, yearly, category, or high-volume FSA (>=500 inspections) aggregates.",
+    "Re-inspection dynamics: Establishments receiving a Conditional Pass or Closure undergo mandatory rapid re-inspection (usually within 24 to 48 hours), so inspection-level Pass totals include follow-up clearance visits.",
+    "Rolling publication window: Live Dinesafe.csv contains roughly 3 years of active records; older historical records live in the separate historical archive."
+  ]
+}

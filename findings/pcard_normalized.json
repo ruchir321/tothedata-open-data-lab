@@ -1,0 +1,738 @@
+{
+  "episode": {
+    "id": "BENCH-PCARD",
+    "slug": "pcard-normalized",
+    "title": "City of Toronto PCard Expenditures Audit (Normalized Divisions and Merchant Chains)",
+    "pillar": "Receipts",
+    "generated_at_utc": "2026-12-23T04:26:01Z",
+    "pull_date": "2026-12-23"
+  },
+  "attribution": {
+    "licence": "Contains information licensed under the Open Government Licence - Toronto.",
+    "licence_url": "https://open.toronto.ca/open-data-license/",
+    "non_affiliation": "Independent analysis, not affiliated with or endorsed by the City of Toronto."
+  },
+  "sources": {
+    "pcard_expenses": {
+      "dataset_slug": "pcard-expenditures",
+      "package_id": "ebc3f9c2-2f80-4405-bf4f-5fb309581485",
+      "package_refresh_rate": "Monthly",
+      "package_last_refreshed": "2026-11-24 18:13:17.362251",
+      "license_id": "open-government-licence-toronto",
+      "resource_id": "24b9c441-e6e6-4f81-aea0-315f613c1e6e",
+      "resource_name": "PCard Expenses.csv",
+      "resource_last_modified": "2026-11-24T18:13:05.824443",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/ebc3f9c2-2f80-4405-bf4f-5fb309581485/resource/24b9c441-e6e6-4f81-aea0-315f613c1e6e/download/pcard-expenses.csv",
+      "raw_filename": "data/raw/bench_pcard_normalized/pcard_expenses.csv",
+      "sha256": "06f54137bb17d2916a4eedf5de829ebc65d8ce632f7fcdcba60c91609e15a933",
+      "row_count": 866457
+    }
+  },
+  "headline_metrics": {
+    "total_rows": 866457,
+    "valid_amount_rows": 866456,
+    "null_amount_rows": 1,
+    "min_transaction_date": "2010-02-24",
+    "max_transaction_date": "2026-07-31",
+    "net_spend_cad": 254714805.24,
+    "gross_positive_spend_cad": 261105399.49,
+    "negative_credits_cad": -6390594.25,
+    "negative_row_count": 16831,
+    "all_median_cad": 91.54,
+    "all_mean_cad": 293.97,
+    "mean_to_median_ratio": 3.21,
+    "pos_median_cad": 95.91,
+    "pos_mean_cad": 307.32,
+    "pos_p25_cad": 35.99,
+    "pos_p75_cad": 272.16,
+    "pos_p90_cad": 717.64,
+    "pos_p99_cad": 2969.19,
+    "min_transaction_cad": -2358738.54,
+    "max_transaction_cad": 2358738.54,
+    "txns_2025": 81116,
+    "spend_2025_cad": 28587561.42,
+    "spend_2024_cad": 25069082.98,
+    "yoy_2024_to_2025_spend_pct": 14.04,
+    "txns_2026_ytd": 52012,
+    "spend_2026_ytd_cad": 17947199.92,
+    "raw_unique_divisions": 138,
+    "normalized_unique_divisions": 132,
+    "typo_facilities_divison_rows": 13686,
+    "raw_unique_merchants": 105308,
+    "normalized_unique_merchants": 38085,
+    "top_mcc_by_spend_name": "Government Services - Not Elsewhere Clas",
+    "top_mcc_by_spend_cad": 23604546.2,
+    "top_mcc_by_spend_share_pct": 9.27,
+    "top_mcc_by_spend_txns": 22594,
+    "top_merchant_chain_name": "HOME DEPOT",
+    "top_merchant_chain_spend_cad": 11911606.81,
+    "top_merchant_chain_txns": 68771
+  },
+  "yearly_trends": [
+    {
+      "year": 2010,
+      "transactions": 99,
+      "net_spend_cad": 21702.69,
+      "median_cad": 74.58,
+      "mean_cad": 219.22
+    },
+    {
+      "year": 2011,
+      "transactions": 40683,
+      "net_spend_cad": 7524596.9,
+      "median_cad": 64.96,
+      "mean_cad": 184.96
+    },
+    {
+      "year": 2012,
+      "transactions": 38677,
+      "net_spend_cad": 7374451.46,
+      "median_cad": 70.65,
+      "mean_cad": 190.67
+    },
+    {
+      "year": 2013,
+      "transactions": 40087,
+      "net_spend_cad": 7200252.68,
+      "median_cad": 67.62,
+      "mean_cad": 179.62
+    },
+    {
+      "year": 2014,
+      "transactions": 43929,
+      "net_spend_cad": 9291195.41,
+      "median_cad": 68.75,
+      "mean_cad": 211.5
+    },
+    {
+      "year": 2015,
+      "transactions": 47151,
+      "net_spend_cad": 11535158.4,
+      "median_cad": 75.7,
+      "mean_cad": 244.64
+    },
+    {
+      "year": 2016,
+      "transactions": 51204,
+      "net_spend_cad": 13633962.69,
+      "median_cad": 87.72,
+      "mean_cad": 266.27
+    },
+    {
+      "year": 2017,
+      "transactions": 54063,
+      "net_spend_cad": 15355511.06,
+      "median_cad": 89.61,
+      "mean_cad": 284.03
+    },
+    {
+      "year": 2018,
+      "transactions": 57987,
+      "net_spend_cad": 17005292.64,
+      "median_cad": 90.78,
+      "mean_cad": 293.26
+    },
+    {
+      "year": 2019,
+      "transactions": 61307,
+      "net_spend_cad": 17887246.85,
+      "median_cad": 90.35,
+      "mean_cad": 291.77
+    },
+    {
+      "year": 2020,
+      "transactions": 45792,
+      "net_spend_cad": 16496691.44,
+      "median_cad": 101.59,
+      "mean_cad": 360.25
+    },
+    {
+      "year": 2021,
+      "transactions": 43063,
+      "net_spend_cad": 15255674.93,
+      "median_cad": 112.99,
+      "mean_cad": 354.26
+    },
+    {
+      "year": 2022,
+      "transactions": 61307,
+      "net_spend_cad": 20311799.33,
+      "median_cad": 110.28,
+      "mean_cad": 331.31
+    },
+    {
+      "year": 2023,
+      "transactions": 72220,
+      "net_spend_cad": 24217449.45,
+      "median_cad": 107.62,
+      "mean_cad": 335.33
+    },
+    {
+      "year": 2024,
+      "transactions": 75758,
+      "net_spend_cad": 25069082.98,
+      "median_cad": 101.69,
+      "mean_cad": 330.91
+    },
+    {
+      "year": 2025,
+      "transactions": 81116,
+      "net_spend_cad": 28587561.42,
+      "median_cad": 106.16,
+      "mean_cad": 352.43
+    },
+    {
+      "year": 2026,
+      "transactions": 52012,
+      "net_spend_cad": 17947199.92,
+      "median_cad": 107.34,
+      "mean_cad": 345.06
+    }
+  ],
+  "top_15_merchant_categories_by_spend": [
+    {
+      "rank": 1,
+      "merchant_type": "Government Services - Not Elsewhere Clas",
+      "transactions": 22594,
+      "net_spend_cad": 23604546.2,
+      "share_of_spend_pct": 9.27,
+      "median_cad": 135.6,
+      "mean_cad": 1044.73
+    },
+    {
+      "rank": 2,
+      "merchant_type": "Home Supply Warehouse",
+      "transactions": 110035,
+      "net_spend_cad": 17727763.92,
+      "share_of_spend_pct": 6.96,
+      "median_cad": 82.81,
+      "mean_cad": 161.11
+    },
+    {
+      "rank": 3,
+      "merchant_type": "Industrial Supplies Not Elsewhere Classi",
+      "transactions": 35615,
+      "net_spend_cad": 12974676.41,
+      "share_of_spend_pct": 5.09,
+      "median_cad": 177.36,
+      "mean_cad": 364.3
+    },
+    {
+      "rank": 4,
+      "merchant_type": "Grocery Stores, Supermarkets",
+      "transactions": 103755,
+      "net_spend_cad": 8234183.01,
+      "share_of_spend_pct": 3.23,
+      "median_cad": 43.84,
+      "mean_cad": 79.36
+    },
+    {
+      "rank": 5,
+      "merchant_type": "Hardware Stores",
+      "transactions": 36882,
+      "net_spend_cad": 8167929.51,
+      "share_of_spend_pct": 3.21,
+      "median_cad": 101.67,
+      "mean_cad": 221.46
+    },
+    {
+      "rank": 6,
+      "merchant_type": "Business Services - Not Elsewhere Classi",
+      "transactions": 12187,
+      "net_spend_cad": 6506971.72,
+      "share_of_spend_pct": 2.55,
+      "median_cad": 211.93,
+      "mean_cad": 533.93
+    },
+    {
+      "rank": 7,
+      "merchant_type": "Direct Marketing - Catalog Merchants",
+      "transactions": 5901,
+      "net_spend_cad": 5059545.25,
+      "share_of_spend_pct": 1.99,
+      "median_cad": 566.15,
+      "mean_cad": 857.4
+    },
+    {
+      "rank": 8,
+      "merchant_type": "Computer Network/Information Services",
+      "transactions": 58875,
+      "net_spend_cad": 4570119.77,
+      "share_of_spend_pct": 1.79,
+      "median_cad": 64.29,
+      "mean_cad": 77.62
+    },
+    {
+      "rank": 9,
+      "merchant_type": "Organizations, Membership - Not Elsewher",
+      "transactions": 6548,
+      "net_spend_cad": 3999136.32,
+      "share_of_spend_pct": 1.57,
+      "median_cad": 372.9,
+      "mean_cad": 610.74
+    },
+    {
+      "rank": 10,
+      "merchant_type": "Lawn and Garden Supply Stores",
+      "transactions": 10031,
+      "net_spend_cad": 3959419.49,
+      "share_of_spend_pct": 1.55,
+      "median_cad": 213.59,
+      "mean_cad": 394.72
+    },
+    {
+      "rank": 11,
+      "merchant_type": "Sporting Goods Stores",
+      "transactions": 7831,
+      "net_spend_cad": 3591978.39,
+      "share_of_spend_pct": 1.41,
+      "median_cad": 265.21,
+      "mean_cad": 458.69
+    },
+    {
+      "rank": 12,
+      "merchant_type": "Commercial Equipment Not Elsewhere Class",
+      "transactions": 5588,
+      "net_spend_cad": 3564054.63,
+      "share_of_spend_pct": 1.4,
+      "median_cad": 344.06,
+      "mean_cad": 637.81
+    },
+    {
+      "rank": 13,
+      "merchant_type": "Advertising Services",
+      "transactions": 7528,
+      "net_spend_cad": 3526183.45,
+      "share_of_spend_pct": 1.38,
+      "median_cad": 206.78,
+      "mean_cad": 468.41
+    },
+    {
+      "rank": 14,
+      "merchant_type": "Lodging - Hotels, Motels, Resorts - Not",
+      "transactions": 3981,
+      "net_spend_cad": 3517678.55,
+      "share_of_spend_pct": 1.38,
+      "median_cad": 362.68,
+      "mean_cad": 883.62
+    },
+    {
+      "rank": 15,
+      "merchant_type": "Organizations, Charitable and Social Ser",
+      "transactions": 7053,
+      "net_spend_cad": 3324435.97,
+      "share_of_spend_pct": 1.31,
+      "median_cad": 259.9,
+      "mean_cad": 471.35
+    }
+  ],
+  "top_10_merchant_categories_by_txns": [
+    {
+      "rank": 1,
+      "merchant_type": "Home Supply Warehouse",
+      "transactions": 110035,
+      "share_of_txns_pct": 12.7,
+      "net_spend_cad": 17727763.92,
+      "median_cad": 82.81
+    },
+    {
+      "rank": 2,
+      "merchant_type": "Grocery Stores, Supermarkets",
+      "transactions": 103755,
+      "share_of_txns_pct": 11.97,
+      "net_spend_cad": 8234183.01,
+      "median_cad": 43.84
+    },
+    {
+      "rank": 3,
+      "merchant_type": "Computer Network/Information Services",
+      "transactions": 58875,
+      "share_of_txns_pct": 6.79,
+      "net_spend_cad": 4570119.77,
+      "median_cad": 64.29
+    },
+    {
+      "rank": 4,
+      "merchant_type": "Discount Stores",
+      "transactions": 40453,
+      "share_of_txns_pct": 4.67,
+      "net_spend_cad": 3041600.15,
+      "median_cad": 41.25
+    },
+    {
+      "rank": 5,
+      "merchant_type": "Hardware Stores",
+      "transactions": 36882,
+      "share_of_txns_pct": 4.26,
+      "net_spend_cad": 8167929.51,
+      "median_cad": 101.67
+    },
+    {
+      "rank": 6,
+      "merchant_type": "Industrial Supplies Not Elsewhere Classi",
+      "transactions": 35615,
+      "share_of_txns_pct": 4.11,
+      "net_spend_cad": 12974676.41,
+      "median_cad": 177.36
+    },
+    {
+      "rank": 7,
+      "merchant_type": "Government Services - Not Elsewhere Clas",
+      "transactions": 22594,
+      "share_of_txns_pct": 2.61,
+      "net_spend_cad": 23604546.2,
+      "median_cad": 135.6
+    },
+    {
+      "rank": 8,
+      "merchant_type": "Fines",
+      "transactions": 20205,
+      "share_of_txns_pct": 2.33,
+      "net_spend_cad": 409500.09,
+      "median_cad": 10.0
+    },
+    {
+      "rank": 9,
+      "merchant_type": "Information Retrieval Services",
+      "transactions": 15386,
+      "share_of_txns_pct": 1.78,
+      "net_spend_cad": 846123.2,
+      "median_cad": 12.17
+    },
+    {
+      "rank": 10,
+      "merchant_type": "Wholesale Clubs",
+      "transactions": 12887,
+      "share_of_txns_pct": 1.49,
+      "net_spend_cad": 2607511.81,
+      "median_cad": 128.75
+    }
+  ],
+  "top_15_divisions_normalized": [
+    {
+      "rank": 1,
+      "division_normalized": "PARKS, FORESTRY & RECREATION (COMBINED)",
+      "transactions": 432300,
+      "net_spend_cad": 97376484.84,
+      "share_of_spend_pct": 38.23,
+      "median_cad": 88.32
+    },
+    {
+      "rank": 2,
+      "division_normalized": "TORONTO WATER",
+      "transactions": 69330,
+      "net_spend_cad": 21469985.21,
+      "share_of_spend_pct": 8.43,
+      "median_cad": 125.0
+    },
+    {
+      "rank": 3,
+      "division_normalized": "FLEET SERVICES",
+      "transactions": 7069,
+      "net_spend_cad": 20505177.83,
+      "share_of_spend_pct": 8.05,
+      "median_cad": 663.31
+    },
+    {
+      "rank": 4,
+      "division_normalized": "ECONOMIC DEVELOPMENT & CULTURE",
+      "transactions": 57682,
+      "net_spend_cad": 19693544.34,
+      "share_of_spend_pct": 7.73,
+      "median_cad": 76.12
+    },
+    {
+      "rank": 5,
+      "division_normalized": "FACILITIES MANAGEMENT",
+      "transactions": 47930,
+      "net_spend_cad": 11842401.8,
+      "share_of_spend_pct": 4.65,
+      "median_cad": 103.96
+    },
+    {
+      "rank": 6,
+      "division_normalized": "SHELTER, SUPPORT & HOUSING ADMINISTRATION",
+      "transactions": 16080,
+      "net_spend_cad": 9814842.36,
+      "share_of_spend_pct": 3.85,
+      "median_cad": 185.5
+    },
+    {
+      "rank": 7,
+      "division_normalized": "PUBLIC HEALTH",
+      "transactions": 21262,
+      "net_spend_cad": 8222573.38,
+      "share_of_spend_pct": 3.23,
+      "median_cad": 114.11
+    },
+    {
+      "rank": 8,
+      "division_normalized": "SENIORS SERVICES & LONG-TERM CARE",
+      "transactions": 23454,
+      "net_spend_cad": 6411471.6,
+      "share_of_spend_pct": 2.52,
+      "median_cad": 90.32
+    },
+    {
+      "rank": 9,
+      "division_normalized": "FIRE SERVICES",
+      "transactions": 16087,
+      "net_spend_cad": 6352234.75,
+      "share_of_spend_pct": 2.49,
+      "median_cad": 107.39
+    },
+    {
+      "rank": 10,
+      "division_normalized": "TORONTO PARAMEDIC SERVICES",
+      "transactions": 11619,
+      "net_spend_cad": 5892239.38,
+      "share_of_spend_pct": 2.31,
+      "median_cad": 131.08
+    },
+    {
+      "rank": 11,
+      "division_normalized": "SOLID WASTE MANAGEMENT",
+      "transactions": 15752,
+      "net_spend_cad": 3883040.95,
+      "share_of_spend_pct": 1.52,
+      "median_cad": 101.94
+    },
+    {
+      "rank": 12,
+      "division_normalized": "EMPLOYMENT & SOCIAL SERVICES",
+      "transactions": 11513,
+      "net_spend_cad": 3132529.79,
+      "share_of_spend_pct": 1.23,
+      "median_cad": 53.31
+    },
+    {
+      "rank": 13,
+      "division_normalized": "LEGAL SERVICES",
+      "transactions": 39416,
+      "net_spend_cad": 2817671.16,
+      "share_of_spend_pct": 1.11,
+      "median_cad": 18.0
+    },
+    {
+      "rank": 14,
+      "division_normalized": "TORONTO SHELTER & SUPPORT SERVICES",
+      "transactions": 5662,
+      "net_spend_cad": 2696467.02,
+      "share_of_spend_pct": 1.06,
+      "median_cad": 146.89
+    },
+    {
+      "rank": 15,
+      "division_normalized": "MUNICIPAL LICENSING & STANDARDS",
+      "transactions": 6709,
+      "net_spend_cad": 2573610.63,
+      "share_of_spend_pct": 1.01,
+      "median_cad": 100.0
+    }
+  ],
+  "top_15_merchant_chains_normalized": [
+    {
+      "rank": 1,
+      "merchant_chain": "HOME DEPOT",
+      "transactions": 68771,
+      "net_spend_cad": 11911606.81,
+      "share_of_spend_pct": 4.68,
+      "median_cad": 89.11
+    },
+    {
+      "rank": 2,
+      "merchant_chain": "AMAZON / AMZN",
+      "transactions": 59967,
+      "net_spend_cad": 6993186.73,
+      "share_of_spend_pct": 2.75,
+      "median_cad": 64.39
+    },
+    {
+      "rank": 3,
+      "merchant_chain": "MTO RUS - SO LAKESHORE",
+      "transactions": 1885,
+      "net_spend_cad": 6459814.22,
+      "share_of_spend_pct": 2.54,
+      "median_cad": 1155.75
+    },
+    {
+      "rank": 4,
+      "merchant_chain": "MTO RUS SERVICEONTARIO",
+      "transactions": 1162,
+      "net_spend_cad": 5070691.45,
+      "share_of_spend_pct": 1.99,
+      "median_cad": 2998.62
+    },
+    {
+      "rank": 5,
+      "merchant_chain": "CANADIAN TIRE",
+      "transactions": 38717,
+      "net_spend_cad": 5005644.87,
+      "share_of_spend_pct": 1.97,
+      "median_cad": 73.44
+    },
+    {
+      "rank": 6,
+      "merchant_chain": "ULINE",
+      "transactions": 5682,
+      "net_spend_cad": 4969575.36,
+      "share_of_spend_pct": 1.95,
+      "median_cad": 581.27
+    },
+    {
+      "rank": 7,
+      "merchant_chain": "WALMART",
+      "transactions": 33195,
+      "net_spend_cad": 3547201.13,
+      "share_of_spend_pct": 1.39,
+      "median_cad": 62.82
+    },
+    {
+      "rank": 8,
+      "merchant_chain": "PAYPAL (AGGREGATOR)",
+      "transactions": 6105,
+      "net_spend_cad": 3197913.07,
+      "share_of_spend_pct": 1.26,
+      "median_cad": 232.88
+    },
+    {
+      "rank": 9,
+      "merchant_chain": "MTO TSD SO TO DANFORTH",
+      "transactions": 520,
+      "net_spend_cad": 2878791.07,
+      "share_of_spend_pct": 1.13,
+      "median_cad": 6078.88
+    },
+    {
+      "rank": 10,
+      "merchant_chain": "COSTCO WHOLESALE",
+      "transactions": 12782,
+      "net_spend_cad": 2601976.18,
+      "share_of_spend_pct": 1.02,
+      "median_cad": 129.81
+    },
+    {
+      "rank": 11,
+      "merchant_chain": "LOWES / RONA",
+      "transactions": 16167,
+      "net_spend_cad": 2507595.73,
+      "share_of_spend_pct": 0.98,
+      "median_cad": 75.7
+    },
+    {
+      "rank": 12,
+      "merchant_chain": "CARD ISSUER/BANK ADJUSTME",
+      "transactions": 1,
+      "net_spend_cad": 2358738.54,
+      "share_of_spend_pct": 0.93,
+      "median_cad": 2358738.54
+    },
+    {
+      "rank": 13,
+      "merchant_chain": "MTO RUS - SO TO DANFOR",
+      "transactions": 325,
+      "net_spend_cad": 1469619.63,
+      "share_of_spend_pct": 0.58,
+      "median_cad": 2926.0
+    },
+    {
+      "rank": 14,
+      "merchant_chain": "SERVICEONTARIO-034",
+      "transactions": 449,
+      "net_spend_cad": 1438151.27,
+      "share_of_spend_pct": 0.56,
+      "median_cad": 1309.0
+    },
+    {
+      "rank": 15,
+      "merchant_chain": "DOLLARAMA",
+      "transactions": 24641,
+      "net_spend_cad": 1386807.23,
+      "share_of_spend_pct": 0.54,
+      "median_cad": 33.96
+    }
+  ],
+  "top_10_gl_accounts": [
+    {
+      "rank": 1,
+      "gl_account_description": "PERMIT & LICENSE FEES",
+      "transactions": 12763,
+      "net_spend_cad": 21206696.19,
+      "share_of_spend_pct": 8.33
+    },
+    {
+      "rank": 2,
+      "gl_account_description": "RECREATIONAL & EDUCATIONAL SUPPLIES",
+      "transactions": 138041,
+      "net_spend_cad": 19866258.69,
+      "share_of_spend_pct": 7.8
+    },
+    {
+      "rank": 3,
+      "gl_account_description": "BLDG REPAIRS & RENOVATION SUPPLIES",
+      "transactions": 66543,
+      "net_spend_cad": 18176664.43,
+      "share_of_spend_pct": 7.14
+    },
+    {
+      "rank": 4,
+      "gl_account_description": "PARTS - MACHINERY & EQUIPMENT",
+      "transactions": 38814,
+      "net_spend_cad": 12150901.84,
+      "share_of_spend_pct": 4.77
+    },
+    {
+      "rank": 5,
+      "gl_account_description": "GENERAL HARDWARE",
+      "transactions": 49324,
+      "net_spend_cad": 10728065.42,
+      "share_of_spend_pct": 4.21
+    },
+    {
+      "rank": 6,
+      "gl_account_description": "MISCELLANEOUS MATERIALS & SUPPLIES",
+      "transactions": 40596,
+      "net_spend_cad": 10547456.38,
+      "share_of_spend_pct": 4.14
+    },
+    {
+      "rank": 7,
+      "gl_account_description": "FOOD & NON-ALCOHOLIC BEVERAGES",
+      "transactions": 89215,
+      "net_spend_cad": 8759743.86,
+      "share_of_spend_pct": 3.44
+    },
+    {
+      "rank": 8,
+      "gl_account_description": "TRAINING & DEVELOPMENT - EXTERNAL",
+      "transactions": 9898,
+      "net_spend_cad": 6898950.21,
+      "share_of_spend_pct": 2.71
+    },
+    {
+      "rank": 9,
+      "gl_account_description": "GENERAL EQUIPMENT",
+      "transactions": 7551,
+      "net_spend_cad": 5608652.1,
+      "share_of_spend_pct": 2.2
+    },
+    {
+      "rank": 10,
+      "gl_account_description": "(BLANK)",
+      "transactions": 17408,
+      "net_spend_cad": 5378224.95,
+      "share_of_spend_pct": 2.11
+    }
+  ],
+  "data_trap_audit": {
+    "offsetting_extremes_note": "The single largest positive transaction ($2,358,738.54, count=1) is matched by an exact offsetting negative credit ($-2,358,738.54, count=1). Across the full file, 16,831 negative refund/reversal rows total $-6,390,594.25; gross positive spend ($261,105,399.49) must be distinguished from net spend ($254,714,805.24).",
+    "division_normalization_note": "Raw Division strings contain 138 values, including 13,686 rows misspelled as 'FACILITIES MANAGEMENT DIVISON' and a 2024 Parks reorganization splitting 'PARKS, FORESTRY & RECREATION' and 'PARKS AND RECREATION'. Deterministic normalization consolidates them to 132 canonical division buckets.",
+    "merchant_fragmentation_note": "Raw Merchant Name strings contain 105,308 distinct values because retail chains embed store numbers (for example 'LOWES #02640*' or 'HOME DEPOT #7001'). Regex stem consolidation reduces this to 38,085 normalized merchant labels and reveals true chain-level spend.",
+    "currency_note": "15,990 transactions originated in non-CAD currencies (primarily USD, EUR, GBP) before CAD settlement; 2,947 rows leave Transaction Currency blank while still reporting CAD settlement amounts."
+  },
+  "caveats": [
+    "Aggregate institutional vendors and categories only: No cardholder names exist in the City dataset, and no individual employee or small business is singled out for misconduct.",
+    "Operational procurement context: Municipal PCards cover routine low-value field operations (hardware supplies for Parks and Toronto Water, groceries for Seniors Services and Long-Term Care homes, library materials, and utility/software fees), explaining the low $91.54 median transaction.",
+    "2026 YTD is partial: The latest CKAN snapshot covers transactions through July 2026; compare complete calendar years (through 2025) for annual totals."
+  ]
+}

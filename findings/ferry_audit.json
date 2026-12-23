@@ -1,0 +1,475 @@
+{
+  "episode": {
+    "id": "BENCH-FERRY",
+    "slug": "ferry-audit",
+    "title": "Toronto Island Ferry Ticket Counts Audit: Seasonality, Sales Gaps, and Hourly Bottlenecks",
+    "pillar": "Getting Around",
+    "generated_at_utc": "2026-12-23T04:26:02Z",
+    "pull_date": "2026-12-23"
+  },
+  "attribution": {
+    "licence": "Contains information licensed under the Open Government Licence - Toronto.",
+    "licence_url": "https://open.toronto.ca/open-data-license/",
+    "non_affiliation": "Independent analysis, not affiliated with or endorsed by the City of Toronto."
+  },
+  "sources": {
+    "ferry_tickets": {
+      "dataset_slug": "toronto-island-ferry-ticket-counts",
+      "package_id": "000ec8ae-1231-49ca-b6f8-6eb35b74a7ee",
+      "package_refresh_rate": "Real-time",
+      "package_last_refreshed": "2026-12-23 03:18:33.676579",
+      "license_id": "open-government-licence-toronto",
+      "resource_id": "6c8e7ce0-1961-4c11-ba89-9db5deda88c0",
+      "resource_name": "Toronto Island Ferry Ticket Counts.csv",
+      "resource_last_modified": "2026-12-23T03:18:30.874934",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/000ec8ae-1231-49ca-b6f8-6eb35b74a7ee/resource/6c8e7ce0-1961-4c11-ba89-9db5deda88c0/download/toronto-island-ferry-ticket-counts.csv",
+      "raw_filename": "data/raw/bench_ferry_audit/toronto_island_ferry_ticket_counts.csv",
+      "sha256": "c6a9e2f736fabf67631e1a6f43cf23c5af8ffe8f511d2d60dec78dbea9018cf1",
+      "row_count": 288582
+    }
+  },
+  "headline_metrics": {
+    "total_15min_rows": 288582,
+    "min_timestamp": "2015-05-01T13:30:00",
+    "max_timestamp": "2026-12-22T21:30:00",
+    "all_time_sales": 14661746,
+    "all_time_redemptions": 14452216,
+    "all_time_sales_minus_redemptions": 209530,
+    "all_time_redemption_to_sales_pct": 98.57,
+    "sales_2025": 1513483,
+    "redemptions_2025": 1525849,
+    "redemption_to_sales_2025_pct": 100.82,
+    "sales_2026_ytd": 1683886,
+    "redemptions_2026_ytd": 1660350,
+    "summer_jul_aug_redemptions_2025": 746085,
+    "summer_jul_aug_share_2025_pct": 48.9,
+    "winter_jan_feb_redemptions_2025": 37046,
+    "summer_to_winter_ratio_2025": 20.14,
+    "summer_peak_redemption_hour_2025": 11,
+    "summer_peak_redemption_hour_share_pct": 11.92,
+    "summer_peak_sales_hour_2025": 12,
+    "summer_weekend_avg_daily_redemptions_2025": 16182.7,
+    "summer_weekday_avg_daily_redemptions_2025": 8444.9,
+    "summer_weekend_vs_weekday_ratio_2025": 1.92,
+    "all_time_peak_day_date": "2026-08-03",
+    "all_time_peak_day_dow": "Monday",
+    "all_time_peak_day_redemptions": 27885,
+    "all_time_peak_day_sales": 28990
+  },
+  "yearly_totals": [
+    {
+      "year": 2015,
+      "intervals": 14995,
+      "sales": 1189620,
+      "redemptions": 978707,
+      "sales_minus_redemptions": 210913,
+      "redemption_to_sales_pct": 82.27
+    },
+    {
+      "year": 2016,
+      "intervals": 23240,
+      "sales": 1518428,
+      "redemptions": 1425779,
+      "sales_minus_redemptions": 92649,
+      "redemption_to_sales_pct": 93.9
+    },
+    {
+      "year": 2017,
+      "intervals": 22101,
+      "sales": 682346,
+      "redemptions": 698861,
+      "sales_minus_redemptions": -16515,
+      "redemption_to_sales_pct": 102.42
+    },
+    {
+      "year": 2018,
+      "intervals": 24665,
+      "sales": 1463589,
+      "redemptions": 1493560,
+      "sales_minus_redemptions": -29971,
+      "redemption_to_sales_pct": 102.05
+    },
+    {
+      "year": 2019,
+      "intervals": 24670,
+      "sales": 1249725,
+      "redemptions": 1278505,
+      "sales_minus_redemptions": -28780,
+      "redemption_to_sales_pct": 102.3
+    },
+    {
+      "year": 2020,
+      "intervals": 22741,
+      "sales": 366606,
+      "redemptions": 374546,
+      "sales_minus_redemptions": -7940,
+      "redemption_to_sales_pct": 102.17
+    },
+    {
+      "year": 2021,
+      "intervals": 25231,
+      "sales": 782368,
+      "redemptions": 773040,
+      "sales_minus_redemptions": 9328,
+      "redemption_to_sales_pct": 98.81
+    },
+    {
+      "year": 2022,
+      "intervals": 25733,
+      "sales": 1346659,
+      "redemptions": 1349778,
+      "sales_minus_redemptions": -3119,
+      "redemption_to_sales_pct": 100.23
+    },
+    {
+      "year": 2023,
+      "intervals": 26295,
+      "sales": 1491473,
+      "redemptions": 1502883,
+      "sales_minus_redemptions": -11410,
+      "redemption_to_sales_pct": 100.77
+    },
+    {
+      "year": 2024,
+      "intervals": 26261,
+      "sales": 1373563,
+      "redemptions": 1390358,
+      "sales_minus_redemptions": -16795,
+      "redemption_to_sales_pct": 101.22
+    },
+    {
+      "year": 2025,
+      "intervals": 26240,
+      "sales": 1513483,
+      "redemptions": 1525849,
+      "sales_minus_redemptions": -12366,
+      "redemption_to_sales_pct": 100.82
+    },
+    {
+      "year": 2026,
+      "intervals": 26410,
+      "sales": 1683886,
+      "redemptions": 1660350,
+      "sales_minus_redemptions": 23536,
+      "redemption_to_sales_pct": 98.6
+    }
+  ],
+  "monthly_2025": [
+    {
+      "month": "2025-01",
+      "sales": 14059,
+      "redemptions": 17129,
+      "share_of_year_redemptions_pct": 1.12,
+      "avg_daily_redemptions": 552.5
+    },
+    {
+      "month": "2025-02",
+      "sales": 16558,
+      "redemptions": 19917,
+      "share_of_year_redemptions_pct": 1.31,
+      "avg_daily_redemptions": 711.3
+    },
+    {
+      "month": "2025-03",
+      "sales": 23790,
+      "redemptions": 27205,
+      "share_of_year_redemptions_pct": 1.78,
+      "avg_daily_redemptions": 877.6
+    },
+    {
+      "month": "2025-04",
+      "sales": 56079,
+      "redemptions": 58770,
+      "share_of_year_redemptions_pct": 3.85,
+      "avg_daily_redemptions": 1959.0
+    },
+    {
+      "month": "2025-05",
+      "sales": 118338,
+      "redemptions": 116854,
+      "share_of_year_redemptions_pct": 7.66,
+      "avg_daily_redemptions": 3769.5
+    },
+    {
+      "month": "2025-06",
+      "sales": 243932,
+      "redemptions": 239766,
+      "share_of_year_redemptions_pct": 15.71,
+      "avg_daily_redemptions": 7992.2
+    },
+    {
+      "month": "2025-07",
+      "sales": 370626,
+      "redemptions": 365303,
+      "share_of_year_redemptions_pct": 23.94,
+      "avg_daily_redemptions": 11784.0
+    },
+    {
+      "month": "2025-08",
+      "sales": 385275,
+      "redemptions": 380782,
+      "share_of_year_redemptions_pct": 24.96,
+      "avg_daily_redemptions": 12283.3
+    },
+    {
+      "month": "2025-09",
+      "sales": 162632,
+      "redemptions": 166671,
+      "share_of_year_redemptions_pct": 10.92,
+      "avg_daily_redemptions": 5555.7
+    },
+    {
+      "month": "2025-10",
+      "sales": 81714,
+      "redemptions": 85523,
+      "share_of_year_redemptions_pct": 5.6,
+      "avg_daily_redemptions": 2758.8
+    },
+    {
+      "month": "2025-11",
+      "sales": 25551,
+      "redemptions": 29496,
+      "share_of_year_redemptions_pct": 1.93,
+      "avg_daily_redemptions": 983.2
+    },
+    {
+      "month": "2025-12",
+      "sales": 14929,
+      "redemptions": 18433,
+      "share_of_year_redemptions_pct": 1.21,
+      "avg_daily_redemptions": 594.6
+    }
+  ],
+  "summer_2025_hourly_bottleneck": [
+    {
+      "hour": 0,
+      "sales": 5217,
+      "redemptions": 2,
+      "share_of_summer_redemptions_pct": 0.0,
+      "sales_to_redemption_ratio": 2608.5
+    },
+    {
+      "hour": 1,
+      "sales": 2159,
+      "redemptions": 0,
+      "share_of_summer_redemptions_pct": 0.0,
+      "sales_to_redemption_ratio": null
+    },
+    {
+      "hour": 2,
+      "sales": 802,
+      "redemptions": 0,
+      "share_of_summer_redemptions_pct": 0.0,
+      "sales_to_redemption_ratio": null
+    },
+    {
+      "hour": 3,
+      "sales": 503,
+      "redemptions": 0,
+      "share_of_summer_redemptions_pct": 0.0,
+      "sales_to_redemption_ratio": null
+    },
+    {
+      "hour": 4,
+      "sales": 336,
+      "redemptions": 0,
+      "share_of_summer_redemptions_pct": 0.0,
+      "sales_to_redemption_ratio": null
+    },
+    {
+      "hour": 5,
+      "sales": 593,
+      "redemptions": 1,
+      "share_of_summer_redemptions_pct": 0.0,
+      "sales_to_redemption_ratio": 593.0
+    },
+    {
+      "hour": 6,
+      "sales": 3396,
+      "redemptions": 2753,
+      "share_of_summer_redemptions_pct": 0.28,
+      "sales_to_redemption_ratio": 1.23
+    },
+    {
+      "hour": 7,
+      "sales": 12229,
+      "redemptions": 4963,
+      "share_of_summer_redemptions_pct": 0.5,
+      "sales_to_redemption_ratio": 2.46
+    },
+    {
+      "hour": 8,
+      "sales": 30179,
+      "redemptions": 15824,
+      "share_of_summer_redemptions_pct": 1.61,
+      "sales_to_redemption_ratio": 1.91
+    },
+    {
+      "hour": 9,
+      "sales": 61858,
+      "redemptions": 64545,
+      "share_of_summer_redemptions_pct": 6.55,
+      "sales_to_redemption_ratio": 0.96
+    },
+    {
+      "hour": 10,
+      "sales": 77835,
+      "redemptions": 88887,
+      "share_of_summer_redemptions_pct": 9.02,
+      "sales_to_redemption_ratio": 0.88
+    },
+    {
+      "hour": 11,
+      "sales": 104204,
+      "redemptions": 117558,
+      "share_of_summer_redemptions_pct": 11.92,
+      "sales_to_redemption_ratio": 0.89
+    },
+    {
+      "hour": 12,
+      "sales": 105177,
+      "redemptions": 115699,
+      "share_of_summer_redemptions_pct": 11.74,
+      "sales_to_redemption_ratio": 0.91
+    },
+    {
+      "hour": 13,
+      "sales": 101819,
+      "redemptions": 109404,
+      "share_of_summer_redemptions_pct": 11.1,
+      "sales_to_redemption_ratio": 0.93
+    },
+    {
+      "hour": 14,
+      "sales": 101146,
+      "redemptions": 106042,
+      "share_of_summer_redemptions_pct": 10.76,
+      "sales_to_redemption_ratio": 0.95
+    },
+    {
+      "hour": 15,
+      "sales": 87232,
+      "redemptions": 91891,
+      "share_of_summer_redemptions_pct": 9.32,
+      "sales_to_redemption_ratio": 0.95
+    },
+    {
+      "hour": 16,
+      "sales": 74464,
+      "redemptions": 77765,
+      "share_of_summer_redemptions_pct": 7.89,
+      "sales_to_redemption_ratio": 0.96
+    },
+    {
+      "hour": 17,
+      "sales": 60261,
+      "redemptions": 59816,
+      "share_of_summer_redemptions_pct": 6.07,
+      "sales_to_redemption_ratio": 1.01
+    },
+    {
+      "hour": 18,
+      "sales": 51649,
+      "redemptions": 51471,
+      "share_of_summer_redemptions_pct": 5.22,
+      "sales_to_redemption_ratio": 1.0
+    },
+    {
+      "hour": 19,
+      "sales": 38721,
+      "redemptions": 36613,
+      "share_of_summer_redemptions_pct": 3.71,
+      "sales_to_redemption_ratio": 1.06
+    },
+    {
+      "hour": 20,
+      "sales": 27708,
+      "redemptions": 21026,
+      "share_of_summer_redemptions_pct": 2.13,
+      "sales_to_redemption_ratio": 1.32
+    },
+    {
+      "hour": 21,
+      "sales": 21133,
+      "redemptions": 10901,
+      "share_of_summer_redemptions_pct": 1.11,
+      "sales_to_redemption_ratio": 1.94
+    },
+    {
+      "hour": 22,
+      "sales": 16838,
+      "redemptions": 4979,
+      "share_of_summer_redemptions_pct": 0.51,
+      "sales_to_redemption_ratio": 3.38
+    },
+    {
+      "hour": 23,
+      "sales": 14374,
+      "redemptions": 5711,
+      "share_of_summer_redemptions_pct": 0.58,
+      "sales_to_redemption_ratio": 2.52
+    }
+  ],
+  "top_10_15min_redemption_spikes": [
+    {
+      "timestamp": "2023-08-15T20:15:00",
+      "redemptions": 7216,
+      "sales": 7229
+    },
+    {
+      "timestamp": "2023-10-10T14:00:00",
+      "redemptions": 5535,
+      "sales": 5518
+    },
+    {
+      "timestamp": "2024-06-19T19:00:00",
+      "redemptions": 5341,
+      "sales": 5342
+    },
+    {
+      "timestamp": "2025-09-01T17:30:00",
+      "redemptions": 5256,
+      "sales": 5218
+    },
+    {
+      "timestamp": "2024-08-05T22:00:00",
+      "redemptions": 4973,
+      "sales": 4995
+    },
+    {
+      "timestamp": "2024-09-07T17:00:00",
+      "redemptions": 4966,
+      "sales": 4974
+    },
+    {
+      "timestamp": "2026-08-22T16:30:00",
+      "redemptions": 4889,
+      "sales": 4819
+    },
+    {
+      "timestamp": "2026-07-16T19:15:00",
+      "redemptions": 4823,
+      "sales": 4836
+    },
+    {
+      "timestamp": "2026-08-08T18:45:00",
+      "redemptions": 4359,
+      "sales": 4381
+    },
+    {
+      "timestamp": "2025-09-24T22:30:00",
+      "redemptions": 4020,
+      "sales": 4015
+    }
+  ],
+  "data_trap_audit": {
+    "extreme_15min_spike_note": "31 intervals exceed 1,500 redemptions in 15 minutes (max = 7,216 at 2023-08-15T20:15:00), exceeding single-vessel boarding capacity and reflecting queued scanner batch syncs or multi-vessel/special-event surges.",
+    "redemption_exceeds_sales_note": "In multiple calendar years (including 2018, 2019, 2022, 2023, 2024, and 2025), recorded redemptions slightly exceed recorded ticket sales (~100.5% to 102%) because multi-ride season passes, online tickets bought in a prior period, and complimentary/exempt scans count as redemptions without matching point-of-sale rows.",
+    "sparse_interval_note": "The feed only logs 15-minute intervals with non-zero ticket activity (~26,200 intervals/year out of 35,040 possible 15-minute slots); daily averages must divide by calendar days in the period, not row counts."
+  },
+  "caveats": [
+    "Outbound-only ticketing: Ferry tickets cover a round trip and are scanned only at the Jack Layton Ferry Terminal (city-side departure); return trips from the Toronto Islands are not scanned.",
+    "2017 Lake Ontario flooding and 2020 COVID-19 closures: Sharp historical dips in 2017 (698,861 redemptions) and 2020 (374,546 redemptions) reflect documented island park closures.",
+    "No route breakdown: The real-time ticket-count feed aggregates Centre Island, Hanlan's Point, and Ward's Island ferries together."
+  ]
+}

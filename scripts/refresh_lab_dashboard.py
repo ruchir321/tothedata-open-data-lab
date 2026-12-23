@@ -149,6 +149,292 @@ def normalize_timestamp(ts: str | None) -> str | None:
     return val
 
 
+TTL_EXEMPT_CADENCES: frozenset[str] = frozenset(
+    {
+        "annually",
+        "annual",
+        "yearly",
+        "will not be refreshed",
+        "one-time",
+        "static",
+    }
+)
+
+
+def parse_utc_timestamp(ts: str | None) -> datetime | None:
+    """Parse an ISO-8601 date or timestamp string into a timezone-aware UTC datetime."""
+    if not ts:
+        return None
+    raw = str(ts).strip()
+    if not raw:
+        return None
+    cleaned = raw.replace(" ", "T")
+    if cleaned.endswith("Z"):
+        cleaned = cleaned[:-1] + "+00:00"
+    if len(cleaned) == 10 and re.match(r"^\d{4}-\d{2}-\d{2}$", cleaned):
+        cleaned = f"{cleaned}T00:00:00+00:00"
+    try:
+        dt = datetime.fromisoformat(cleaned)
+    except ValueError:
+        m = re.match(r"^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})", cleaned)
+        if not m:
+            return None
+        try:
+            dt = datetime.fromisoformat(m.group(1))
+        except ValueError:
+            return None
+    if dt.tzinfo is None:
+        return dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc)
+
+
+def _extract_receipt_timestamp(doc: dict[str, Any]) -> tuple[str | None, str | None]:
+    """Locate the receipt generation/pull timestamp across all lab finding schemas."""
+    candidates: list[tuple[str, Any]] = [
+        ("generated_at_utc", doc.get("generated_at_utc")),
+        ("retrieved_at_utc", doc.get("retrieved_at_utc")),
+        ("pulled_at", doc.get("pulled_at")),
+        ("pull_timestamp_utc", doc.get("pull_timestamp_utc")),
+        ("generated_at", doc.get("generated_at")),
+        ("refreshed_at", doc.get("refreshed_at")),
+    ]
+    for container_key in ("episode", "provenance", "metadata"):
+        sub = doc.get(container_key)
+        if isinstance(sub, dict):
+            for field in (
+                "generated_at_utc",
+                "retrieved_at_utc",
+                "pulled_at",
+                "pull_timestamp_utc",
+                "generated_at",
+                "pull_date",
+            ):
+                candidates.append((f"{container_key}.{field}", sub.get(field)))
+    for field_name, val in candidates:
+        if val and parse_utc_timestamp(str(val)) is not None:
+            return str(val).strip(), field_name
+    return None, None
+
+
+def _extract_receipt_sources(doc: dict[str, Any]) -> tuple[list[str], list[str]]:
+    """Extract referenced CKAN dataset slugs and declared refresh cadences from a finding JSON."""
+    slugs: list[str] = []
+    cadences: list[str] = []
+
+    def inspect_source_dict(src: dict[str, Any]) -> None:
+        slug = src.get("dataset_slug") or src.get("slug") or src.get("package_slug")
+        if slug and str(slug).strip() not in slugs:
+            slugs.append(str(slug).strip())
+        rate = src.get("package_refresh_rate") or src.get("refresh_rate")
+        if rate and str(rate).strip():
+            cadences.append(str(rate).strip().lower())
+
+    for root_key in ("sources", "provenance"):
+        block = doc.get(root_key)
+        if isinstance(block, dict):
+            nested = block.get("datasets")
+            if isinstance(nested, dict):
+                for val in nested.values():
+                    if isinstance(val, dict):
+                        inspect_source_dict(val)
+            for val in block.values():
+                if isinstance(val, dict):
+                    inspect_source_dict(val)
+
+    if isinstance(doc.get("dataset_slug"), str):
+        s = doc["dataset_slug"].strip()
+        if s and s not in slugs:
+            slugs.append(s)
+    if isinstance(doc.get("refresh_rate"), str):
+        r = doc["refresh_rate"].strip().lower()
+        if r:
+            cadences.append(r)
+
+    return slugs, cadences
+
+
+def _normalize_ckan_freshness_map(
+    ckan_freshness: dict[str, Any] | list[dict[str, Any]] | None,
+) -> dict[str, dict[str, Any]]:
+    """Normalize dict or list CKAN freshness inputs into {slug: {last_modified, refresh_rate}}."""
+    out: dict[str, dict[str, Any]] = {}
+    if not ckan_freshness:
+        return out
+    if isinstance(ckan_freshness, list):
+        for item in ckan_freshness:
+            if not isinstance(item, dict):
+                continue
+            slug = str(item.get("slug") or "").strip()
+            if not slug:
+                continue
+            ts = (
+                item.get("liveLastModified")
+                or item.get("last_modified")
+                or item.get("resource_last_modified")
+                or item.get("liveLastRefreshed")
+                or item.get("last_refreshed")
+            )
+            rate = item.get("refreshRate") or item.get("refresh_rate")
+            out[slug] = {
+                "last_modified": str(ts).strip() if ts else None,
+                "refresh_rate": str(rate).strip().lower() if rate else None,
+            }
+        return out
+
+    for slug, val in ckan_freshness.items():
+        slug_str = str(slug).strip()
+        if not slug_str:
+            continue
+        if isinstance(val, str):
+            out[slug_str] = {"last_modified": val.strip(), "refresh_rate": None}
+        elif isinstance(val, dict):
+            ts = (
+                val.get("last_modified")
+                or val.get("liveLastModified")
+                or val.get("resource_last_modified")
+                or val.get("last_refreshed")
+                or val.get("liveLastRefreshed")
+                or val.get("metadata_modified")
+            )
+            rate = val.get("refresh_rate") or val.get("refreshRate")
+            out[slug_str] = {
+                "last_modified": str(ts).strip() if ts else None,
+                "refresh_rate": str(rate).strip().lower() if rate else None,
+            }
+    return out
+
+
+def check_cold_storage_ttl(
+    findings_dir: Path | str,
+    ckan_freshness: dict[str, Any] | list[dict[str, Any]] | None = None,
+    ttl_days: int = 45,
+    now_utc: datetime | None = None,
+) -> dict[str, Any]:
+    """Audit every findings/*.json receipt against a 45-day Cold-Storage TTL and CKAN last_modified.
+
+    Flags any daily/monthly (or unspecified-cadence) dataset receipt older than `ttl_days` as
+    `stale_ttl: True`, and flags any receipt whose upstream CKAN `last_modified` timestamp is
+    newer than the receipt timestamp as `ckan_newer: True`.
+    """
+    fdir = Path(findings_dir)
+    if now_utc is None:
+        now_dt = datetime.now(timezone.utc)
+    elif now_utc.tzinfo is None:
+        now_dt = now_utc.replace(tzinfo=timezone.utc)
+    else:
+        now_dt = now_utc.astimezone(timezone.utc)
+
+    freshness_map = _normalize_ckan_freshness_map(ckan_freshness)
+    receipts: list[dict[str, Any]] = []
+
+    for path in sorted(fdir.glob("*.json")):
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            receipts.append(
+                {
+                    "file": path.name,
+                    "receipt_timestamp": None,
+                    "timestamp_field": None,
+                    "age_days": None,
+                    "refresh_cadence": "unknown",
+                    "ttl_enforced": True,
+                    "stale_ttl": True,
+                    "ckan_newer": False,
+                    "needs_refresh": True,
+                    "status": "invalid_json",
+                    "latest_ckan_last_modified": None,
+                    "newest_ckan_slug": None,
+                }
+            )
+            continue
+
+        raw_ts, ts_field = _extract_receipt_timestamp(doc)
+        receipt_dt = parse_utc_timestamp(raw_ts)
+        slugs, cadences = _extract_receipt_sources(doc)
+
+        # Merge cadences and find newest upstream CKAN last_modified across referenced slugs
+        newest_ckan_dt: datetime | None = None
+        newest_ckan_slug: str | None = None
+        for slug in slugs:
+            info = freshness_map.get(slug)
+            if not info:
+                continue
+            if info.get("refresh_rate"):
+                cadences.append(info["refresh_rate"])
+            ckan_dt = parse_utc_timestamp(info.get("last_modified"))
+            if ckan_dt is not None and (newest_ckan_dt is None or ckan_dt > newest_ckan_dt):
+                newest_ckan_dt = ckan_dt
+                newest_ckan_slug = slug
+
+        unique_cadences = sorted(set(cadences))
+        if not unique_cadences:
+            refresh_cadence = "unknown"
+            ttl_enforced = True
+        elif all(c in TTL_EXEMPT_CADENCES for c in unique_cadences):
+            refresh_cadence = unique_cadences[0]
+            ttl_enforced = False
+        else:
+            # Prefer high-cadence label when mixed (e.g., daily dataset joined with annual ward lookup)
+            high_cadences = [c for c in unique_cadences if c not in TTL_EXEMPT_CADENCES]
+            refresh_cadence = high_cadences[0]
+            ttl_enforced = True
+
+        if receipt_dt is None:
+            age_days: float | None = None
+            stale_ttl = True
+            ckan_newer = False
+        else:
+            age_days = round((now_dt - receipt_dt).total_seconds() / 86400.0, 2)
+            ckan_newer = bool(
+                newest_ckan_dt is not None
+                and (newest_ckan_dt - receipt_dt).total_seconds() > 60.0
+            )
+            stale_ttl = bool(
+                (ttl_enforced and age_days > float(ttl_days))
+                or (not ttl_enforced and age_days > float(ttl_days) and ckan_newer)
+            )
+
+        needs_refresh = stale_ttl or ckan_newer
+        if stale_ttl:
+            status = "stale_ttl"
+        elif ckan_newer:
+            status = "ckan_newer"
+        else:
+            status = "fresh"
+
+        receipts.append(
+            {
+                "file": path.name,
+                "receipt_timestamp": receipt_dt.strftime("%Y-%m-%dT%H:%M:%SZ") if receipt_dt else None,
+                "timestamp_field": ts_field,
+                "age_days": age_days,
+                "refresh_cadence": refresh_cadence,
+                "ttl_enforced": ttl_enforced,
+                "stale_ttl": stale_ttl,
+                "ckan_newer": ckan_newer,
+                "needs_refresh": needs_refresh,
+                "status": status,
+                "latest_ckan_last_modified": newest_ckan_dt.strftime("%Y-%m-%dT%H:%M:%SZ") if newest_ckan_dt else None,
+                "newest_ckan_slug": newest_ckan_slug,
+            }
+        )
+
+    stale_files = [r["file"] for r in receipts if r["stale_ttl"]]
+    ckan_newer_files = [r["file"] for r in receipts if r["ckan_newer"]]
+    return {
+        "checked_at_utc": now_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "ttl_days": int(ttl_days),
+        "total_receipts": len(receipts),
+        "fresh_count": sum(1 for r in receipts if not r["stale_ttl"] and not r["ckan_newer"]),
+        "stale_ttl_count": len(stale_files),
+        "ckan_newer_count": len(ckan_newer_files),
+        "stale_files": stale_files,
+        "ckan_newer_files": ckan_newer_files,
+        "receipts": receipts,
+    }
+
+
 def fetch_bytes(url: str, timeout: int = 45, retries: int = 3) -> bytes:
     """Fetch bytes over HTTPS with custom User-Agent, strict TLS, and exponential backoff."""
     if not url.startswith("https://"):
@@ -675,7 +961,7 @@ def validate_finite(obj: Any, path: str = "root") -> None:
             validate_finite(v, f"{path}[{i}]")
 
 
-def build_dashboard_payload(offline: bool = False) -> dict[str, Any]:
+def build_dashboard_payload(offline: bool = False, ttl_days: int = 45) -> dict[str, Any]:
     refreshed_at = utc_now_iso()
 
     catalog = load_finding("catalog_findings.json")
@@ -1247,6 +1533,23 @@ def build_dashboard_payload(offline: bool = False) -> dict[str, Any]:
         ep04["sources"]["active_permits"].get("resource_last_modified"),
     )
 
+    # Build CKAN freshness lookup for Cold-Storage 45-day TTL check
+    ttl_ckan_lookup: dict[str, dict[str, Any]] = {}
+    for entry in catalog_datasets_out:
+        ttl_ckan_lookup[entry["slug"]] = {
+            "last_modified": entry.get("liveLastModified") or entry.get("snapshotLastModified"),
+        }
+    for slug, pkg in live_packages.items():
+        ttl_ckan_lookup[slug] = {
+            "last_modified": latest_resource_modified(pkg),
+            "refresh_rate": pkg.get("refresh_rate"),
+        }
+    cold_storage_ttl = check_cold_storage_ttl(
+        FINDINGS_DIR,
+        ckan_freshness=ttl_ckan_lookup,
+        ttl_days=ttl_days,
+    )
+
     payload: dict[str, Any] = {
         "meta": {
             "title": "@TOtheData Open Data Lab",
@@ -1338,6 +1641,7 @@ def build_dashboard_payload(offline: bool = False) -> dict[str, Any]:
         "issue01_ttc": ttc_section,
         "ep03_str": str_section,
         "ep04_permits": ep04_section,
+        "cold_storage_ttl": cold_storage_ttl,
     }
 
     validate_finite(payload)
@@ -1353,9 +1657,20 @@ def main() -> int:
         action="store_true",
         help="Read exclusively from findings/*.json without making CKAN network calls.",
     )
+    parser.add_argument(
+        "--check-ttl",
+        action="store_true",
+        help="Print 45-day Cold-Storage TTL audit summary and exit non-zero if any receipt is stale.",
+    )
+    parser.add_argument(
+        "--ttl-days",
+        type=int,
+        default=45,
+        help="Cold-Storage receipt TTL threshold in days (default: 45).",
+    )
     args = parser.parse_args()
 
-    payload = build_dashboard_payload(offline=args.offline)
+    payload = build_dashboard_payload(offline=args.offline, ttl_days=args.ttl_days)
     raw = json.dumps(payload, separators=(",", ":"), ensure_ascii=False, allow_nan=False)
     raw_bytes = raw.encode("utf-8")
 
@@ -1368,11 +1683,30 @@ def main() -> int:
     OUT_PATH.write_bytes(raw_bytes)
 
     k = payload["kpis"]
+    ttl = payload["cold_storage_ttl"]
     print(
         f"[toronto-lab] mode={payload['meta']['mode']} | packages={k['liveCatalogPackages']} | "
         f"str_active={k['strActiveTotal']:,} (top3_condo={k['strDowntownCondoSharePct']}%) | "
+        f"ttl={ttl['fresh_count']}/{ttl['total_receipts']} fresh (stale={ttl['stale_ttl_count']}, ckan_newer={ttl['ckan_newer_count']}) | "
         f"size={len(raw_bytes):,} bytes -> {OUT_PATH.relative_to(REPO_ROOT)}"
     )
+
+    if args.check_ttl:
+        print(
+            f"[cold-storage-ttl] ttl_days={ttl['ttl_days']} | total={ttl['total_receipts']} | "
+            f"fresh={ttl['fresh_count']} | stale_ttl={ttl['stale_ttl_count']} | ckan_newer={ttl['ckan_newer_count']}"
+        )
+        for rec in ttl["receipts"]:
+            print(
+                f"  - {rec['file']}: status={rec['status']} age_days={rec['age_days']} "
+                f"cadence={rec['refresh_cadence']} stale_ttl={rec['stale_ttl']} ckan_newer={rec['ckan_newer']}"
+            )
+        if ttl["stale_ttl_count"] > 0:
+            print(
+                f"[cold-storage-ttl] FAIL: {ttl['stale_ttl_count']} receipt(s) exceeded {ttl['ttl_days']}-day TTL: {ttl['stale_files']}",
+                file=sys.stderr,
+            )
+            return 2
     return 0
 
 

@@ -1,0 +1,1666 @@
+{
+  "episode": {
+    "id": "EP08",
+    "slug": "ep08-blizzard-bikeshare",
+    "title": "Blizzard Bike Share: Who Rides Bike Share Toronto on the Coldest Days of the Year",
+    "pillar": "Getting Around",
+    "generated_at_utc": "2026-12-23T04:27:37Z",
+    "pull_date": "2026-12-23"
+  },
+  "attribution": {
+    "licence": "Contains information licensed under the Open Government Licence - Toronto.",
+    "licence_url": "https://open.toronto.ca/open-data-license/",
+    "non_affiliation": "Independent analysis, not affiliated with or endorsed by the City of Toronto."
+  },
+  "sources": {
+    "bikeshare_2025": {
+      "dataset_slug": "bike-share-toronto-ridership-data",
+      "package_id": "7e876c24-177c-4605-9cef-e50dd74c617f",
+      "package_refresh_rate": "Monthly",
+      "package_last_refreshed": "2026-12-22 11:02:21",
+      "license_id": "open-government-licence-toronto",
+      "resource_id": "dedb033b-b6e9-45d1-baa4-836d1e0c7f1b",
+      "resource_name": "bikeshare-ridership-2025.zip",
+      "resource_last_modified": "2026-12-22T11:01:56",
+      "download_url": "https://opendata.toronto.ca/toronto.parking.authority/bike-share-toronto-ridership-data/bikeshare-ridership-2025.zip",
+      "raw_filename": "data/raw/ep08_blizzard_bikeshare/bikeshare_ridership_2025.zip",
+      "sha256": "516b1ade12f1551d8b75a42a495885e85130b6c48c85c39d132b907a398e1c62",
+      "row_count": 7812520,
+      "clean_row_count": 7792568,
+      "date_window": {
+        "min_start_time": "2025-01-01 00:01:51",
+        "max_start_time": "2025-12-31 23:59:49",
+        "days_observed": 365,
+        "months_observed": 12
+      }
+    },
+    "bikeshare_2026_ytd": {
+      "dataset_slug": "bike-share-toronto-ridership-data",
+      "package_id": "7e876c24-177c-4605-9cef-e50dd74c617f",
+      "package_refresh_rate": "Monthly",
+      "package_last_refreshed": "2026-12-22 11:02:21",
+      "license_id": "open-government-licence-toronto",
+      "resource_id": "6124836d-a7ce-4f95-82ea-105fecaecd1a",
+      "resource_name": "bikeshare-ridership-2026.zip",
+      "resource_last_modified": "2026-12-22T11:02:09",
+      "download_url": "https://opendata.toronto.ca/toronto.parking.authority/bike-share-toronto-ridership-data/bikeshare-ridership-2026.zip",
+      "raw_filename": "data/raw/ep08_blizzard_bikeshare/bikeshare_ridership_2026.zip",
+      "sha256": "95f9ca97f8859378ba582819785d1274e45a19c67c9bc56ef705178f6d119a75",
+      "row_count": 6830174,
+      "clean_row_count": 6807505,
+      "date_window": {
+        "min_start_time": "2026-01-01 00:00:26",
+        "max_start_time": "2026-09-30 23:59:47",
+        "days_observed": 273,
+        "months_observed": 9
+      }
+    }
+  },
+  "headline_metrics": {
+    "raw_rows_2025": 7812520,
+    "clean_trips_2025": 7792568,
+    "excluded_rows_2025": 19952,
+    "raw_rows_2026_ytd": 6830174,
+    "clean_trips_2026_ytd": 6807505,
+    "winter_clean_trips_2025": 542561,
+    "summer_clean_trips_2025": 3330697,
+    "winter_median_daily_2025": 6419.0,
+    "summer_median_daily_2025": 37135.0,
+    "summer_to_winter_median_ratio_2025": 5.79,
+    "winter_ebike_share_pct_2025": 4.27,
+    "summer_ebike_share_pct_2025": 20.42,
+    "winter_member_share_pct_2025": 91.15,
+    "summer_member_share_pct_2025": 65.91,
+    "lowest_day_2025_date": "2025-02-16",
+    "lowest_day_2025_dow": "Sunday",
+    "lowest_day_2025_trips": 158,
+    "lowest_day_2025_pct_of_winter_median": 2.46,
+    "lowest_day_2025_member_share_pct": 90.51,
+    "peak_day_2025_date": "2025-06-14",
+    "peak_day_2025_trips": 48705,
+    "lowest_day_2026_date": "2026-01-26",
+    "lowest_day_2026_dow": "Monday",
+    "lowest_day_2026_trips": 237,
+    "top_winter_station_2025": "Bay St / College St (East Side)",
+    "top_winter_station_2025_trips": 4892
+  },
+  "years": {
+    "2025": {
+      "year": 2025,
+      "csv_member_count": 12,
+      "raw_rows": 7812520,
+      "clean_rows": 7792568,
+      "excluded_rows": 19952,
+      "excluded_share_pct": 0.255,
+      "date_window": {
+        "min_start_time": "2025-01-01 00:01:51",
+        "max_start_time": "2025-12-31 23:59:49",
+        "days_observed": 365,
+        "months_observed": 12
+      },
+      "data_trap_audit": {
+        "clean_trip_rule": "60s <= Trip_Duration <= 86400s and Start_Time within target calendar year",
+        "zero_second_trips": 5479,
+        "negative_duration_trips": 0,
+        "sub_60s_nonzero_trips": 14434,
+        "same_station_sub_60s_trips": 2191,
+        "over_24h_trips": 39,
+        "null_duration_rows": 0,
+        "null_end_station_rows": 6761,
+        "duplicate_trip_ids_within_chunks": 0
+      },
+      "bike_models_clean": {
+        "ICONIC": 6281929,
+        "EFIT": 1021720,
+        "EFIT G5": 488919
+      },
+      "bike_models_raw": {
+        "ICONIC": 6298758,
+        "EFIT": 1024014,
+        "EFIT G5": 489748
+      },
+      "user_types_clean": {
+        "Member": 5655928,
+        "Casual": 2136640
+      },
+      "seasonal_comparison": {
+        "winter_months": "Dec, Jan, Feb (within file)",
+        "winter_days_observed": 90,
+        "winter_clean_trips": 542561,
+        "winter_mean_daily_trips": 6028.5,
+        "winter_median_daily_trips": 6419.0,
+        "winter_ebike_share_pct": 4.27,
+        "winter_member_share_pct": 91.15,
+        "summer_months": "Jun, Jul, Aug",
+        "summer_days_observed": 92,
+        "summer_clean_trips": 3330697,
+        "summer_mean_daily_trips": 36203.2,
+        "summer_median_daily_trips": 37135.0,
+        "summer_ebike_share_pct": 20.42,
+        "summer_member_share_pct": 65.91,
+        "summer_to_winter_daily_median_ratio": 5.79,
+        "summer_to_winter_daily_mean_ratio": 6.01,
+        "lowest_day_vs_winter_median_pct": 2.46,
+        "full_year_daily_median": 21016.0
+      },
+      "monthly_trends": [
+        {
+          "month": "2025-01",
+          "days_observed": 31,
+          "raw_trips": 202946,
+          "clean_trips": 202434,
+          "clean_trips_per_day": 6530.1,
+          "classic_iconic_trips": 192544,
+          "ebike_efit_trips": 9890,
+          "other_model_trips": 0,
+          "ebike_share_pct": 4.89,
+          "member_trips": 186656,
+          "casual_trips": 15778,
+          "member_share_pct": 92.21,
+          "mean_duration_min": 11.29
+        },
+        {
+          "month": "2025-02",
+          "days_observed": 28,
+          "raw_trips": 125670,
+          "clean_trips": 125065,
+          "clean_trips_per_day": 4466.6,
+          "classic_iconic_trips": 119863,
+          "ebike_efit_trips": 5202,
+          "other_model_trips": 0,
+          "ebike_share_pct": 4.16,
+          "member_trips": 115813,
+          "casual_trips": 9252,
+          "member_share_pct": 92.6,
+          "mean_duration_min": 12.31
+        },
+        {
+          "month": "2025-03",
+          "days_observed": 31,
+          "raw_trips": 312178,
+          "clean_trips": 311489,
+          "clean_trips_per_day": 10048.0,
+          "classic_iconic_trips": 286388,
+          "ebike_efit_trips": 25101,
+          "other_model_trips": 0,
+          "ebike_share_pct": 8.06,
+          "member_trips": 272101,
+          "casual_trips": 39388,
+          "member_share_pct": 87.35,
+          "mean_duration_min": 12.49
+        },
+        {
+          "month": "2025-04",
+          "days_observed": 30,
+          "raw_trips": 471525,
+          "clean_trips": 470439,
+          "clean_trips_per_day": 15681.3,
+          "classic_iconic_trips": 364058,
+          "ebike_efit_trips": 106381,
+          "other_model_trips": 0,
+          "ebike_share_pct": 22.61,
+          "member_trips": 376636,
+          "casual_trips": 93803,
+          "member_share_pct": 80.06,
+          "mean_duration_min": 14.49
+        },
+        {
+          "month": "2025-05",
+          "days_observed": 31,
+          "raw_trips": 699461,
+          "clean_trips": 698102,
+          "clean_trips_per_day": 22519.4,
+          "classic_iconic_trips": 525012,
+          "ebike_efit_trips": 173090,
+          "other_model_trips": 0,
+          "ebike_share_pct": 24.79,
+          "member_trips": 510766,
+          "casual_trips": 187336,
+          "member_share_pct": 73.16,
+          "mean_duration_min": 16.56
+        },
+        {
+          "month": "2025-06",
+          "days_observed": 30,
+          "raw_trips": 980624,
+          "clean_trips": 978193,
+          "clean_trips_per_day": 32606.4,
+          "classic_iconic_trips": 755496,
+          "ebike_efit_trips": 222697,
+          "other_model_trips": 0,
+          "ebike_share_pct": 22.77,
+          "member_trips": 660913,
+          "casual_trips": 317280,
+          "member_share_pct": 67.56,
+          "mean_duration_min": 18.28
+        },
+        {
+          "month": "2025-07",
+          "days_observed": 31,
+          "raw_trips": 1192062,
+          "clean_trips": 1189749,
+          "clean_trips_per_day": 38379.0,
+          "classic_iconic_trips": 951387,
+          "ebike_efit_trips": 238362,
+          "other_model_trips": 0,
+          "ebike_share_pct": 20.03,
+          "member_trips": 783708,
+          "casual_trips": 406041,
+          "member_share_pct": 65.87,
+          "mean_duration_min": 18.43
+        },
+        {
+          "month": "2025-08",
+          "days_observed": 31,
+          "raw_trips": 1164697,
+          "clean_trips": 1162755,
+          "clean_trips_per_day": 37508.2,
+          "classic_iconic_trips": 943796,
+          "ebike_efit_trips": 218959,
+          "other_model_trips": 0,
+          "ebike_share_pct": 18.83,
+          "member_trips": 750517,
+          "casual_trips": 412238,
+          "member_share_pct": 64.55,
+          "mean_duration_min": 18.39
+        },
+        {
+          "month": "2025-09",
+          "days_observed": 30,
+          "raw_trips": 1062001,
+          "clean_trips": 1059948,
+          "clean_trips_per_day": 35331.6,
+          "classic_iconic_trips": 859369,
+          "ebike_efit_trips": 200579,
+          "other_model_trips": 0,
+          "ebike_share_pct": 18.92,
+          "member_trips": 741801,
+          "casual_trips": 318147,
+          "member_share_pct": 69.98,
+          "mean_duration_min": 16.49
+        },
+        {
+          "month": "2025-10",
+          "days_observed": 31,
+          "raw_trips": 872482,
+          "clean_trips": 869568,
+          "clean_trips_per_day": 28050.6,
+          "classic_iconic_trips": 683027,
+          "ebike_efit_trips": 186541,
+          "other_model_trips": 0,
+          "ebike_share_pct": 21.45,
+          "member_trips": 644234,
+          "casual_trips": 225334,
+          "member_share_pct": 74.09,
+          "mean_duration_min": 14.9
+        },
+        {
+          "month": "2025-11",
+          "days_observed": 30,
+          "raw_trips": 511934,
+          "clean_trips": 509764,
+          "clean_trips_per_day": 16992.1,
+          "classic_iconic_trips": 393987,
+          "ebike_efit_trips": 115777,
+          "other_model_trips": 0,
+          "ebike_share_pct": 22.71,
+          "member_trips": 420697,
+          "casual_trips": 89067,
+          "member_share_pct": 82.53,
+          "mean_duration_min": 12.34
+        },
+        {
+          "month": "2025-12",
+          "days_observed": 31,
+          "raw_trips": 216940,
+          "clean_trips": 215062,
+          "clean_trips_per_day": 6937.5,
+          "classic_iconic_trips": 207002,
+          "ebike_efit_trips": 8060,
+          "other_model_trips": 0,
+          "ebike_share_pct": 3.75,
+          "member_trips": 192086,
+          "casual_trips": 22976,
+          "member_share_pct": 89.32,
+          "mean_duration_min": 11.73
+        }
+      ],
+      "lowest_10_days_overall": [
+        {
+          "date": "2025-02-16",
+          "day_of_week": "Sunday",
+          "raw_trips": 164,
+          "clean_trips": 158,
+          "ebike_trips": 12,
+          "ebike_share_pct": 7.59,
+          "member_trips": 143,
+          "member_share_pct": 90.51,
+          "mean_duration_min": 18.32
+        },
+        {
+          "date": "2025-02-17",
+          "day_of_week": "Monday",
+          "raw_trips": 509,
+          "clean_trips": 486,
+          "ebike_trips": 29,
+          "ebike_share_pct": 5.97,
+          "member_trips": 453,
+          "member_share_pct": 93.21,
+          "mean_duration_min": 21.99
+        },
+        {
+          "date": "2025-12-26",
+          "day_of_week": "Friday",
+          "raw_trips": 630,
+          "clean_trips": 619,
+          "ebike_trips": 16,
+          "ebike_share_pct": 2.58,
+          "member_trips": 567,
+          "member_share_pct": 91.6,
+          "mean_duration_min": 11.31
+        },
+        {
+          "date": "2025-02-15",
+          "day_of_week": "Saturday",
+          "raw_trips": 1198,
+          "clean_trips": 1194,
+          "ebike_trips": 67,
+          "ebike_share_pct": 5.61,
+          "member_trips": 1102,
+          "member_share_pct": 92.29,
+          "mean_duration_min": 13.82
+        },
+        {
+          "date": "2025-02-13",
+          "day_of_week": "Thursday",
+          "raw_trips": 1365,
+          "clean_trips": 1351,
+          "ebike_trips": 74,
+          "ebike_share_pct": 5.48,
+          "member_trips": 1255,
+          "member_share_pct": 92.89,
+          "mean_duration_min": 15.87
+        },
+        {
+          "date": "2025-02-18",
+          "day_of_week": "Tuesday",
+          "raw_trips": 1403,
+          "clean_trips": 1366,
+          "ebike_trips": 34,
+          "ebike_share_pct": 2.49,
+          "member_trips": 1293,
+          "member_share_pct": 94.66,
+          "mean_duration_min": 19.75
+        },
+        {
+          "date": "2025-12-27",
+          "day_of_week": "Saturday",
+          "raw_trips": 1380,
+          "clean_trips": 1366,
+          "ebike_trips": 38,
+          "ebike_share_pct": 2.78,
+          "member_trips": 1250,
+          "member_share_pct": 91.51,
+          "mean_duration_min": 13.55
+        },
+        {
+          "date": "2025-12-28",
+          "day_of_week": "Sunday",
+          "raw_trips": 1433,
+          "clean_trips": 1426,
+          "ebike_trips": 40,
+          "ebike_share_pct": 2.81,
+          "member_trips": 1288,
+          "member_share_pct": 90.32,
+          "mean_duration_min": 11.73
+        },
+        {
+          "date": "2025-02-19",
+          "day_of_week": "Wednesday",
+          "raw_trips": 1730,
+          "clean_trips": 1683,
+          "ebike_trips": 53,
+          "ebike_share_pct": 3.15,
+          "member_trips": 1581,
+          "member_share_pct": 93.94,
+          "mean_duration_min": 18.26
+        },
+        {
+          "date": "2025-02-20",
+          "day_of_week": "Thursday",
+          "raw_trips": 1921,
+          "clean_trips": 1882,
+          "ebike_trips": 32,
+          "ebike_share_pct": 1.7,
+          "member_trips": 1763,
+          "member_share_pct": 93.68,
+          "mean_duration_min": 15.69
+        }
+      ],
+      "lowest_10_winter_days": [
+        {
+          "date": "2025-02-16",
+          "day_of_week": "Sunday",
+          "raw_trips": 164,
+          "clean_trips": 158,
+          "ebike_trips": 12,
+          "ebike_share_pct": 7.59,
+          "member_trips": 143,
+          "member_share_pct": 90.51,
+          "mean_duration_min": 18.32
+        },
+        {
+          "date": "2025-02-17",
+          "day_of_week": "Monday",
+          "raw_trips": 509,
+          "clean_trips": 486,
+          "ebike_trips": 29,
+          "ebike_share_pct": 5.97,
+          "member_trips": 453,
+          "member_share_pct": 93.21,
+          "mean_duration_min": 21.99
+        },
+        {
+          "date": "2025-12-26",
+          "day_of_week": "Friday",
+          "raw_trips": 630,
+          "clean_trips": 619,
+          "ebike_trips": 16,
+          "ebike_share_pct": 2.58,
+          "member_trips": 567,
+          "member_share_pct": 91.6,
+          "mean_duration_min": 11.31
+        },
+        {
+          "date": "2025-02-15",
+          "day_of_week": "Saturday",
+          "raw_trips": 1198,
+          "clean_trips": 1194,
+          "ebike_trips": 67,
+          "ebike_share_pct": 5.61,
+          "member_trips": 1102,
+          "member_share_pct": 92.29,
+          "mean_duration_min": 13.82
+        },
+        {
+          "date": "2025-02-13",
+          "day_of_week": "Thursday",
+          "raw_trips": 1365,
+          "clean_trips": 1351,
+          "ebike_trips": 74,
+          "ebike_share_pct": 5.48,
+          "member_trips": 1255,
+          "member_share_pct": 92.89,
+          "mean_duration_min": 15.87
+        },
+        {
+          "date": "2025-02-18",
+          "day_of_week": "Tuesday",
+          "raw_trips": 1403,
+          "clean_trips": 1366,
+          "ebike_trips": 34,
+          "ebike_share_pct": 2.49,
+          "member_trips": 1293,
+          "member_share_pct": 94.66,
+          "mean_duration_min": 19.75
+        },
+        {
+          "date": "2025-12-27",
+          "day_of_week": "Saturday",
+          "raw_trips": 1380,
+          "clean_trips": 1366,
+          "ebike_trips": 38,
+          "ebike_share_pct": 2.78,
+          "member_trips": 1250,
+          "member_share_pct": 91.51,
+          "mean_duration_min": 13.55
+        },
+        {
+          "date": "2025-12-28",
+          "day_of_week": "Sunday",
+          "raw_trips": 1433,
+          "clean_trips": 1426,
+          "ebike_trips": 40,
+          "ebike_share_pct": 2.81,
+          "member_trips": 1288,
+          "member_share_pct": 90.32,
+          "mean_duration_min": 11.73
+        },
+        {
+          "date": "2025-02-19",
+          "day_of_week": "Wednesday",
+          "raw_trips": 1730,
+          "clean_trips": 1683,
+          "ebike_trips": 53,
+          "ebike_share_pct": 3.15,
+          "member_trips": 1581,
+          "member_share_pct": 93.94,
+          "mean_duration_min": 18.26
+        },
+        {
+          "date": "2025-02-20",
+          "day_of_week": "Thursday",
+          "raw_trips": 1921,
+          "clean_trips": 1882,
+          "ebike_trips": 32,
+          "ebike_share_pct": 1.7,
+          "member_trips": 1763,
+          "member_share_pct": 93.68,
+          "mean_duration_min": 15.69
+        }
+      ],
+      "highest_10_days_overall": [
+        {
+          "date": "2025-06-14",
+          "day_of_week": "Saturday",
+          "raw_trips": 48883,
+          "clean_trips": 48705,
+          "ebike_trips": 10608,
+          "ebike_share_pct": 21.78,
+          "member_trips": 22064,
+          "member_share_pct": 45.3,
+          "mean_duration_min": 25.34
+        },
+        {
+          "date": "2025-07-19",
+          "day_of_week": "Saturday",
+          "raw_trips": 43077,
+          "clean_trips": 43000,
+          "ebike_trips": 6875,
+          "ebike_share_pct": 15.99,
+          "member_trips": 24074,
+          "member_share_pct": 55.99,
+          "mean_duration_min": 21.79
+        },
+        {
+          "date": "2025-07-23",
+          "day_of_week": "Wednesday",
+          "raw_trips": 42158,
+          "clean_trips": 42086,
+          "ebike_trips": 7049,
+          "ebike_share_pct": 16.75,
+          "member_trips": 28954,
+          "member_share_pct": 68.8,
+          "mean_duration_min": 17.55
+        },
+        {
+          "date": "2025-08-14",
+          "day_of_week": "Thursday",
+          "raw_trips": 41803,
+          "clean_trips": 41735,
+          "ebike_trips": 7891,
+          "ebike_share_pct": 18.91,
+          "member_trips": 28984,
+          "member_share_pct": 69.45,
+          "mean_duration_min": 16.76
+        },
+        {
+          "date": "2025-08-02",
+          "day_of_week": "Saturday",
+          "raw_trips": 41759,
+          "clean_trips": 41662,
+          "ebike_trips": 6548,
+          "ebike_share_pct": 15.72,
+          "member_trips": 21721,
+          "member_share_pct": 52.14,
+          "mean_duration_min": 22.8
+        },
+        {
+          "date": "2025-07-18",
+          "day_of_week": "Friday",
+          "raw_trips": 41710,
+          "clean_trips": 41597,
+          "ebike_trips": 7362,
+          "ebike_share_pct": 17.7,
+          "member_trips": 26955,
+          "member_share_pct": 64.8,
+          "mean_duration_min": 18.4
+        },
+        {
+          "date": "2025-08-16",
+          "day_of_week": "Saturday",
+          "raw_trips": 41496,
+          "clean_trips": 41417,
+          "ebike_trips": 7026,
+          "ebike_share_pct": 16.96,
+          "member_trips": 23464,
+          "member_share_pct": 56.65,
+          "mean_duration_min": 20.9
+        },
+        {
+          "date": "2025-08-07",
+          "day_of_week": "Thursday",
+          "raw_trips": 41442,
+          "clean_trips": 41403,
+          "ebike_trips": 8434,
+          "ebike_share_pct": 20.37,
+          "member_trips": 28400,
+          "member_share_pct": 68.59,
+          "mean_duration_min": 16.88
+        },
+        {
+          "date": "2025-08-21",
+          "day_of_week": "Thursday",
+          "raw_trips": 41490,
+          "clean_trips": 41403,
+          "ebike_trips": 8481,
+          "ebike_share_pct": 20.48,
+          "member_trips": 28678,
+          "member_share_pct": 69.27,
+          "mean_duration_min": 16.93
+        },
+        {
+          "date": "2025-07-12",
+          "day_of_week": "Saturday",
+          "raw_trips": 41401,
+          "clean_trips": 41312,
+          "ebike_trips": 8533,
+          "ebike_share_pct": 20.66,
+          "member_trips": 22921,
+          "member_share_pct": 55.48,
+          "mean_duration_min": 22.26
+        }
+      ],
+      "top_15_winter_start_stations": [
+        {
+          "rank": 1,
+          "station_name": "Bay St / College St (East Side)",
+          "winter_clean_trips": 4892,
+          "winter_share_pct": 0.9,
+          "summer_clean_trips": 13959
+        },
+        {
+          "rank": 2,
+          "station_name": "Bay St / Wellesley St W",
+          "winter_clean_trips": 3705,
+          "winter_share_pct": 0.68,
+          "summer_clean_trips": 13049
+        },
+        {
+          "rank": 3,
+          "station_name": "Spadina Ave / Harbord St - SMART",
+          "winter_clean_trips": 3640,
+          "winter_share_pct": 0.67,
+          "summer_clean_trips": 9791
+        },
+        {
+          "rank": 4,
+          "station_name": "Richmond St E / Yonge St",
+          "winter_clean_trips": 3513,
+          "winter_share_pct": 0.65,
+          "summer_clean_trips": 13324
+        },
+        {
+          "rank": 5,
+          "station_name": "Widmer St / Adelaide St W - SMART",
+          "winter_clean_trips": 3369,
+          "winter_share_pct": 0.62,
+          "summer_clean_trips": 16948
+        },
+        {
+          "rank": 6,
+          "station_name": "College St / Major St",
+          "winter_clean_trips": 3330,
+          "winter_share_pct": 0.61,
+          "summer_clean_trips": 15847
+        },
+        {
+          "rank": 7,
+          "station_name": "King St W / Portland St - SMART",
+          "winter_clean_trips": 3096,
+          "winter_share_pct": 0.57,
+          "summer_clean_trips": 15610
+        },
+        {
+          "rank": 8,
+          "station_name": "College St / Huron St",
+          "winter_clean_trips": 3077,
+          "winter_share_pct": 0.57,
+          "summer_clean_trips": 10914
+        },
+        {
+          "rank": 9,
+          "station_name": "College Park - Yonge St Entrance",
+          "winter_clean_trips": 3062,
+          "winter_share_pct": 0.56,
+          "summer_clean_trips": 12423
+        },
+        {
+          "rank": 10,
+          "station_name": "Dundas St E / Regent Park Blvd",
+          "winter_clean_trips": 2972,
+          "winter_share_pct": 0.55,
+          "summer_clean_trips": 12814
+        },
+        {
+          "rank": 11,
+          "station_name": "Queen St W / John St",
+          "winter_clean_trips": 2932,
+          "winter_share_pct": 0.54,
+          "summer_clean_trips": 15051
+        },
+        {
+          "rank": 12,
+          "station_name": "Gould St / Mutual St",
+          "winter_clean_trips": 2917,
+          "winter_share_pct": 0.54,
+          "summer_clean_trips": 8584
+        },
+        {
+          "rank": 13,
+          "station_name": "College St / Markham St",
+          "winter_clean_trips": 2916,
+          "winter_share_pct": 0.54,
+          "summer_clean_trips": 14378
+        },
+        {
+          "rank": 14,
+          "station_name": "Frederick St / King St E",
+          "winter_clean_trips": 2872,
+          "winter_share_pct": 0.53,
+          "summer_clean_trips": 16698
+        },
+        {
+          "rank": 15,
+          "station_name": "Spadina Ave / Adelaide St W",
+          "winter_clean_trips": 2844,
+          "winter_share_pct": 0.52,
+          "summer_clean_trips": 12599
+        }
+      ],
+      "top_10_summer_start_stations": [
+        {
+          "rank": 1,
+          "station_name": "Centre Island Ferry Dock",
+          "summer_clean_trips": 61768,
+          "summer_share_pct": 1.85,
+          "winter_clean_trips": 0
+        },
+        {
+          "rank": 2,
+          "station_name": "York St / Queens Quay W",
+          "summer_clean_trips": 26886,
+          "summer_share_pct": 0.81,
+          "winter_clean_trips": 2345
+        },
+        {
+          "rank": 3,
+          "station_name": "Ward's Island Ferry Dock",
+          "summer_clean_trips": 24868,
+          "summer_share_pct": 0.75,
+          "winter_clean_trips": 0
+        },
+        {
+          "rank": 4,
+          "station_name": "Centre Island",
+          "summer_clean_trips": 23332,
+          "summer_share_pct": 0.7,
+          "winter_clean_trips": 0
+        },
+        {
+          "rank": 5,
+          "station_name": "Hanlan's Point Ferry Dock",
+          "summer_clean_trips": 20158,
+          "summer_share_pct": 0.61,
+          "winter_clean_trips": 0
+        },
+        {
+          "rank": 6,
+          "station_name": "Bay St / Queens Quay W (Ferry Terminal)",
+          "summer_clean_trips": 18487,
+          "summer_share_pct": 0.56,
+          "winter_clean_trips": 1652
+        },
+        {
+          "rank": 7,
+          "station_name": "Widmer St / Adelaide St W - SMART",
+          "summer_clean_trips": 16948,
+          "summer_share_pct": 0.51,
+          "winter_clean_trips": 3369
+        },
+        {
+          "rank": 8,
+          "station_name": "Frederick St / King St E",
+          "summer_clean_trips": 16698,
+          "summer_share_pct": 0.5,
+          "winter_clean_trips": 2872
+        },
+        {
+          "rank": 9,
+          "station_name": "Queens Quay / Yonge St",
+          "summer_clean_trips": 16325,
+          "summer_share_pct": 0.49,
+          "winter_clean_trips": 1230
+        },
+        {
+          "rank": 10,
+          "station_name": "Hanlan's Point Beach",
+          "summer_clean_trips": 16123,
+          "summer_share_pct": 0.48,
+          "winter_clean_trips": 0
+        }
+      ],
+      "winter_hourly_distribution": {
+        "00": 6229,
+        "01": 4071,
+        "02": 3223,
+        "03": 1751,
+        "04": 1548,
+        "05": 4073,
+        "06": 10307,
+        "07": 21516,
+        "08": 44501,
+        "09": 30956,
+        "10": 22924,
+        "11": 25983,
+        "12": 29898,
+        "13": 29882,
+        "14": 30398,
+        "15": 34721,
+        "16": 45892,
+        "17": 58333,
+        "18": 43024,
+        "19": 29852,
+        "20": 21537,
+        "21": 17643,
+        "22": 14336,
+        "23": 9963
+      },
+      "summer_hourly_distribution": {
+        "00": 50671,
+        "01": 30733,
+        "02": 22042,
+        "03": 11471,
+        "04": 7982,
+        "05": 17031,
+        "06": 46264,
+        "07": 95912,
+        "08": 192694,
+        "09": 139130,
+        "10": 121497,
+        "11": 143859,
+        "12": 166853,
+        "13": 177667,
+        "14": 186002,
+        "15": 209425,
+        "16": 271864,
+        "17": 345820,
+        "18": 299226,
+        "19": 243511,
+        "20": 196007,
+        "21": 151323,
+        "22": 114402,
+        "23": 89311
+      }
+    },
+    "2026_ytd": {
+      "year": 2026,
+      "csv_member_count": 1,
+      "raw_rows": 6830174,
+      "clean_rows": 6807505,
+      "excluded_rows": 22669,
+      "excluded_share_pct": 0.332,
+      "date_window": {
+        "min_start_time": "2026-01-01 00:00:26",
+        "max_start_time": "2026-09-30 23:59:47",
+        "days_observed": 273,
+        "months_observed": 9
+      },
+      "data_trap_audit": {
+        "clean_trip_rule": "60s <= Trip_Duration <= 86400s and Start_Time within target calendar year",
+        "zero_second_trips": 11682,
+        "negative_duration_trips": 0,
+        "sub_60s_nonzero_trips": 10973,
+        "same_station_sub_60s_trips": 1341,
+        "over_24h_trips": 14,
+        "null_duration_rows": 0,
+        "null_end_station_rows": 12951,
+        "duplicate_trip_ids_within_chunks": 0
+      },
+      "bike_models_clean": {
+        "ICONIC": 5295188,
+        "EFIT": 1444108,
+        "ASTRO": 68209
+      },
+      "bike_models_raw": {
+        "ICONIC": 5312415,
+        "EFIT": 1449437,
+        "ASTRO": 68322
+      },
+      "user_types_clean": {
+        "Member": 4653361,
+        "Casual": 2154144
+      },
+      "seasonal_comparison": {
+        "winter_months": "Dec, Jan, Feb (within file)",
+        "winter_days_observed": 59,
+        "winter_clean_trips": 248001,
+        "winter_mean_daily_trips": 4203.4,
+        "winter_median_daily_trips": 3608.0,
+        "winter_ebike_share_pct": 4.18,
+        "winter_member_share_pct": 91.43,
+        "summer_months": "Jun, Jul, Aug",
+        "summer_days_observed": 92,
+        "summer_clean_trips": 3689422,
+        "summer_mean_daily_trips": 40102.4,
+        "summer_median_daily_trips": 41551.0,
+        "summer_ebike_share_pct": 22.44,
+        "summer_member_share_pct": 64.07,
+        "summer_to_winter_daily_median_ratio": 11.52,
+        "summer_to_winter_daily_mean_ratio": 9.54,
+        "lowest_day_vs_winter_median_pct": 6.57,
+        "full_year_daily_median": 24735.0
+      },
+      "monthly_trends": [
+        {
+          "month": "2026-01",
+          "days_observed": 31,
+          "raw_trips": 137336,
+          "clean_trips": 136122,
+          "clean_trips_per_day": 4391.0,
+          "classic_iconic_trips": 131479,
+          "ebike_efit_trips": 4643,
+          "other_model_trips": 0,
+          "ebike_share_pct": 3.41,
+          "member_trips": 124117,
+          "casual_trips": 12005,
+          "member_share_pct": 91.18,
+          "mean_duration_min": 11.83
+        },
+        {
+          "month": "2026-02",
+          "days_observed": 28,
+          "raw_trips": 112910,
+          "clean_trips": 111879,
+          "clean_trips_per_day": 3995.7,
+          "classic_iconic_trips": 106165,
+          "ebike_efit_trips": 5714,
+          "other_model_trips": 0,
+          "ebike_share_pct": 5.11,
+          "member_trips": 102621,
+          "casual_trips": 9258,
+          "member_share_pct": 91.72,
+          "mean_duration_min": 12.27
+        },
+        {
+          "month": "2026-03",
+          "days_observed": 31,
+          "raw_trips": 301827,
+          "clean_trips": 300587,
+          "clean_trips_per_day": 9696.4,
+          "classic_iconic_trips": 280896,
+          "ebike_efit_trips": 19509,
+          "other_model_trips": 182,
+          "ebike_share_pct": 6.49,
+          "member_trips": 261061,
+          "casual_trips": 39526,
+          "member_share_pct": 86.85,
+          "mean_duration_min": 12.53
+        },
+        {
+          "month": "2026-04",
+          "days_observed": 30,
+          "raw_trips": 519723,
+          "clean_trips": 517408,
+          "clean_trips_per_day": 17246.9,
+          "classic_iconic_trips": 410189,
+          "ebike_efit_trips": 103631,
+          "other_model_trips": 3588,
+          "ebike_share_pct": 20.03,
+          "member_trips": 411135,
+          "casual_trips": 106273,
+          "member_share_pct": 79.46,
+          "mean_duration_min": 14.33
+        },
+        {
+          "month": "2026-05",
+          "days_observed": 31,
+          "raw_trips": 856875,
+          "clean_trips": 852395,
+          "clean_trips_per_day": 27496.6,
+          "classic_iconic_trips": 644576,
+          "ebike_efit_trips": 198043,
+          "other_model_trips": 9776,
+          "ebike_share_pct": 23.23,
+          "member_trips": 597815,
+          "casual_trips": 254580,
+          "member_share_pct": 70.13,
+          "mean_duration_min": 17.27
+        },
+        {
+          "month": "2026-06",
+          "days_observed": 30,
+          "raw_trips": 1173371,
+          "clean_trips": 1169171,
+          "clean_trips_per_day": 38972.4,
+          "classic_iconic_trips": 891829,
+          "ebike_efit_trips": 261641,
+          "other_model_trips": 15701,
+          "ebike_share_pct": 22.38,
+          "member_trips": 764490,
+          "casual_trips": 404681,
+          "member_share_pct": 65.39,
+          "mean_duration_min": 17.8
+        },
+        {
+          "month": "2026-07",
+          "days_observed": 31,
+          "raw_trips": 1261716,
+          "clean_trips": 1259060,
+          "clean_trips_per_day": 40614.8,
+          "classic_iconic_trips": 961167,
+          "ebike_efit_trips": 282401,
+          "other_model_trips": 15492,
+          "ebike_share_pct": 22.43,
+          "member_trips": 806738,
+          "casual_trips": 452322,
+          "member_share_pct": 64.07,
+          "mean_duration_min": 17.67
+        },
+        {
+          "month": "2026-08",
+          "days_observed": 31,
+          "raw_trips": 1263910,
+          "clean_trips": 1261191,
+          "clean_trips_per_day": 40683.6,
+          "classic_iconic_trips": 963701,
+          "ebike_efit_trips": 283993,
+          "other_model_trips": 13497,
+          "ebike_share_pct": 22.52,
+          "member_trips": 792625,
+          "casual_trips": 468566,
+          "member_share_pct": 62.85,
+          "mean_duration_min": 18.29
+        },
+        {
+          "month": "2026-09",
+          "days_observed": 30,
+          "raw_trips": 1202506,
+          "clean_trips": 1199692,
+          "clean_trips_per_day": 39989.7,
+          "classic_iconic_trips": 905186,
+          "ebike_efit_trips": 284533,
+          "other_model_trips": 9973,
+          "ebike_share_pct": 23.72,
+          "member_trips": 792759,
+          "casual_trips": 406933,
+          "member_share_pct": 66.08,
+          "mean_duration_min": 16.64
+        }
+      ],
+      "lowest_10_days_overall": [
+        {
+          "date": "2026-01-26",
+          "day_of_week": "Monday",
+          "raw_trips": 246,
+          "clean_trips": 237,
+          "ebike_trips": 5,
+          "ebike_share_pct": 2.11,
+          "member_trips": 223,
+          "member_share_pct": 94.09,
+          "mean_duration_min": 18.4
+        },
+        {
+          "date": "2026-01-15",
+          "day_of_week": "Thursday",
+          "raw_trips": 452,
+          "clean_trips": 418,
+          "ebike_trips": 10,
+          "ebike_share_pct": 2.39,
+          "member_trips": 385,
+          "member_share_pct": 92.11,
+          "mean_duration_min": 15.06
+        },
+        {
+          "date": "2026-01-25",
+          "day_of_week": "Sunday",
+          "raw_trips": 442,
+          "clean_trips": 442,
+          "ebike_trips": 27,
+          "ebike_share_pct": 6.11,
+          "member_trips": 402,
+          "member_share_pct": 90.95,
+          "mean_duration_min": 11.37
+        },
+        {
+          "date": "2026-01-27",
+          "day_of_week": "Tuesday",
+          "raw_trips": 670,
+          "clean_trips": 635,
+          "ebike_trips": 41,
+          "ebike_share_pct": 6.46,
+          "member_trips": 588,
+          "member_share_pct": 92.6,
+          "mean_duration_min": 18.11
+        },
+        {
+          "date": "2026-01-28",
+          "day_of_week": "Wednesday",
+          "raw_trips": 1346,
+          "clean_trips": 1310,
+          "ebike_trips": 64,
+          "ebike_share_pct": 4.89,
+          "member_trips": 1226,
+          "member_share_pct": 93.59,
+          "mean_duration_min": 19.05
+        },
+        {
+          "date": "2026-02-07",
+          "day_of_week": "Saturday",
+          "raw_trips": 1366,
+          "clean_trips": 1331,
+          "ebike_trips": 87,
+          "ebike_share_pct": 6.54,
+          "member_trips": 1240,
+          "member_share_pct": 93.16,
+          "mean_duration_min": 11.51
+        },
+        {
+          "date": "2026-01-31",
+          "day_of_week": "Saturday",
+          "raw_trips": 1489,
+          "clean_trips": 1463,
+          "ebike_trips": 100,
+          "ebike_share_pct": 6.84,
+          "member_trips": 1344,
+          "member_share_pct": 91.87,
+          "mean_duration_min": 13.44
+        },
+        {
+          "date": "2026-01-29",
+          "day_of_week": "Thursday",
+          "raw_trips": 1547,
+          "clean_trips": 1493,
+          "ebike_trips": 62,
+          "ebike_share_pct": 4.15,
+          "member_trips": 1389,
+          "member_share_pct": 93.03,
+          "mean_duration_min": 14.76
+        },
+        {
+          "date": "2026-02-18",
+          "day_of_week": "Wednesday",
+          "raw_trips": 1548,
+          "clean_trips": 1535,
+          "ebike_trips": 96,
+          "ebike_share_pct": 6.25,
+          "member_trips": 1416,
+          "member_share_pct": 92.25,
+          "mean_duration_min": 12.15
+        },
+        {
+          "date": "2026-02-08",
+          "day_of_week": "Sunday",
+          "raw_trips": 1573,
+          "clean_trips": 1545,
+          "ebike_trips": 115,
+          "ebike_share_pct": 7.44,
+          "member_trips": 1417,
+          "member_share_pct": 91.72,
+          "mean_duration_min": 11.42
+        }
+      ],
+      "lowest_10_winter_days": [
+        {
+          "date": "2026-01-26",
+          "day_of_week": "Monday",
+          "raw_trips": 246,
+          "clean_trips": 237,
+          "ebike_trips": 5,
+          "ebike_share_pct": 2.11,
+          "member_trips": 223,
+          "member_share_pct": 94.09,
+          "mean_duration_min": 18.4
+        },
+        {
+          "date": "2026-01-15",
+          "day_of_week": "Thursday",
+          "raw_trips": 452,
+          "clean_trips": 418,
+          "ebike_trips": 10,
+          "ebike_share_pct": 2.39,
+          "member_trips": 385,
+          "member_share_pct": 92.11,
+          "mean_duration_min": 15.06
+        },
+        {
+          "date": "2026-01-25",
+          "day_of_week": "Sunday",
+          "raw_trips": 442,
+          "clean_trips": 442,
+          "ebike_trips": 27,
+          "ebike_share_pct": 6.11,
+          "member_trips": 402,
+          "member_share_pct": 90.95,
+          "mean_duration_min": 11.37
+        },
+        {
+          "date": "2026-01-27",
+          "day_of_week": "Tuesday",
+          "raw_trips": 670,
+          "clean_trips": 635,
+          "ebike_trips": 41,
+          "ebike_share_pct": 6.46,
+          "member_trips": 588,
+          "member_share_pct": 92.6,
+          "mean_duration_min": 18.11
+        },
+        {
+          "date": "2026-01-28",
+          "day_of_week": "Wednesday",
+          "raw_trips": 1346,
+          "clean_trips": 1310,
+          "ebike_trips": 64,
+          "ebike_share_pct": 4.89,
+          "member_trips": 1226,
+          "member_share_pct": 93.59,
+          "mean_duration_min": 19.05
+        },
+        {
+          "date": "2026-02-07",
+          "day_of_week": "Saturday",
+          "raw_trips": 1366,
+          "clean_trips": 1331,
+          "ebike_trips": 87,
+          "ebike_share_pct": 6.54,
+          "member_trips": 1240,
+          "member_share_pct": 93.16,
+          "mean_duration_min": 11.51
+        },
+        {
+          "date": "2026-01-31",
+          "day_of_week": "Saturday",
+          "raw_trips": 1489,
+          "clean_trips": 1463,
+          "ebike_trips": 100,
+          "ebike_share_pct": 6.84,
+          "member_trips": 1344,
+          "member_share_pct": 91.87,
+          "mean_duration_min": 13.44
+        },
+        {
+          "date": "2026-01-29",
+          "day_of_week": "Thursday",
+          "raw_trips": 1547,
+          "clean_trips": 1493,
+          "ebike_trips": 62,
+          "ebike_share_pct": 4.15,
+          "member_trips": 1389,
+          "member_share_pct": 93.03,
+          "mean_duration_min": 14.76
+        },
+        {
+          "date": "2026-02-18",
+          "day_of_week": "Wednesday",
+          "raw_trips": 1548,
+          "clean_trips": 1535,
+          "ebike_trips": 96,
+          "ebike_share_pct": 6.25,
+          "member_trips": 1416,
+          "member_share_pct": 92.25,
+          "mean_duration_min": 12.15
+        },
+        {
+          "date": "2026-02-08",
+          "day_of_week": "Sunday",
+          "raw_trips": 1573,
+          "clean_trips": 1545,
+          "ebike_trips": 115,
+          "ebike_share_pct": 7.44,
+          "member_trips": 1417,
+          "member_share_pct": 91.72,
+          "mean_duration_min": 11.42
+        }
+      ],
+      "highest_10_days_overall": [
+        {
+          "date": "2026-08-15",
+          "day_of_week": "Saturday",
+          "raw_trips": 50240,
+          "clean_trips": 50102,
+          "ebike_trips": 9923,
+          "ebike_share_pct": 19.81,
+          "member_trips": 26168,
+          "member_share_pct": 52.23,
+          "mean_duration_min": 21.85
+        },
+        {
+          "date": "2026-06-13",
+          "day_of_week": "Saturday",
+          "raw_trips": 49083,
+          "clean_trips": 48909,
+          "ebike_trips": 9943,
+          "ebike_share_pct": 20.33,
+          "member_trips": 26230,
+          "member_share_pct": 53.63,
+          "mean_duration_min": 21.77
+        },
+        {
+          "date": "2026-07-11",
+          "day_of_week": "Saturday",
+          "raw_trips": 48069,
+          "clean_trips": 47967,
+          "ebike_trips": 10274,
+          "ebike_share_pct": 21.42,
+          "member_trips": 26227,
+          "member_share_pct": 54.68,
+          "mean_duration_min": 20.56
+        },
+        {
+          "date": "2026-06-27",
+          "day_of_week": "Saturday",
+          "raw_trips": 47890,
+          "clean_trips": 47796,
+          "ebike_trips": 9555,
+          "ebike_share_pct": 19.99,
+          "member_trips": 25364,
+          "member_share_pct": 53.07,
+          "mean_duration_min": 21.38
+        },
+        {
+          "date": "2026-09-05",
+          "day_of_week": "Saturday",
+          "raw_trips": 47868,
+          "clean_trips": 47765,
+          "ebike_trips": 10966,
+          "ebike_share_pct": 22.96,
+          "member_trips": 24241,
+          "member_share_pct": 50.75,
+          "mean_duration_min": 21.94
+        },
+        {
+          "date": "2026-08-13",
+          "day_of_week": "Thursday",
+          "raw_trips": 47861,
+          "clean_trips": 47751,
+          "ebike_trips": 10957,
+          "ebike_share_pct": 22.95,
+          "member_trips": 31845,
+          "member_share_pct": 66.69,
+          "mean_duration_min": 16.81
+        },
+        {
+          "date": "2026-08-29",
+          "day_of_week": "Saturday",
+          "raw_trips": 47601,
+          "clean_trips": 47526,
+          "ebike_trips": 9968,
+          "ebike_share_pct": 20.97,
+          "member_trips": 24625,
+          "member_share_pct": 51.81,
+          "mean_duration_min": 21.55
+        },
+        {
+          "date": "2026-07-25",
+          "day_of_week": "Saturday",
+          "raw_trips": 47463,
+          "clean_trips": 47393,
+          "ebike_trips": 9976,
+          "ebike_share_pct": 21.05,
+          "member_trips": 25770,
+          "member_share_pct": 54.38,
+          "mean_duration_min": 21.32
+        },
+        {
+          "date": "2026-08-21",
+          "day_of_week": "Friday",
+          "raw_trips": 47328,
+          "clean_trips": 47254,
+          "ebike_trips": 10118,
+          "ebike_share_pct": 21.41,
+          "member_trips": 29142,
+          "member_share_pct": 61.67,
+          "mean_duration_min": 18.07
+        },
+        {
+          "date": "2026-08-01",
+          "day_of_week": "Saturday",
+          "raw_trips": 47228,
+          "clean_trips": 47134,
+          "ebike_trips": 9426,
+          "ebike_share_pct": 20.0,
+          "member_trips": 23324,
+          "member_share_pct": 49.48,
+          "mean_duration_min": 22.36
+        }
+      ],
+      "top_15_winter_start_stations": [
+        {
+          "rank": 1,
+          "station_name": "Bay St / College St (East Side)",
+          "winter_clean_trips": 2108,
+          "winter_share_pct": 0.85,
+          "summer_clean_trips": 18471
+        },
+        {
+          "rank": 2,
+          "station_name": "Bay St / Wellesley St W",
+          "winter_clean_trips": 1742,
+          "winter_share_pct": 0.7,
+          "summer_clean_trips": 13218
+        },
+        {
+          "rank": 3,
+          "station_name": "Spadina Ave / Harbord St - SMART",
+          "winter_clean_trips": 1700,
+          "winter_share_pct": 0.69,
+          "summer_clean_trips": 8829
+        },
+        {
+          "rank": 4,
+          "station_name": "Widmer St / Adelaide St W",
+          "winter_clean_trips": 1680,
+          "winter_share_pct": 0.68,
+          "summer_clean_trips": 18052
+        },
+        {
+          "rank": 5,
+          "station_name": "Richmond St E / Yonge St",
+          "winter_clean_trips": 1524,
+          "winter_share_pct": 0.61,
+          "summer_clean_trips": 10351
+        },
+        {
+          "rank": 6,
+          "station_name": "College Park - Yonge St Entrance",
+          "winter_clean_trips": 1470,
+          "winter_share_pct": 0.59,
+          "summer_clean_trips": 9452
+        },
+        {
+          "rank": 7,
+          "station_name": "St. George St / Bloor St W",
+          "winter_clean_trips": 1448,
+          "winter_share_pct": 0.58,
+          "summer_clean_trips": 9113
+        },
+        {
+          "rank": 8,
+          "station_name": "Charles St W / Balmuto St - SMART",
+          "winter_clean_trips": 1444,
+          "winter_share_pct": 0.58,
+          "summer_clean_trips": 9784
+        },
+        {
+          "rank": 9,
+          "station_name": "College St / Major St",
+          "winter_clean_trips": 1437,
+          "winter_share_pct": 0.58,
+          "summer_clean_trips": 15757
+        },
+        {
+          "rank": 10,
+          "station_name": "Church St  / Wood St",
+          "winter_clean_trips": 1432,
+          "winter_share_pct": 0.58,
+          "summer_clean_trips": 12812
+        },
+        {
+          "rank": 11,
+          "station_name": "Queen St W / John St",
+          "winter_clean_trips": 1424,
+          "winter_share_pct": 0.57,
+          "summer_clean_trips": 17302
+        },
+        {
+          "rank": 12,
+          "station_name": "Gould St / Mutual St",
+          "winter_clean_trips": 1390,
+          "winter_share_pct": 0.56,
+          "summer_clean_trips": 11433
+        },
+        {
+          "rank": 13,
+          "station_name": "Soho St / Queen St W",
+          "winter_clean_trips": 1349,
+          "winter_share_pct": 0.54,
+          "summer_clean_trips": 13960
+        },
+        {
+          "rank": 14,
+          "station_name": "King St W / Portland St",
+          "winter_clean_trips": 1345,
+          "winter_share_pct": 0.54,
+          "summer_clean_trips": 18396
+        },
+        {
+          "rank": 15,
+          "station_name": "University Ave / Gerrard St W (East Side)",
+          "winter_clean_trips": 1339,
+          "winter_share_pct": 0.54,
+          "summer_clean_trips": 14930
+        }
+      ],
+      "top_10_summer_start_stations": [
+        {
+          "rank": 1,
+          "station_name": "Centre Island Ferry Dock",
+          "summer_clean_trips": 61869,
+          "summer_share_pct": 1.68,
+          "winter_clean_trips": 0
+        },
+        {
+          "rank": 2,
+          "station_name": "Ward's Island Ferry Dock",
+          "summer_clean_trips": 31158,
+          "summer_share_pct": 0.84,
+          "winter_clean_trips": 0
+        },
+        {
+          "rank": 3,
+          "station_name": "York St / Queens Quay W",
+          "summer_clean_trips": 28560,
+          "summer_share_pct": 0.77,
+          "winter_clean_trips": 1041
+        },
+        {
+          "rank": 4,
+          "station_name": "Centre Island",
+          "summer_clean_trips": 27220,
+          "summer_share_pct": 0.74,
+          "winter_clean_trips": 0
+        },
+        {
+          "rank": 5,
+          "station_name": "Hanlan's Point Ferry Dock",
+          "summer_clean_trips": 24328,
+          "summer_share_pct": 0.66,
+          "winter_clean_trips": 0
+        },
+        {
+          "rank": 6,
+          "station_name": "Toronto Inukshuk Park",
+          "summer_clean_trips": 20380,
+          "summer_share_pct": 0.55,
+          "winter_clean_trips": 81
+        },
+        {
+          "rank": 7,
+          "station_name": "Bay St / Queens Quay W (Ferry Terminal)",
+          "summer_clean_trips": 18998,
+          "summer_share_pct": 0.51,
+          "winter_clean_trips": 839
+        },
+        {
+          "rank": 8,
+          "station_name": "Bay St / College St (East Side)",
+          "summer_clean_trips": 18471,
+          "summer_share_pct": 0.5,
+          "winter_clean_trips": 2108
+        },
+        {
+          "rank": 9,
+          "station_name": "King St W / Portland St",
+          "summer_clean_trips": 18396,
+          "summer_share_pct": 0.5,
+          "winter_clean_trips": 1345
+        },
+        {
+          "rank": 10,
+          "station_name": "Widmer St / Adelaide St W",
+          "summer_clean_trips": 18052,
+          "summer_share_pct": 0.49,
+          "winter_clean_trips": 1680
+        }
+      ],
+      "winter_hourly_distribution": {
+        "00": 2624,
+        "01": 1661,
+        "02": 1358,
+        "03": 760,
+        "04": 794,
+        "05": 1698,
+        "06": 4724,
+        "07": 9996,
+        "08": 21699,
+        "09": 15180,
+        "10": 10353,
+        "11": 11496,
+        "12": 13343,
+        "13": 12945,
+        "14": 13500,
+        "15": 15887,
+        "16": 21246,
+        "17": 27524,
+        "18": 19486,
+        "19": 13357,
+        "20": 9767,
+        "21": 8118,
+        "22": 6347,
+        "23": 4138
+      },
+      "summer_hourly_distribution": {
+        "00": 60273,
+        "01": 35487,
+        "02": 27090,
+        "03": 14243,
+        "04": 10284,
+        "05": 18446,
+        "06": 47918,
+        "07": 101884,
+        "08": 213864,
+        "09": 152053,
+        "10": 130253,
+        "11": 152579,
+        "12": 179846,
+        "13": 191818,
+        "14": 205498,
+        "15": 229229,
+        "16": 298083,
+        "17": 382246,
+        "18": 333618,
+        "19": 270388,
+        "20": 220990,
+        "21": 173103,
+        "22": 133586,
+        "23": 106643
+      }
+    }
+  },
+  "caveats": [
+    "Trip-duration cleaning filter: Verified rider metrics exclude zero-second dock glitches, sub-60-second false starts or maintenance dock checks, and trips exceeding 24 hours (86,400 seconds). Raw counts are reported alongside clean counts for full auditability.",
+    "No built-in weather column: Bike Share Toronto ridership CSVs omit temperature and snowfall columns. Lowest-ridership winter days capture the empirical winter ridership trough (typically major snowstorms or extreme cold alerts) as a ridership signal.",
+    "2026 YTD is partial-year: 2026 ridership stops at the latest published month in the CKAN archive; full-year seasonal ratios use complete calendar year 2025.",
+    "Fleet model naming changed between 2025 (ICONIC, EFIT, EFIT G5) and 2026 (ICONIC, EFIT, ASTRO); ASTRO is tracked separately from EFIT e-bikes to avoid misclassifying fleet models."
+  ]
+}

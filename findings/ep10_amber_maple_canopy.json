@@ -1,0 +1,878 @@
+{
+  "episode": {
+    "id": "EP10",
+    "slug": "ep10-amber-maple-canopy",
+    "title": "The Amber Maple Canopy: How Invasive Norway Maples Took Over Toronto's Streets",
+    "pillar": "Your Block",
+    "generated_at_utc": "2026-12-23T04:25:38Z",
+    "pull_date": "2026-12-23"
+  },
+  "attribution": {
+    "licence": "Contains information licensed under the Open Government Licence - Toronto.",
+    "licence_url": "https://open.toronto.ca/open-data-license/",
+    "non_affiliation": "Independent analysis, not affiliated with or endorsed by the City of Toronto."
+  },
+  "sources": {
+    "street_tree_data": {
+      "dataset_slug": "street-tree-data",
+      "package_id": "6ac4569e-fd37-4cbc-ac63-db3624c5f6a2",
+      "package_refresh_rate": "As available",
+      "package_last_refreshed": "2026-12-08 20:32:56.245266",
+      "license_id": "notspecified",
+      "resource_id": "118ffec0-92f6-4f12-9158-b9df2e16395a",
+      "resource_name": "Current Street Tree Data.csv",
+      "resource_last_modified": "2026-12-08T19:08:50.514293",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/6ac4569e-fd37-4cbc-ac63-db3624c5f6a2/resource/118ffec0-92f6-4f12-9158-b9df2e16395a/download/current-street-tree-data.csv",
+      "raw_filename": "data/raw/ep10_amber_maple_canopy/current_street_tree_data.csv",
+      "sha256": "3d83cae2a2cf6c91e138395c6c1364d61f4a246a546f9b008ee6d3cff4235ac7",
+      "row_count": 663411
+    },
+    "ward_profiles_25": {
+      "dataset_slug": "ward-profiles-25-ward-model",
+      "package_id": "6678e1a6-d25f-4dff-b2b7-aa8f042bc2eb",
+      "resource_id": "ea4cc466-bd4d-40c6-a616-7abfa9d7398f",
+      "resource_name": "25-WardNames-Numbers",
+      "raw_filename": "data/raw/ep10_amber_maple_canopy/25_ward_names_numbers.xlsx",
+      "sha256": "607e50ce67532853e47c1ce793c7310dcd348c7d5fb013e963668994f03f2d5b"
+    }
+  },
+  "headline_metrics": {
+    "total_street_trees": 663411,
+    "unique_species_labels": 359,
+    "all_maples_count": 178172,
+    "all_maples_share_pct": 26.86,
+    "norway_maple_all_cultivars_count": 86871,
+    "norway_maple_all_cultivars_share_pct": 13.09,
+    "norway_maple_exact_label_count": 60920,
+    "norway_maple_exact_label_share_pct": 9.18,
+    "norway_spruce_excluded_count": 2991,
+    "sugar_maple_all_cultivars_count": 14769,
+    "sugar_maple_all_cultivars_share_pct": 2.23,
+    "norway_to_sugar_maple_ratio": 5.88,
+    "native_count": 311113,
+    "native_share_pct": 46.9,
+    "invasive_count": 107800,
+    "invasive_share_pct": 16.25,
+    "other_non_native_count": 244416,
+    "other_non_native_share_pct": 36.84,
+    "unknown_species_count": 82,
+    "median_dbh_cm": 15.0,
+    "norway_maple_median_dbh_cm": 37.0,
+    "non_norway_median_dbh_cm": 12.0,
+    "top_norway_share_ward_no": 22,
+    "top_norway_share_ward_name": "Scarborough-Agincourt",
+    "top_norway_share_pct": 17.76,
+    "top_norway_share_ward_count": 4303,
+    "turf_share_pct": 93.69,
+    "tree_pit_share_pct": 2.51,
+    "ckan_license_id_raw": "notspecified"
+  },
+  "maple_family_breakdown": [
+    {
+      "group": "Norway Maple (all 12 cultivars)",
+      "origin": "Invasive non-native (Europe)",
+      "count": 86871,
+      "share_of_all_trees_pct": 13.09,
+      "share_of_all_maples_pct": 48.76,
+      "median_dbh_cm": 37.0
+    },
+    {
+      "group": "Silver Maple",
+      "origin": "Native (Ontario)",
+      "count": 20160,
+      "share_of_all_trees_pct": 3.04,
+      "share_of_all_maples_pct": 11.31,
+      "median_dbh_cm": 52.0
+    },
+    {
+      "group": "Freeman Maple (Red x Silver hybrid cultivars)",
+      "origin": "Native hybrid (Ontario)",
+      "count": 23299,
+      "share_of_all_trees_pct": 3.51,
+      "share_of_all_maples_pct": 13.08,
+      "median_dbh_cm": 8.0
+    },
+    {
+      "group": "Sugar Maple (all 5 cultivars)",
+      "origin": "Native (Ontario)",
+      "count": 14769,
+      "share_of_all_trees_pct": 2.23,
+      "share_of_all_maples_pct": 8.29,
+      "median_dbh_cm": 17.0
+    },
+    {
+      "group": "Red Maple",
+      "origin": "Native (Ontario)",
+      "count": 8009,
+      "share_of_all_trees_pct": 1.21,
+      "share_of_all_maples_pct": 4.5,
+      "median_dbh_cm": 10.0
+    },
+    {
+      "group": "Manitoba Maple (Boxelder)",
+      "origin": "Native (Ontario)",
+      "count": 7999,
+      "share_of_all_trees_pct": 1.21,
+      "share_of_all_maples_pct": 4.49,
+      "median_dbh_cm": 30.0
+    },
+    {
+      "group": "Other Maples (Amur, Black, Hedge, Japanese, etc.)",
+      "origin": "Mixed native / non-native",
+      "count": 17065,
+      "share_of_all_trees_pct": 2.57,
+      "share_of_all_maples_pct": 9.58,
+      "median_dbh_cm": 8.0
+    }
+  ],
+  "norway_maple_cultivars": [
+    {
+      "cultivar": "Maple, Norway",
+      "count": 60920,
+      "share_of_norway_maples_pct": 70.13
+    },
+    {
+      "cultivar": "Maple, Norway Schwedler",
+      "count": 9535,
+      "share_of_norway_maples_pct": 10.98
+    },
+    {
+      "cultivar": "Maple, Norway Crimson King",
+      "count": 8095,
+      "share_of_norway_maples_pct": 9.32
+    },
+    {
+      "cultivar": "Maple, Norway columnar",
+      "count": 3091,
+      "share_of_norway_maples_pct": 3.56
+    },
+    {
+      "cultivar": "Maple, Norway Emerald Queen",
+      "count": 2478,
+      "share_of_norway_maples_pct": 2.85
+    },
+    {
+      "cultivar": "Maple, Norway Red Royal",
+      "count": 1261,
+      "share_of_norway_maples_pct": 1.45
+    },
+    {
+      "cultivar": "Maple, Norway Globe",
+      "count": 627,
+      "share_of_norway_maples_pct": 0.72
+    },
+    {
+      "cultivar": "Maple, Norway Superform",
+      "count": 292,
+      "share_of_norway_maples_pct": 0.34
+    },
+    {
+      "cultivar": "Maple, Norway Deborah",
+      "count": 256,
+      "share_of_norway_maples_pct": 0.29
+    },
+    {
+      "cultivar": "Maple, Norway Autumn Blaze",
+      "count": 226,
+      "share_of_norway_maples_pct": 0.26
+    },
+    {
+      "cultivar": "Maple, Norway Summershade",
+      "count": 80,
+      "share_of_norway_maples_pct": 0.09
+    },
+    {
+      "cultivar": "Maple, Norway Harlequin",
+      "count": 10,
+      "share_of_norway_maples_pct": 0.01
+    }
+  ],
+  "top_15_genus_groups": [
+    {
+      "rank": 1,
+      "genus_group": "Maple",
+      "count": 178172,
+      "share_pct": 26.86
+    },
+    {
+      "rank": 2,
+      "genus_group": "Honey locust",
+      "count": 58634,
+      "share_pct": 8.84
+    },
+    {
+      "rank": 3,
+      "genus_group": "Oak",
+      "count": 52943,
+      "share_pct": 7.98
+    },
+    {
+      "rank": 4,
+      "genus_group": "Linden",
+      "count": 35613,
+      "share_pct": 5.37
+    },
+    {
+      "rank": 5,
+      "genus_group": "Elm",
+      "count": 29970,
+      "share_pct": 4.52
+    },
+    {
+      "rank": 6,
+      "genus_group": "Spruce",
+      "count": 27751,
+      "share_pct": 4.18
+    },
+    {
+      "rank": 7,
+      "genus_group": "Kentucky coffeetree",
+      "count": 22677,
+      "share_pct": 3.42
+    },
+    {
+      "rank": 8,
+      "genus_group": "Lilac",
+      "count": 18842,
+      "share_pct": 2.84
+    },
+    {
+      "rank": 9,
+      "genus_group": "Ginkgo",
+      "count": 18007,
+      "share_pct": 2.71
+    },
+    {
+      "rank": 10,
+      "genus_group": "Hackberry",
+      "count": 16797,
+      "share_pct": 2.53
+    },
+    {
+      "rank": 11,
+      "genus_group": "Pine",
+      "count": 16084,
+      "share_pct": 2.42
+    },
+    {
+      "rank": 12,
+      "genus_group": "Apple",
+      "count": 14811,
+      "share_pct": 2.23
+    },
+    {
+      "rank": 13,
+      "genus_group": "Serviceberry",
+      "count": 13434,
+      "share_pct": 2.02
+    },
+    {
+      "rank": 14,
+      "genus_group": "Pear",
+      "count": 11056,
+      "share_pct": 1.67
+    },
+    {
+      "rank": 15,
+      "genus_group": "Basswood",
+      "count": 10552,
+      "share_pct": 1.59
+    }
+  ],
+  "top_20_species_raw": [
+    {
+      "rank": 1,
+      "species_common_name": "Maple, Norway",
+      "count": 60920,
+      "share_pct": 9.18,
+      "median_dbh_cm": 39.0
+    },
+    {
+      "rank": 2,
+      "species_common_name": "Honey locust",
+      "count": 27114,
+      "share_pct": 4.09,
+      "median_dbh_cm": 27.0
+    },
+    {
+      "rank": 3,
+      "species_common_name": "Oak, red",
+      "count": 24011,
+      "share_pct": 3.62,
+      "median_dbh_cm": 8.0
+    },
+    {
+      "rank": 4,
+      "species_common_name": "Linden, littleleaf",
+      "count": 20635,
+      "share_pct": 3.11,
+      "median_dbh_cm": 41.0
+    },
+    {
+      "rank": 5,
+      "species_common_name": "Maple, silver",
+      "count": 18990,
+      "share_pct": 2.86,
+      "median_dbh_cm": 56.0
+    },
+    {
+      "rank": 6,
+      "species_common_name": "Kentucky coffeetree",
+      "count": 18068,
+      "share_pct": 2.72,
+      "median_dbh_cm": 8.0
+    },
+    {
+      "rank": 7,
+      "species_common_name": "Lilac, Japanese",
+      "count": 17802,
+      "share_pct": 2.68,
+      "median_dbh_cm": 10.0
+    },
+    {
+      "rank": 8,
+      "species_common_name": "Hackberry",
+      "count": 16766,
+      "share_pct": 2.53,
+      "median_dbh_cm": 8.0
+    },
+    {
+      "rank": 9,
+      "species_common_name": "Ginkgo",
+      "count": 16719,
+      "share_pct": 2.52,
+      "median_dbh_cm": 8.0
+    },
+    {
+      "rank": 10,
+      "species_common_name": "Honey locust Skyline",
+      "count": 16155,
+      "share_pct": 2.44,
+      "median_dbh_cm": 8.0
+    },
+    {
+      "rank": 11,
+      "species_common_name": "Maple, Freeman Autumn Blaze",
+      "count": 15548,
+      "share_pct": 2.34,
+      "median_dbh_cm": 8.0
+    },
+    {
+      "rank": 12,
+      "species_common_name": "Spruce, Colorado blue",
+      "count": 14684,
+      "share_pct": 2.21,
+      "median_dbh_cm": 30.0
+    },
+    {
+      "rank": 13,
+      "species_common_name": "Serviceberry",
+      "count": 13287,
+      "share_pct": 2.0,
+      "median_dbh_cm": 6.0
+    },
+    {
+      "rank": 14,
+      "species_common_name": "Maple, sugar",
+      "count": 13180,
+      "share_pct": 1.99,
+      "median_dbh_cm": 18.0
+    },
+    {
+      "rank": 15,
+      "species_common_name": "Apple, Sargents",
+      "count": 12699,
+      "share_pct": 1.91,
+      "median_dbh_cm": 29.0
+    },
+    {
+      "rank": 16,
+      "species_common_name": "Honey locust Shademaster",
+      "count": 11470,
+      "share_pct": 1.73,
+      "median_dbh_cm": 27.0
+    },
+    {
+      "rank": 17,
+      "species_common_name": "Elm, Siberian",
+      "count": 9773,
+      "share_pct": 1.47,
+      "median_dbh_cm": 30.0
+    },
+    {
+      "rank": 18,
+      "species_common_name": "Maple, Norway Schwedler",
+      "count": 9535,
+      "share_pct": 1.44,
+      "median_dbh_cm": 38.0
+    },
+    {
+      "rank": 19,
+      "species_common_name": "Oak, bur",
+      "count": 9133,
+      "share_pct": 1.38,
+      "median_dbh_cm": 8.0
+    },
+    {
+      "rank": 20,
+      "species_common_name": "Linden",
+      "count": 8861,
+      "share_pct": 1.34,
+      "median_dbh_cm": 40.0
+    }
+  ],
+  "dbh_distribution_valid": [
+    {
+      "bucket": "1-10 cm (young plantings)",
+      "count": 272833,
+      "share_pct": 41.37,
+      "norway_maple_count": 4347,
+      "norway_maple_share_pct": 1.59
+    },
+    {
+      "bucket": "11-25 cm (establishing)",
+      "count": 149118,
+      "share_pct": 22.61,
+      "norway_maple_count": 16011,
+      "norway_maple_share_pct": 10.74
+    },
+    {
+      "bucket": "26-50 cm (mature canopy)",
+      "count": 162460,
+      "share_pct": 24.63,
+      "norway_maple_count": 45992,
+      "norway_maple_share_pct": 28.31
+    },
+    {
+      "bucket": "51-75 cm (large legacy)",
+      "count": 54375,
+      "share_pct": 8.25,
+      "norway_maple_count": 16513,
+      "norway_maple_share_pct": 30.37
+    },
+    {
+      "bucket": "76-100 cm (heritage)",
+      "count": 15486,
+      "share_pct": 2.35,
+      "norway_maple_count": 3404,
+      "norway_maple_share_pct": 21.98
+    },
+    {
+      "bucket": "101-200 cm (monumental)",
+      "count": 5202,
+      "share_pct": 0.79,
+      "norway_maple_count": 241,
+      "norway_maple_share_pct": 4.63
+    }
+  ],
+  "growing_environments": [
+    {
+      "environment": "Turf",
+      "count": 621531,
+      "share_pct": 93.69
+    },
+    {
+      "environment": "Natural Area",
+      "count": 17361,
+      "share_pct": 2.62
+    },
+    {
+      "environment": "Tree Pit",
+      "count": 16675,
+      "share_pct": 2.51
+    },
+    {
+      "environment": "(BLANK)",
+      "count": 5439,
+      "share_pct": 0.82
+    },
+    {
+      "environment": "Tree Container",
+      "count": 1710,
+      "share_pct": 0.26
+    },
+    {
+      "environment": "Planting Bed",
+      "count": 556,
+      "share_pct": 0.08
+    },
+    {
+      "environment": "Gravel",
+      "count": 74,
+      "share_pct": 0.01
+    },
+    {
+      "environment": "Mulched Bed",
+      "count": 43,
+      "share_pct": 0.01
+    },
+    {
+      "environment": "Permeable Pavers",
+      "count": 22,
+      "share_pct": 0.0
+    }
+  ],
+  "ward_rankings_25": [
+    {
+      "ward_number": 2,
+      "ward_name": "Etobicoke Centre",
+      "total_trees": 43456,
+      "share_of_city_trees_pct": 6.55,
+      "norway_maple_count": 6455,
+      "norway_maple_share_pct": 14.85,
+      "sugar_maple_count": 987,
+      "sugar_maple_share_pct": 2.27,
+      "all_maples_count": 12491,
+      "all_maples_share_pct": 28.74,
+      "median_dbh_cm": 18.0,
+      "rank_by_total_trees": 1
+    },
+    {
+      "ward_number": 3,
+      "ward_name": "Etobicoke-Lakeshore",
+      "total_trees": 40381,
+      "share_of_city_trees_pct": 6.09,
+      "norway_maple_count": 4511,
+      "norway_maple_share_pct": 11.17,
+      "sugar_maple_count": 830,
+      "sugar_maple_share_pct": 2.06,
+      "all_maples_count": 11316,
+      "all_maples_share_pct": 28.02,
+      "median_dbh_cm": 17.0,
+      "rank_by_total_trees": 2
+    },
+    {
+      "ward_number": 15,
+      "ward_name": "Don Valley West",
+      "total_trees": 37593,
+      "share_of_city_trees_pct": 5.67,
+      "norway_maple_count": 6197,
+      "norway_maple_share_pct": 16.48,
+      "sugar_maple_count": 1217,
+      "sugar_maple_share_pct": 3.24,
+      "all_maples_count": 11552,
+      "all_maples_share_pct": 30.73,
+      "median_dbh_cm": 23.0,
+      "rank_by_total_trees": 3
+    },
+    {
+      "ward_number": 1,
+      "ward_name": "Etobicoke North",
+      "total_trees": 34221,
+      "share_of_city_trees_pct": 5.16,
+      "norway_maple_count": 4562,
+      "norway_maple_share_pct": 13.33,
+      "sugar_maple_count": 270,
+      "sugar_maple_share_pct": 0.79,
+      "all_maples_count": 7403,
+      "all_maples_share_pct": 21.63,
+      "median_dbh_cm": 10.0,
+      "rank_by_total_trees": 4
+    },
+    {
+      "ward_number": 8,
+      "ward_name": "Eglinton-Lawrence",
+      "total_trees": 32168,
+      "share_of_city_trees_pct": 4.85,
+      "norway_maple_count": 4131,
+      "norway_maple_share_pct": 12.84,
+      "sugar_maple_count": 690,
+      "sugar_maple_share_pct": 2.14,
+      "all_maples_count": 8769,
+      "all_maples_share_pct": 27.26,
+      "median_dbh_cm": 18.0,
+      "rank_by_total_trees": 5
+    },
+    {
+      "ward_number": 25,
+      "ward_name": "Scarborough-Rouge Park",
+      "total_trees": 31256,
+      "share_of_city_trees_pct": 4.71,
+      "norway_maple_count": 4652,
+      "norway_maple_share_pct": 14.88,
+      "sugar_maple_count": 835,
+      "sugar_maple_share_pct": 2.67,
+      "all_maples_count": 9589,
+      "all_maples_share_pct": 30.68,
+      "median_dbh_cm": 14.0,
+      "rank_by_total_trees": 6
+    },
+    {
+      "ward_number": 6,
+      "ward_name": "York Centre",
+      "total_trees": 30831,
+      "share_of_city_trees_pct": 4.65,
+      "norway_maple_count": 2958,
+      "norway_maple_share_pct": 9.59,
+      "sugar_maple_count": 460,
+      "sugar_maple_share_pct": 1.49,
+      "all_maples_count": 6274,
+      "all_maples_share_pct": 20.35,
+      "median_dbh_cm": 11.0,
+      "rank_by_total_trees": 7
+    },
+    {
+      "ward_number": 23,
+      "ward_name": "Scarborough North",
+      "total_trees": 27992,
+      "share_of_city_trees_pct": 4.22,
+      "norway_maple_count": 4744,
+      "norway_maple_share_pct": 16.95,
+      "sugar_maple_count": 572,
+      "sugar_maple_share_pct": 2.04,
+      "all_maples_count": 8054,
+      "all_maples_share_pct": 28.77,
+      "median_dbh_cm": 12.0,
+      "rank_by_total_trees": 8
+    },
+    {
+      "ward_number": 4,
+      "ward_name": "Parkdale-High Park",
+      "total_trees": 27987,
+      "share_of_city_trees_pct": 4.22,
+      "norway_maple_count": 3257,
+      "norway_maple_share_pct": 11.64,
+      "sugar_maple_count": 524,
+      "sugar_maple_share_pct": 1.87,
+      "all_maples_count": 7118,
+      "all_maples_share_pct": 25.43,
+      "median_dbh_cm": 20.0,
+      "rank_by_total_trees": 9
+    },
+    {
+      "ward_number": 18,
+      "ward_name": "Willowdale",
+      "total_trees": 27117,
+      "share_of_city_trees_pct": 4.09,
+      "norway_maple_count": 3469,
+      "norway_maple_share_pct": 12.79,
+      "sugar_maple_count": 663,
+      "sugar_maple_share_pct": 2.44,
+      "all_maples_count": 7339,
+      "all_maples_share_pct": 27.06,
+      "median_dbh_cm": 19.0,
+      "rank_by_total_trees": 10
+    },
+    {
+      "ward_number": 17,
+      "ward_name": "Don Valley North",
+      "total_trees": 26764,
+      "share_of_city_trees_pct": 4.03,
+      "norway_maple_count": 4583,
+      "norway_maple_share_pct": 17.12,
+      "sugar_maple_count": 479,
+      "sugar_maple_share_pct": 1.79,
+      "all_maples_count": 8042,
+      "all_maples_share_pct": 30.05,
+      "median_dbh_cm": 19.0,
+      "rank_by_total_trees": 11
+    },
+    {
+      "ward_number": 5,
+      "ward_name": "York South-Weston",
+      "total_trees": 25862,
+      "share_of_city_trees_pct": 3.9,
+      "norway_maple_count": 2889,
+      "norway_maple_share_pct": 11.17,
+      "sugar_maple_count": 549,
+      "sugar_maple_share_pct": 2.12,
+      "all_maples_count": 6676,
+      "all_maples_share_pct": 25.81,
+      "median_dbh_cm": 16.0,
+      "rank_by_total_trees": 12
+    },
+    {
+      "ward_number": 24,
+      "ward_name": "Scarborough-Guildwood",
+      "total_trees": 25588,
+      "share_of_city_trees_pct": 3.86,
+      "norway_maple_count": 3293,
+      "norway_maple_share_pct": 12.87,
+      "sugar_maple_count": 792,
+      "sugar_maple_share_pct": 3.1,
+      "all_maples_count": 6874,
+      "all_maples_share_pct": 26.86,
+      "median_dbh_cm": 12.0,
+      "rank_by_total_trees": 13
+    },
+    {
+      "ward_number": 12,
+      "ward_name": "Toronto-St. Paul’s",
+      "total_trees": 24869,
+      "share_of_city_trees_pct": 3.75,
+      "norway_maple_count": 4071,
+      "norway_maple_share_pct": 16.37,
+      "sugar_maple_count": 555,
+      "sugar_maple_share_pct": 2.23,
+      "all_maples_count": 7300,
+      "all_maples_share_pct": 29.35,
+      "median_dbh_cm": 18.0,
+      "rank_by_total_trees": 14
+    },
+    {
+      "ward_number": 7,
+      "ward_name": "Humber River-Black Creek",
+      "total_trees": 24709,
+      "share_of_city_trees_pct": 3.72,
+      "norway_maple_count": 2431,
+      "norway_maple_share_pct": 9.84,
+      "sugar_maple_count": 208,
+      "sugar_maple_share_pct": 0.84,
+      "all_maples_count": 4449,
+      "all_maples_share_pct": 18.01,
+      "median_dbh_cm": 10.0,
+      "rank_by_total_trees": 15
+    },
+    {
+      "ward_number": 20,
+      "ward_name": "Scarborough Southwest",
+      "total_trees": 24555,
+      "share_of_city_trees_pct": 3.7,
+      "norway_maple_count": 2537,
+      "norway_maple_share_pct": 10.33,
+      "sugar_maple_count": 638,
+      "sugar_maple_share_pct": 2.6,
+      "all_maples_count": 6350,
+      "all_maples_share_pct": 25.86,
+      "median_dbh_cm": 13.0,
+      "rank_by_total_trees": 16
+    },
+    {
+      "ward_number": 11,
+      "ward_name": "University-Rosedale",
+      "total_trees": 24258,
+      "share_of_city_trees_pct": 3.66,
+      "norway_maple_count": 3240,
+      "norway_maple_share_pct": 13.36,
+      "sugar_maple_count": 639,
+      "sugar_maple_share_pct": 2.63,
+      "all_maples_count": 7029,
+      "all_maples_share_pct": 28.98,
+      "median_dbh_cm": 17.0,
+      "rank_by_total_trees": 17
+    },
+    {
+      "ward_number": 22,
+      "ward_name": "Scarborough-Agincourt",
+      "total_trees": 24235,
+      "share_of_city_trees_pct": 3.65,
+      "norway_maple_count": 4303,
+      "norway_maple_share_pct": 17.76,
+      "sugar_maple_count": 387,
+      "sugar_maple_share_pct": 1.6,
+      "all_maples_count": 7232,
+      "all_maples_share_pct": 29.84,
+      "median_dbh_cm": 13.0,
+      "rank_by_total_trees": 18
+    },
+    {
+      "ward_number": 21,
+      "ward_name": "Scarborough Centre",
+      "total_trees": 22403,
+      "share_of_city_trees_pct": 3.38,
+      "norway_maple_count": 2518,
+      "norway_maple_share_pct": 11.24,
+      "sugar_maple_count": 745,
+      "sugar_maple_share_pct": 3.33,
+      "all_maples_count": 5909,
+      "all_maples_share_pct": 26.38,
+      "median_dbh_cm": 10.0,
+      "rank_by_total_trees": 19
+    },
+    {
+      "ward_number": 19,
+      "ward_name": "Beaches-East York",
+      "total_trees": 21840,
+      "share_of_city_trees_pct": 3.29,
+      "norway_maple_count": 2640,
+      "norway_maple_share_pct": 12.09,
+      "sugar_maple_count": 676,
+      "sugar_maple_share_pct": 3.1,
+      "all_maples_count": 6234,
+      "all_maples_share_pct": 28.54,
+      "median_dbh_cm": 19.0,
+      "rank_by_total_trees": 20
+    },
+    {
+      "ward_number": 14,
+      "ward_name": "Toronto-Danforth",
+      "total_trees": 21168,
+      "share_of_city_trees_pct": 3.19,
+      "norway_maple_count": 2738,
+      "norway_maple_share_pct": 12.93,
+      "sugar_maple_count": 666,
+      "sugar_maple_share_pct": 3.15,
+      "all_maples_count": 6352,
+      "all_maples_share_pct": 30.01,
+      "median_dbh_cm": 17.0,
+      "rank_by_total_trees": 21
+    },
+    {
+      "ward_number": 16,
+      "ward_name": "Don Valley East",
+      "total_trees": 19981,
+      "share_of_city_trees_pct": 3.01,
+      "norway_maple_count": 2409,
+      "norway_maple_share_pct": 12.06,
+      "sugar_maple_count": 554,
+      "sugar_maple_share_pct": 2.77,
+      "all_maples_count": 5193,
+      "all_maples_share_pct": 25.99,
+      "median_dbh_cm": 15.0,
+      "rank_by_total_trees": 22
+    },
+    {
+      "ward_number": 9,
+      "ward_name": "Davenport",
+      "total_trees": 19657,
+      "share_of_city_trees_pct": 2.96,
+      "norway_maple_count": 2157,
+      "norway_maple_share_pct": 10.97,
+      "sugar_maple_count": 439,
+      "sugar_maple_share_pct": 2.23,
+      "all_maples_count": 5182,
+      "all_maples_share_pct": 26.36,
+      "median_dbh_cm": 15.0,
+      "rank_by_total_trees": 23
+    },
+    {
+      "ward_number": 10,
+      "ward_name": "Spadina-Fort York",
+      "total_trees": 15234,
+      "share_of_city_trees_pct": 2.3,
+      "norway_maple_count": 1130,
+      "norway_maple_share_pct": 7.42,
+      "sugar_maple_count": 277,
+      "sugar_maple_share_pct": 1.82,
+      "all_maples_count": 3508,
+      "all_maples_share_pct": 23.03,
+      "median_dbh_cm": 16.0,
+      "rank_by_total_trees": 24
+    },
+    {
+      "ward_number": 13,
+      "ward_name": "Toronto Centre",
+      "total_trees": 8653,
+      "share_of_city_trees_pct": 1.3,
+      "norway_maple_count": 927,
+      "norway_maple_share_pct": 10.71,
+      "sugar_maple_count": 83,
+      "sugar_maple_share_pct": 0.96,
+      "all_maples_count": 1683,
+      "all_maples_share_pct": 19.45,
+      "median_dbh_cm": 17.0,
+      "rank_by_total_trees": 25
+    }
+  ],
+  "data_trap_audit": {
+    "norway_spruce_collision_note": "Naive substring matching on 'norway' captures 2,991 'Spruce, Norway' trees alongside 86,871 Norway Maple cultivars (inflating counts to 89,862). Meanwhile exact matching on 'Maple, Norway' misses 25,951 named Norway Maple cultivars (Schwedler, Crimson King, Columnar, Emerald Queen, etc.). Prefix-matching 'Maple, Norway' gives the verified total.",
+    "dbh_outlier_note": "TREE_SIZE_DBH contains 3,856 null rows and 81 implausible >200 cm outliers (raw max = 100,000.0 cm, likely data-entry keystrokes). Valid DBH statistics filter 0 < DBH <= 200 cm.",
+    "license_id_note": "CKAN package_show returns license_id='notspecified' on street-tree-data, unlike most City packages that carry 'open-government-licence-toronto'. The dataset is published on open.toronto.ca under OGL-Toronto terms; this portal metadata quirk is logged explicitly for provenance hygiene."
+  },
+  "caveats": [
+    "Public right-of-way street trees only: This inventory covers City-maintained street trees along road allowances. Park trees, ravine forests, and private-property backyard trees are excluded.",
+    "Origin classification transparency: Native Ontario vs. non-native shares are derived from common-name prefix rules across 359 recorded labels; minor hybrids and horticultural cultivars are categorized under their parent group.",
+    "No planting-year column: DBH (trunk diameter at breast height) is a maturity proxy (Norway Maples have a substantially higher median DBH than newer plantings, reflecting historical planting waves before the City phased out Norway Maple planting).",
+    "Portal licence metadata quirk: CKAN returns license_id='notspecified' for street-tree-data; attribution follows City of Toronto Open Data Portal OGL-Toronto terms."
+  ]
+}

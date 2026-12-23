@@ -1,0 +1,1919 @@
+{
+  "episode": {
+    "id": "EP07",
+    "slug": "ep07-arizona-uhaul-tickets",
+    "title": "Why Arizona Gets More Toronto Parking Tickets Than New York",
+    "pillar": "Receipts",
+    "generated_at_utc": "2026-12-23T04:23:14Z",
+    "pull_date": "2026-12-23"
+  },
+  "attribution": {
+    "licence": "Contains information licensed under the Open Government Licence - Toronto.",
+    "licence_url": "https://open.toronto.ca/open-data-license/",
+    "non_affiliation": "Independent analysis, not affiliated with or endorsed by the City of Toronto."
+  },
+  "sources": {
+    "parking_tickets_2025": {
+      "dataset_slug": "parking-tickets",
+      "package_id": "8c233bc2-1879-44ff-a0e4-9b69a9032c54",
+      "package_refresh_rate": "Annually",
+      "package_last_refreshed": "2026-05-13 12:25:56.033077",
+      "license_id": "open-government-licence-toronto",
+      "resource_id": "0c4aa89c-ec26-45f7-86a1-eee89e9e3fb1",
+      "resource_name": "parking-tickets-2025",
+      "resource_last_modified": "2026-05-13T12:25:56.033077",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/8c233bc2-1879-44ff-a0e4-9b69a9032c54/resource/0c4aa89c-ec26-45f7-86a1-eee89e9e3fb1/download/parking-tickets-2025.zip",
+      "raw_filename": "data/raw/ep07_arizona_uhaul_tickets/parking_tickets_2025.zip",
+      "sha256": "89c7df9eacbc7ade1ec9964dfc0bc1664c7b6414c553195f1861920c0585e209",
+      "row_count": 2051176,
+      "zip_parse_audit": {
+        "csv_member_count": 1,
+        "blank_leading_row_files": 1,
+        "header_cases": [
+          "UPPERCASE"
+        ]
+      }
+    },
+    "parking_tickets_2024": {
+      "dataset_slug": "parking-tickets",
+      "package_id": "8c233bc2-1879-44ff-a0e4-9b69a9032c54",
+      "package_refresh_rate": "Annually",
+      "package_last_refreshed": "2026-05-13 12:25:56.033077",
+      "license_id": "open-government-licence-toronto",
+      "resource_id": "3263cbd6-39f8-46c9-8ca6-bd8ffc730157",
+      "resource_name": "parking-tickets-2024",
+      "resource_last_modified": "2025-03-13T18:16:02.471799",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/8c233bc2-1879-44ff-a0e4-9b69a9032c54/resource/3263cbd6-39f8-46c9-8ca6-bd8ffc730157/download/parking-tickets-2024.zip",
+      "raw_filename": "data/raw/ep07_arizona_uhaul_tickets/parking_tickets_2024.zip",
+      "sha256": "ad216c2c4b93ab63112d7dddde43f843d593ab8789dfda46d942e36b8fa2acea",
+      "row_count": 2147159,
+      "zip_parse_audit": {
+        "csv_member_count": 12,
+        "blank_leading_row_files": 0,
+        "header_cases": [
+          "lowercase"
+        ]
+      }
+    }
+  },
+  "headline_metrics": {
+    "tickets_2025": 2051176,
+    "fines_2025_cad": 164705020.0,
+    "mean_fine_2025_cad": 80.3,
+    "tickets_per_day_2025": 5619.7,
+    "out_of_province_tickets_2025": 83118,
+    "out_of_province_share_pct_2025": 4.05,
+    "out_of_province_fines_2025_cad": 6329500.0,
+    "az_tickets_2025": 9502,
+    "az_fines_2025_cad": 668680.0,
+    "az_share_of_all_pct_2025": 0.463,
+    "az_share_of_oop_pct_2025": 11.43,
+    "az_share_of_us_pct_2025": 30.08,
+    "ny_tickets_2025": 5391,
+    "mi_tickets_2025": 2178,
+    "az_vs_ny_ratio_2025": 1.76,
+    "az_vs_mi_ratio_2025": 4.36,
+    "qc_only_tickets_2025": 30784,
+    "pq_legacy_tickets_2025": 2179,
+    "qc_combined_tickets_2025": 32963,
+    "az_turn_of_month_share_pct_2025": 18.45,
+    "on_turn_of_month_share_pct_2025": 17.46,
+    "two_year_total_tickets": 4198335,
+    "two_year_total_fines_cad": 310683480.0,
+    "az_two_year_tickets": 18529,
+    "az_two_year_fines_cad": 1175680.0
+  },
+  "rental_fleet_mechanism": {
+    "explanation": "The parking-ticket dataset records only the issuing jurisdiction code (PROVINCE) and does not identify vehicle make, owner, or fleet operator. Arizona's #1 US-state rank in Toronto parking tags reflects commercial fleet registration practice: large North American moving-truck and rental fleets (notably Phoenix-headquartered U-Haul) register vehicles under Arizona's permanent/apportioned commercial plate program (IRP) and operate them across Ontario.",
+    "supporting_signals_2025": {
+      "az_turn_of_month_share_pct": 18.45,
+      "on_turn_of_month_share_pct": 17.46,
+      "az_peak_month": {
+        "month": "2025-09",
+        "az_tickets": 988,
+        "az_share_of_year_pct": 10.4,
+        "on_tickets": 173994,
+        "on_share_of_year_pct": 8.84,
+        "az_per_1000_on_tickets": 5.68
+      },
+      "az_peak_day_of_month": {
+        "day_of_month": 3,
+        "az_tickets": 447,
+        "on_tickets": 72732,
+        "az_per_1000_on_tickets": 6.15
+      },
+      "az_unpaid_machine_share_pct": 32.74,
+      "on_unpaid_machine_share_pct": 13.03
+    }
+  },
+  "years": {
+    "2025": {
+      "year": 2025,
+      "total_tickets": 2051176,
+      "total_set_fines_cad": 164705020.0,
+      "mean_fine_cad": 80.3,
+      "tickets_per_day": 5619.7,
+      "fines_per_day_cad": 451246.63,
+      "date_window": {
+        "min": "2025-01-01",
+        "max": "2025-12-31",
+        "unparseable_dates": 1
+      },
+      "plate_summary": {
+        "ontario_tickets": 1968056,
+        "ontario_share_pct": 95.95,
+        "out_of_province_tickets": 83118,
+        "out_of_province_share_pct": 4.05,
+        "out_of_province_fines_cad": 6329500.0,
+        "blank_province_tickets": 2,
+        "us_plate_tickets": 31588,
+        "us_plate_share_of_out_of_province_pct": 38.0,
+        "us_plate_fines_cad": 2413955.0,
+        "quebec_qc_tickets": 30784,
+        "quebec_legacy_pq_tickets": 2179,
+        "quebec_combined_tickets": 32963,
+        "arizona_tickets": 9502,
+        "arizona_share_of_all_pct": 0.463,
+        "arizona_share_of_out_of_province_pct": 11.43,
+        "arizona_share_of_us_pct": 30.08,
+        "arizona_total_fines_cad": 668680.0,
+        "arizona_mean_fine_cad": 70.37,
+        "ontario_mean_fine_cad": 80.47,
+        "arizona_vs_new_york_ratio": 1.76,
+        "arizona_vs_michigan_ratio": 4.36,
+        "new_york_tickets": 5391,
+        "michigan_tickets": 2178
+      },
+      "turn_of_month_seasonality": {
+        "turn_of_month_days_definition": "Days 1, 2, 28, 29, 30, 31 of each month",
+        "az_turn_of_month_tickets": 1753,
+        "az_turn_of_month_share_pct": 18.45,
+        "on_turn_of_month_tickets": 343701,
+        "on_turn_of_month_share_pct": 17.46,
+        "az_vs_on_turn_of_month_pp_diff": 0.99,
+        "az_peak_day_of_month": {
+          "day_of_month": 3,
+          "az_tickets": 447,
+          "on_tickets": 72732,
+          "az_per_1000_on_tickets": 6.15
+        },
+        "az_peak_month": {
+          "month": "2025-09",
+          "az_tickets": 988,
+          "az_share_of_year_pct": 10.4,
+          "on_tickets": 173994,
+          "on_share_of_year_pct": 8.84,
+          "az_per_1000_on_tickets": 5.68
+        },
+        "by_month": [
+          {
+            "month": "2025-01",
+            "az_tickets": 751,
+            "az_share_of_year_pct": 7.9,
+            "on_tickets": 159714,
+            "on_share_of_year_pct": 8.12,
+            "az_per_1000_on_tickets": 4.7
+          },
+          {
+            "month": "2025-02",
+            "az_tickets": 744,
+            "az_share_of_year_pct": 7.83,
+            "on_tickets": 133661,
+            "on_share_of_year_pct": 6.79,
+            "az_per_1000_on_tickets": 5.57
+          },
+          {
+            "month": "2025-03",
+            "az_tickets": 578,
+            "az_share_of_year_pct": 6.08,
+            "on_tickets": 172977,
+            "on_share_of_year_pct": 8.79,
+            "az_per_1000_on_tickets": 3.34
+          },
+          {
+            "month": "2025-04",
+            "az_tickets": 718,
+            "az_share_of_year_pct": 7.56,
+            "on_tickets": 167856,
+            "on_share_of_year_pct": 8.53,
+            "az_per_1000_on_tickets": 4.28
+          },
+          {
+            "month": "2025-05",
+            "az_tickets": 789,
+            "az_share_of_year_pct": 8.3,
+            "on_tickets": 174690,
+            "on_share_of_year_pct": 8.88,
+            "az_per_1000_on_tickets": 4.52
+          },
+          {
+            "month": "2025-06",
+            "az_tickets": 932,
+            "az_share_of_year_pct": 9.81,
+            "on_tickets": 162098,
+            "on_share_of_year_pct": 8.24,
+            "az_per_1000_on_tickets": 5.75
+          },
+          {
+            "month": "2025-07",
+            "az_tickets": 668,
+            "az_share_of_year_pct": 7.03,
+            "on_tickets": 155660,
+            "on_share_of_year_pct": 7.91,
+            "az_per_1000_on_tickets": 4.29
+          },
+          {
+            "month": "2025-08",
+            "az_tickets": 802,
+            "az_share_of_year_pct": 8.44,
+            "on_tickets": 154883,
+            "on_share_of_year_pct": 7.87,
+            "az_per_1000_on_tickets": 5.18
+          },
+          {
+            "month": "2025-09",
+            "az_tickets": 988,
+            "az_share_of_year_pct": 10.4,
+            "on_tickets": 173994,
+            "on_share_of_year_pct": 8.84,
+            "az_per_1000_on_tickets": 5.68
+          },
+          {
+            "month": "2025-10",
+            "az_tickets": 890,
+            "az_share_of_year_pct": 9.37,
+            "on_tickets": 179733,
+            "on_share_of_year_pct": 9.13,
+            "az_per_1000_on_tickets": 4.95
+          },
+          {
+            "month": "2025-11",
+            "az_tickets": 958,
+            "az_share_of_year_pct": 10.08,
+            "on_tickets": 168912,
+            "on_share_of_year_pct": 8.58,
+            "az_per_1000_on_tickets": 5.67
+          },
+          {
+            "month": "2025-12",
+            "az_tickets": 684,
+            "az_share_of_year_pct": 7.2,
+            "on_tickets": 163878,
+            "on_share_of_year_pct": 8.33,
+            "az_per_1000_on_tickets": 4.17
+          }
+        ],
+        "by_day_of_month": [
+          {
+            "day_of_month": 1,
+            "az_tickets": 295,
+            "on_tickets": 60686,
+            "az_per_1000_on_tickets": 4.86
+          },
+          {
+            "day_of_month": 2,
+            "az_tickets": 391,
+            "on_tickets": 62791,
+            "az_per_1000_on_tickets": 6.23
+          },
+          {
+            "day_of_month": 3,
+            "az_tickets": 447,
+            "on_tickets": 72732,
+            "az_per_1000_on_tickets": 6.15
+          },
+          {
+            "day_of_month": 4,
+            "az_tickets": 395,
+            "on_tickets": 68040,
+            "az_per_1000_on_tickets": 5.81
+          },
+          {
+            "day_of_month": 5,
+            "az_tickets": 348,
+            "on_tickets": 66157,
+            "az_per_1000_on_tickets": 5.26
+          },
+          {
+            "day_of_month": 6,
+            "az_tickets": 294,
+            "on_tickets": 66548,
+            "az_per_1000_on_tickets": 4.42
+          },
+          {
+            "day_of_month": 7,
+            "az_tickets": 350,
+            "on_tickets": 66542,
+            "az_per_1000_on_tickets": 5.26
+          },
+          {
+            "day_of_month": 8,
+            "az_tickets": 318,
+            "on_tickets": 66337,
+            "az_per_1000_on_tickets": 4.79
+          },
+          {
+            "day_of_month": 9,
+            "az_tickets": 302,
+            "on_tickets": 64319,
+            "az_per_1000_on_tickets": 4.7
+          },
+          {
+            "day_of_month": 10,
+            "az_tickets": 393,
+            "on_tickets": 68921,
+            "az_per_1000_on_tickets": 5.7
+          },
+          {
+            "day_of_month": 11,
+            "az_tickets": 346,
+            "on_tickets": 67460,
+            "az_per_1000_on_tickets": 5.13
+          },
+          {
+            "day_of_month": 12,
+            "az_tickets": 291,
+            "on_tickets": 66237,
+            "az_per_1000_on_tickets": 4.39
+          },
+          {
+            "day_of_month": 13,
+            "az_tickets": 247,
+            "on_tickets": 58359,
+            "az_per_1000_on_tickets": 4.23
+          },
+          {
+            "day_of_month": 14,
+            "az_tickets": 286,
+            "on_tickets": 64077,
+            "az_per_1000_on_tickets": 4.46
+          },
+          {
+            "day_of_month": 15,
+            "az_tickets": 302,
+            "on_tickets": 64416,
+            "az_per_1000_on_tickets": 4.69
+          },
+          {
+            "day_of_month": 16,
+            "az_tickets": 264,
+            "on_tickets": 64931,
+            "az_per_1000_on_tickets": 4.07
+          },
+          {
+            "day_of_month": 17,
+            "az_tickets": 298,
+            "on_tickets": 67815,
+            "az_per_1000_on_tickets": 4.39
+          },
+          {
+            "day_of_month": 18,
+            "az_tickets": 278,
+            "on_tickets": 64263,
+            "az_per_1000_on_tickets": 4.33
+          },
+          {
+            "day_of_month": 19,
+            "az_tickets": 278,
+            "on_tickets": 64183,
+            "az_per_1000_on_tickets": 4.33
+          },
+          {
+            "day_of_month": 20,
+            "az_tickets": 296,
+            "on_tickets": 62839,
+            "az_per_1000_on_tickets": 4.71
+          },
+          {
+            "day_of_month": 21,
+            "az_tickets": 325,
+            "on_tickets": 60852,
+            "az_per_1000_on_tickets": 5.34
+          },
+          {
+            "day_of_month": 22,
+            "az_tickets": 262,
+            "on_tickets": 63673,
+            "az_per_1000_on_tickets": 4.11
+          },
+          {
+            "day_of_month": 23,
+            "az_tickets": 250,
+            "on_tickets": 62500,
+            "az_per_1000_on_tickets": 4.0
+          },
+          {
+            "day_of_month": 24,
+            "az_tickets": 295,
+            "on_tickets": 67461,
+            "az_per_1000_on_tickets": 4.37
+          },
+          {
+            "day_of_month": 25,
+            "az_tickets": 261,
+            "on_tickets": 61699,
+            "az_per_1000_on_tickets": 4.23
+          },
+          {
+            "day_of_month": 26,
+            "az_tickets": 264,
+            "on_tickets": 58749,
+            "az_per_1000_on_tickets": 4.49
+          },
+          {
+            "day_of_month": 27,
+            "az_tickets": 359,
+            "on_tickets": 65245,
+            "az_per_1000_on_tickets": 5.5
+          },
+          {
+            "day_of_month": 28,
+            "az_tickets": 291,
+            "on_tickets": 65095,
+            "az_per_1000_on_tickets": 4.47
+          },
+          {
+            "day_of_month": 29,
+            "az_tickets": 289,
+            "on_tickets": 60353,
+            "az_per_1000_on_tickets": 4.79
+          },
+          {
+            "day_of_month": 30,
+            "az_tickets": 306,
+            "on_tickets": 57554,
+            "az_per_1000_on_tickets": 5.32
+          },
+          {
+            "day_of_month": 31,
+            "az_tickets": 181,
+            "on_tickets": 37222,
+            "az_per_1000_on_tickets": 4.86
+          }
+        ]
+      },
+      "top_20_out_of_province_jurisdictions": [
+        {
+          "rank_out_of_province": 1,
+          "plate_code": "QC",
+          "jurisdiction_label": "Quebec (QC code)",
+          "region": "Canada (out-of-province)",
+          "tickets": 30784,
+          "share_of_all_tickets_pct": 1.501,
+          "share_of_out_of_province_pct": 37.04,
+          "total_fines_cad": 2385155.0,
+          "mean_fine_cad": 77.48
+        },
+        {
+          "rank_out_of_province": 2,
+          "plate_code": "AZ",
+          "jurisdiction_label": "Arizona",
+          "region": "United States",
+          "tickets": 9502,
+          "share_of_all_tickets_pct": 0.463,
+          "share_of_out_of_province_pct": 11.43,
+          "total_fines_cad": 668680.0,
+          "mean_fine_cad": 70.37
+        },
+        {
+          "rank_out_of_province": 3,
+          "plate_code": "AB",
+          "jurisdiction_label": "Alberta",
+          "region": "Canada (out-of-province)",
+          "tickets": 5433,
+          "share_of_all_tickets_pct": 0.265,
+          "share_of_out_of_province_pct": 6.54,
+          "total_fines_cad": 399415.0,
+          "mean_fine_cad": 73.52
+        },
+        {
+          "rank_out_of_province": 4,
+          "plate_code": "NY",
+          "jurisdiction_label": "New York",
+          "region": "United States",
+          "tickets": 5391,
+          "share_of_all_tickets_pct": 0.263,
+          "share_of_out_of_province_pct": 6.49,
+          "total_fines_cad": 436865.0,
+          "mean_fine_cad": 81.04
+        },
+        {
+          "rank_out_of_province": 5,
+          "plate_code": "BC",
+          "jurisdiction_label": "British Columbia",
+          "region": "Canada (out-of-province)",
+          "tickets": 4185,
+          "share_of_all_tickets_pct": 0.204,
+          "share_of_out_of_province_pct": 5.04,
+          "total_fines_cad": 287680.0,
+          "mean_fine_cad": 68.74
+        },
+        {
+          "rank_out_of_province": 6,
+          "plate_code": "NS",
+          "jurisdiction_label": "Nova Scotia",
+          "region": "Canada (out-of-province)",
+          "tickets": 3087,
+          "share_of_all_tickets_pct": 0.15,
+          "share_of_out_of_province_pct": 3.71,
+          "total_fines_cad": 227695.0,
+          "mean_fine_cad": 73.76
+        },
+        {
+          "rank_out_of_province": 7,
+          "plate_code": "PQ",
+          "jurisdiction_label": "Quebec (legacy PQ code)",
+          "region": "Canada (out-of-province)",
+          "tickets": 2179,
+          "share_of_all_tickets_pct": 0.106,
+          "share_of_out_of_province_pct": 2.62,
+          "total_fines_cad": 176745.0,
+          "mean_fine_cad": 81.11
+        },
+        {
+          "rank_out_of_province": 8,
+          "plate_code": "MI",
+          "jurisdiction_label": "Michigan",
+          "region": "United States",
+          "tickets": 2178,
+          "share_of_all_tickets_pct": 0.106,
+          "share_of_out_of_province_pct": 2.62,
+          "total_fines_cad": 175650.0,
+          "mean_fine_cad": 80.65
+        },
+        {
+          "rank_out_of_province": 9,
+          "plate_code": "MB",
+          "jurisdiction_label": "Manitoba",
+          "region": "Canada (out-of-province)",
+          "tickets": 2105,
+          "share_of_all_tickets_pct": 0.103,
+          "share_of_out_of_province_pct": 2.53,
+          "total_fines_cad": 158890.0,
+          "mean_fine_cad": 75.48
+        },
+        {
+          "rank_out_of_province": 10,
+          "plate_code": "NB",
+          "jurisdiction_label": "New Brunswick",
+          "region": "Canada (out-of-province)",
+          "tickets": 1655,
+          "share_of_all_tickets_pct": 0.081,
+          "share_of_out_of_province_pct": 1.99,
+          "total_fines_cad": 120215.0,
+          "mean_fine_cad": 72.64
+        },
+        {
+          "rank_out_of_province": 11,
+          "plate_code": "OH",
+          "jurisdiction_label": "Ohio",
+          "region": "United States",
+          "tickets": 1452,
+          "share_of_all_tickets_pct": 0.071,
+          "share_of_out_of_province_pct": 1.75,
+          "total_fines_cad": 111335.0,
+          "mean_fine_cad": 76.68
+        },
+        {
+          "rank_out_of_province": 12,
+          "plate_code": "FL",
+          "jurisdiction_label": "Florida",
+          "region": "United States",
+          "tickets": 1418,
+          "share_of_all_tickets_pct": 0.069,
+          "share_of_out_of_province_pct": 1.71,
+          "total_fines_cad": 108690.0,
+          "mean_fine_cad": 76.65
+        },
+        {
+          "rank_out_of_province": 13,
+          "plate_code": "NJ",
+          "jurisdiction_label": "New Jersey",
+          "region": "United States",
+          "tickets": 1284,
+          "share_of_all_tickets_pct": 0.063,
+          "share_of_out_of_province_pct": 1.54,
+          "total_fines_cad": 106755.0,
+          "mean_fine_cad": 83.14
+        },
+        {
+          "rank_out_of_province": 14,
+          "plate_code": "PA",
+          "jurisdiction_label": "Pennsylvania",
+          "region": "United States",
+          "tickets": 1202,
+          "share_of_all_tickets_pct": 0.059,
+          "share_of_out_of_province_pct": 1.45,
+          "total_fines_cad": 96190.0,
+          "mean_fine_cad": 80.02
+        },
+        {
+          "rank_out_of_province": 15,
+          "plate_code": "IL",
+          "jurisdiction_label": "Illinois",
+          "region": "United States",
+          "tickets": 995,
+          "share_of_all_tickets_pct": 0.049,
+          "share_of_out_of_province_pct": 1.2,
+          "total_fines_cad": 78975.0,
+          "mean_fine_cad": 79.37
+        },
+        {
+          "rank_out_of_province": 16,
+          "plate_code": "SK",
+          "jurisdiction_label": "Saskatchewan",
+          "region": "Canada (out-of-province)",
+          "tickets": 926,
+          "share_of_all_tickets_pct": 0.045,
+          "share_of_out_of_province_pct": 1.11,
+          "total_fines_cad": 70990.0,
+          "mean_fine_cad": 76.66
+        },
+        {
+          "rank_out_of_province": 17,
+          "plate_code": "CA",
+          "jurisdiction_label": "California",
+          "region": "United States",
+          "tickets": 871,
+          "share_of_all_tickets_pct": 0.042,
+          "share_of_out_of_province_pct": 1.05,
+          "total_fines_cad": 64380.0,
+          "mean_fine_cad": 73.92
+        },
+        {
+          "rank_out_of_province": 18,
+          "plate_code": "MA",
+          "jurisdiction_label": "Massachusetts",
+          "region": "United States",
+          "tickets": 794,
+          "share_of_all_tickets_pct": 0.039,
+          "share_of_out_of_province_pct": 0.96,
+          "total_fines_cad": 62275.0,
+          "mean_fine_cad": 78.43
+        },
+        {
+          "rank_out_of_province": 19,
+          "plate_code": "VA",
+          "jurisdiction_label": "Virginia",
+          "region": "United States",
+          "tickets": 684,
+          "share_of_all_tickets_pct": 0.033,
+          "share_of_out_of_province_pct": 0.82,
+          "total_fines_cad": 54190.0,
+          "mean_fine_cad": 79.23
+        },
+        {
+          "rank_out_of_province": 20,
+          "plate_code": "MD",
+          "jurisdiction_label": "Maryland",
+          "region": "United States",
+          "tickets": 672,
+          "share_of_all_tickets_pct": 0.033,
+          "share_of_out_of_province_pct": 0.81,
+          "total_fines_cad": 51415.0,
+          "mean_fine_cad": 76.51
+        }
+      ],
+      "top_15_us_states": [
+        {
+          "rank_us": 1,
+          "state_code": "AZ",
+          "state_name": "Arizona",
+          "tickets": 9502,
+          "share_of_us_tickets_pct": 30.08,
+          "total_fines_cad": 668680.0,
+          "mean_fine_cad": 70.37
+        },
+        {
+          "rank_us": 2,
+          "state_code": "NY",
+          "state_name": "New York",
+          "tickets": 5391,
+          "share_of_us_tickets_pct": 17.07,
+          "total_fines_cad": 436865.0,
+          "mean_fine_cad": 81.04
+        },
+        {
+          "rank_us": 3,
+          "state_code": "MI",
+          "state_name": "Michigan",
+          "tickets": 2178,
+          "share_of_us_tickets_pct": 6.9,
+          "total_fines_cad": 175650.0,
+          "mean_fine_cad": 80.65
+        },
+        {
+          "rank_us": 4,
+          "state_code": "OH",
+          "state_name": "Ohio",
+          "tickets": 1452,
+          "share_of_us_tickets_pct": 4.6,
+          "total_fines_cad": 111335.0,
+          "mean_fine_cad": 76.68
+        },
+        {
+          "rank_us": 5,
+          "state_code": "FL",
+          "state_name": "Florida",
+          "tickets": 1418,
+          "share_of_us_tickets_pct": 4.49,
+          "total_fines_cad": 108690.0,
+          "mean_fine_cad": 76.65
+        },
+        {
+          "rank_us": 6,
+          "state_code": "NJ",
+          "state_name": "New Jersey",
+          "tickets": 1284,
+          "share_of_us_tickets_pct": 4.06,
+          "total_fines_cad": 106755.0,
+          "mean_fine_cad": 83.14
+        },
+        {
+          "rank_us": 7,
+          "state_code": "PA",
+          "state_name": "Pennsylvania",
+          "tickets": 1202,
+          "share_of_us_tickets_pct": 3.81,
+          "total_fines_cad": 96190.0,
+          "mean_fine_cad": 80.02
+        },
+        {
+          "rank_us": 8,
+          "state_code": "IL",
+          "state_name": "Illinois",
+          "tickets": 995,
+          "share_of_us_tickets_pct": 3.15,
+          "total_fines_cad": 78975.0,
+          "mean_fine_cad": 79.37
+        },
+        {
+          "rank_us": 9,
+          "state_code": "CA",
+          "state_name": "California",
+          "tickets": 871,
+          "share_of_us_tickets_pct": 2.76,
+          "total_fines_cad": 64380.0,
+          "mean_fine_cad": 73.92
+        },
+        {
+          "rank_us": 10,
+          "state_code": "MA",
+          "state_name": "Massachusetts",
+          "tickets": 794,
+          "share_of_us_tickets_pct": 2.51,
+          "total_fines_cad": 62275.0,
+          "mean_fine_cad": 78.43
+        },
+        {
+          "rank_us": 11,
+          "state_code": "VA",
+          "state_name": "Virginia",
+          "tickets": 684,
+          "share_of_us_tickets_pct": 2.17,
+          "total_fines_cad": 54190.0,
+          "mean_fine_cad": 79.23
+        },
+        {
+          "rank_us": 12,
+          "state_code": "MD",
+          "state_name": "Maryland",
+          "tickets": 672,
+          "share_of_us_tickets_pct": 2.13,
+          "total_fines_cad": 51415.0,
+          "mean_fine_cad": 76.51
+        },
+        {
+          "rank_us": 13,
+          "state_code": "TX",
+          "state_name": "Texas",
+          "tickets": 624,
+          "share_of_us_tickets_pct": 1.98,
+          "total_fines_cad": 49910.0,
+          "mean_fine_cad": 79.98
+        },
+        {
+          "rank_us": 14,
+          "state_code": "NC",
+          "state_name": "North Carolina",
+          "tickets": 431,
+          "share_of_us_tickets_pct": 1.36,
+          "total_fines_cad": 34735.0,
+          "mean_fine_cad": 80.59
+        },
+        {
+          "rank_us": 15,
+          "state_code": "GA",
+          "state_name": "Georgia",
+          "tickets": 417,
+          "share_of_us_tickets_pct": 1.32,
+          "total_fines_cad": 32815.0,
+          "mean_fine_cad": 78.69
+        }
+      ],
+      "arizona_top_12_infractions": [
+        {
+          "rank": 1,
+          "infraction_description": "PARK MACHINE-REQD FEE NOT PAID",
+          "az_tickets": 3111,
+          "az_share_pct": 32.74,
+          "on_share_pct": 13.03,
+          "az_vs_on_share_lift": 2.51,
+          "az_total_fines_cad": 155550.0,
+          "az_mean_fine_cad": 50.0
+        },
+        {
+          "rank": 2,
+          "infraction_description": "PARK - LONGER THAN 3 HOURS",
+          "az_tickets": 1264,
+          "az_share_pct": 13.3,
+          "on_share_pct": 6.82,
+          "az_vs_on_share_lift": 1.95,
+          "az_total_fines_cad": 50560.0,
+          "az_mean_fine_cad": 40.0
+        },
+        {
+          "rank": 3,
+          "infraction_description": "PARK-SIGNED HWY-PROHIBIT DY/TM",
+          "az_tickets": 1098,
+          "az_share_pct": 11.56,
+          "on_share_pct": 14.03,
+          "az_vs_on_share_lift": 0.82,
+          "az_total_fines_cad": 71370.0,
+          "az_mean_fine_cad": 65.0
+        },
+        {
+          "rank": 4,
+          "infraction_description": "PARK PROHIBITED TIME NO PERMIT",
+          "az_tickets": 1080,
+          "az_share_pct": 11.37,
+          "on_share_pct": 13.14,
+          "az_vs_on_share_lift": 0.87,
+          "az_total_fines_cad": 48600.0,
+          "az_mean_fine_cad": 45.0
+        },
+        {
+          "rank": 5,
+          "infraction_description": "PARK ON PRIVATE PROPERTY",
+          "az_tickets": 559,
+          "az_share_pct": 5.88,
+          "on_share_pct": 18.96,
+          "az_vs_on_share_lift": 0.31,
+          "az_total_fines_cad": 41925.0,
+          "az_mean_fine_cad": 75.0
+        },
+        {
+          "rank": 6,
+          "infraction_description": "STOP-SIGNED HWY-PROHIBIT TM/DY",
+          "az_tickets": 461,
+          "az_share_pct": 4.85,
+          "on_share_pct": 7.09,
+          "az_vs_on_share_lift": 0.68,
+          "az_total_fines_cad": 55320.0,
+          "az_mean_fine_cad": 120.0
+        },
+        {
+          "rank": 7,
+          "infraction_description": "STOP-SIGNED HIGHWAY-RUSH HOUR",
+          "az_tickets": 280,
+          "az_share_pct": 2.95,
+          "on_share_pct": 3.7,
+          "az_vs_on_share_lift": 0.8,
+          "az_total_fines_cad": 63430.0,
+          "az_mean_fine_cad": 226.54
+        },
+        {
+          "rank": 8,
+          "infraction_description": "PARK-SIGNED HWY-EXC PERMT TIME",
+          "az_tickets": 217,
+          "az_share_pct": 2.28,
+          "on_share_pct": 1.96,
+          "az_vs_on_share_lift": 1.16,
+          "az_total_fines_cad": 10850.0,
+          "az_mean_fine_cad": 50.0
+        },
+        {
+          "rank": 9,
+          "infraction_description": "PARK-WITHIN 3M OF FIRE HYDRANT",
+          "az_tickets": 196,
+          "az_share_pct": 2.06,
+          "on_share_pct": 1.39,
+          "az_vs_on_share_lift": 1.48,
+          "az_total_fines_cad": 24500.0,
+          "az_mean_fine_cad": 125.0
+        },
+        {
+          "rank": 10,
+          "infraction_description": "STAND VEH.-PROHIBIT TIME/DAY",
+          "az_tickets": 179,
+          "az_share_pct": 1.88,
+          "on_share_pct": 2.99,
+          "az_vs_on_share_lift": 0.63,
+          "az_total_fines_cad": 21480.0,
+          "az_mean_fine_cad": 120.0
+        },
+        {
+          "rank": 11,
+          "infraction_description": "PARKING MACH-NOT USED/NO FEE",
+          "az_tickets": 139,
+          "az_share_pct": 1.46,
+          "on_share_pct": 3.16,
+          "az_vs_on_share_lift": 0.46,
+          "az_total_fines_cad": 10425.0,
+          "az_mean_fine_cad": 75.0
+        },
+        {
+          "rank": 12,
+          "infraction_description": "STOP-(ON/OVER) (SIDEWK/FTPATH)",
+          "az_tickets": 135,
+          "az_share_pct": 1.42,
+          "on_share_pct": 0.62,
+          "az_vs_on_share_lift": 2.29,
+          "az_total_fines_cad": 27000.0,
+          "az_mean_fine_cad": 200.0
+        }
+      ],
+      "citywide_top_10_infractions": [
+        {
+          "rank": 1,
+          "infraction_description": "PARK ON PRIVATE PROPERTY",
+          "tickets": 387885,
+          "share_pct": 18.91,
+          "total_fines_cad": 29091375.0
+        },
+        {
+          "rank": 2,
+          "infraction_description": "PARK-SIGNED HWY-PROHIBIT DY/TM",
+          "tickets": 286961,
+          "share_pct": 13.99,
+          "total_fines_cad": 18652465.0
+        },
+        {
+          "rank": 3,
+          "infraction_description": "PARK PROHIBITED TIME NO PERMIT",
+          "tickets": 273337,
+          "share_pct": 13.33,
+          "total_fines_cad": 12300165.0
+        },
+        {
+          "rank": 4,
+          "infraction_description": "PARK MACHINE-REQD FEE NOT PAID",
+          "tickets": 270929,
+          "share_pct": 13.21,
+          "total_fines_cad": 13546450.0
+        },
+        {
+          "rank": 5,
+          "infraction_description": "STOP-SIGNED HWY-PROHIBIT TM/DY",
+          "tickets": 144101,
+          "share_pct": 7.03,
+          "total_fines_cad": 17292120.0
+        },
+        {
+          "rank": 6,
+          "infraction_description": "PARK - LONGER THAN 3 HOURS",
+          "tickets": 139059,
+          "share_pct": 6.78,
+          "total_fines_cad": 5562360.0
+        },
+        {
+          "rank": 7,
+          "infraction_description": "STOP-SIGNED HIGHWAY-RUSH HOUR",
+          "tickets": 75710,
+          "share_pct": 3.69,
+          "total_fines_cad": 16999710.0
+        },
+        {
+          "rank": 8,
+          "infraction_description": "PARKING MACH-NOT USED/NO FEE",
+          "tickets": 63705,
+          "share_pct": 3.11,
+          "total_fines_cad": 4777875.0
+        },
+        {
+          "rank": 9,
+          "infraction_description": "STAND VEH.-PROHIBIT TIME/DAY",
+          "tickets": 61154,
+          "share_pct": 2.98,
+          "total_fines_cad": 7338480.0
+        },
+        {
+          "rank": 10,
+          "infraction_description": "PARK ON MUNICIPAL PROPERTY",
+          "tickets": 47798,
+          "share_pct": 2.33,
+          "total_fines_cad": 3584850.0
+        }
+      ]
+    },
+    "2024": {
+      "year": 2024,
+      "total_tickets": 2147159,
+      "total_set_fines_cad": 145978460.0,
+      "mean_fine_cad": 67.99,
+      "tickets_per_day": 5882.6,
+      "fines_per_day_cad": 399940.99,
+      "date_window": {
+        "min": "2024-01-01",
+        "max": "2024-12-31",
+        "unparseable_dates": 0
+      },
+      "plate_summary": {
+        "ontario_tickets": 2061718,
+        "ontario_share_pct": 96.02,
+        "out_of_province_tickets": 85441,
+        "out_of_province_share_pct": 3.98,
+        "out_of_province_fines_cad": 5540875.0,
+        "blank_province_tickets": 0,
+        "us_plate_tickets": 33193,
+        "us_plate_share_of_out_of_province_pct": 38.85,
+        "us_plate_fines_cad": 2162380.0,
+        "quebec_qc_tickets": 29716,
+        "quebec_legacy_pq_tickets": 1890,
+        "quebec_combined_tickets": 31606,
+        "arizona_tickets": 9027,
+        "arizona_share_of_all_pct": 0.42,
+        "arizona_share_of_out_of_province_pct": 10.57,
+        "arizona_share_of_us_pct": 27.2,
+        "arizona_total_fines_cad": 507000.0,
+        "arizona_mean_fine_cad": 56.16,
+        "ontario_mean_fine_cad": 68.12,
+        "arizona_vs_new_york_ratio": 1.48,
+        "arizona_vs_michigan_ratio": 3.86,
+        "new_york_tickets": 6087,
+        "michigan_tickets": 2341
+      },
+      "turn_of_month_seasonality": {
+        "turn_of_month_days_definition": "Days 1, 2, 28, 29, 30, 31 of each month",
+        "az_turn_of_month_tickets": 1658,
+        "az_turn_of_month_share_pct": 18.37,
+        "on_turn_of_month_tickets": 365935,
+        "on_turn_of_month_share_pct": 17.75,
+        "az_vs_on_turn_of_month_pp_diff": 0.62,
+        "az_peak_day_of_month": {
+          "day_of_month": 5,
+          "az_tickets": 388,
+          "on_tickets": 68811,
+          "az_per_1000_on_tickets": 5.64
+        },
+        "az_peak_month": {
+          "month": "2024-06",
+          "az_tickets": 1199,
+          "az_share_of_year_pct": 13.28,
+          "on_tickets": 182323,
+          "on_share_of_year_pct": 8.84,
+          "az_per_1000_on_tickets": 6.58
+        },
+        "by_month": [
+          {
+            "month": "2024-01",
+            "az_tickets": 757,
+            "az_share_of_year_pct": 8.39,
+            "on_tickets": 179936,
+            "on_share_of_year_pct": 8.73,
+            "az_per_1000_on_tickets": 4.21
+          },
+          {
+            "month": "2024-02",
+            "az_tickets": 553,
+            "az_share_of_year_pct": 6.13,
+            "on_tickets": 185266,
+            "on_share_of_year_pct": 8.99,
+            "az_per_1000_on_tickets": 2.98
+          },
+          {
+            "month": "2024-03",
+            "az_tickets": 584,
+            "az_share_of_year_pct": 6.47,
+            "on_tickets": 188939,
+            "on_share_of_year_pct": 9.16,
+            "az_per_1000_on_tickets": 3.09
+          },
+          {
+            "month": "2024-04",
+            "az_tickets": 961,
+            "az_share_of_year_pct": 10.65,
+            "on_tickets": 190516,
+            "on_share_of_year_pct": 9.24,
+            "az_per_1000_on_tickets": 5.04
+          },
+          {
+            "month": "2024-05",
+            "az_tickets": 1147,
+            "az_share_of_year_pct": 12.71,
+            "on_tickets": 191862,
+            "on_share_of_year_pct": 9.31,
+            "az_per_1000_on_tickets": 5.98
+          },
+          {
+            "month": "2024-06",
+            "az_tickets": 1199,
+            "az_share_of_year_pct": 13.28,
+            "on_tickets": 182323,
+            "on_share_of_year_pct": 8.84,
+            "az_per_1000_on_tickets": 6.58
+          },
+          {
+            "month": "2024-07",
+            "az_tickets": 1057,
+            "az_share_of_year_pct": 11.71,
+            "on_tickets": 172731,
+            "on_share_of_year_pct": 8.38,
+            "az_per_1000_on_tickets": 6.12
+          },
+          {
+            "month": "2024-08",
+            "az_tickets": 956,
+            "az_share_of_year_pct": 10.59,
+            "on_tickets": 159204,
+            "on_share_of_year_pct": 7.72,
+            "az_per_1000_on_tickets": 6.0
+          },
+          {
+            "month": "2024-09",
+            "az_tickets": 493,
+            "az_share_of_year_pct": 5.46,
+            "on_tickets": 155733,
+            "on_share_of_year_pct": 7.55,
+            "az_per_1000_on_tickets": 3.17
+          },
+          {
+            "month": "2024-10",
+            "az_tickets": 455,
+            "az_share_of_year_pct": 5.04,
+            "on_tickets": 163552,
+            "on_share_of_year_pct": 7.93,
+            "az_per_1000_on_tickets": 2.78
+          },
+          {
+            "month": "2024-11",
+            "az_tickets": 438,
+            "az_share_of_year_pct": 4.85,
+            "on_tickets": 154008,
+            "on_share_of_year_pct": 7.47,
+            "az_per_1000_on_tickets": 2.84
+          },
+          {
+            "month": "2024-12",
+            "az_tickets": 427,
+            "az_share_of_year_pct": 4.73,
+            "on_tickets": 137648,
+            "on_share_of_year_pct": 6.68,
+            "az_per_1000_on_tickets": 3.1
+          }
+        ],
+        "by_day_of_month": [
+          {
+            "day_of_month": 1,
+            "az_tickets": 315,
+            "on_tickets": 63887,
+            "az_per_1000_on_tickets": 4.93
+          },
+          {
+            "day_of_month": 2,
+            "az_tickets": 387,
+            "on_tickets": 69603,
+            "az_per_1000_on_tickets": 5.56
+          },
+          {
+            "day_of_month": 3,
+            "az_tickets": 359,
+            "on_tickets": 68792,
+            "az_per_1000_on_tickets": 5.22
+          },
+          {
+            "day_of_month": 4,
+            "az_tickets": 318,
+            "on_tickets": 69226,
+            "az_per_1000_on_tickets": 4.59
+          },
+          {
+            "day_of_month": 5,
+            "az_tickets": 388,
+            "on_tickets": 68811,
+            "az_per_1000_on_tickets": 5.64
+          },
+          {
+            "day_of_month": 6,
+            "az_tickets": 351,
+            "on_tickets": 70487,
+            "az_per_1000_on_tickets": 4.98
+          },
+          {
+            "day_of_month": 7,
+            "az_tickets": 349,
+            "on_tickets": 65905,
+            "az_per_1000_on_tickets": 5.3
+          },
+          {
+            "day_of_month": 8,
+            "az_tickets": 348,
+            "on_tickets": 70541,
+            "az_per_1000_on_tickets": 4.93
+          },
+          {
+            "day_of_month": 9,
+            "az_tickets": 328,
+            "on_tickets": 69463,
+            "az_per_1000_on_tickets": 4.72
+          },
+          {
+            "day_of_month": 10,
+            "az_tickets": 306,
+            "on_tickets": 69463,
+            "az_per_1000_on_tickets": 4.41
+          },
+          {
+            "day_of_month": 11,
+            "az_tickets": 257,
+            "on_tickets": 68572,
+            "az_per_1000_on_tickets": 3.75
+          },
+          {
+            "day_of_month": 12,
+            "az_tickets": 309,
+            "on_tickets": 72378,
+            "az_per_1000_on_tickets": 4.27
+          },
+          {
+            "day_of_month": 13,
+            "az_tickets": 281,
+            "on_tickets": 68689,
+            "az_per_1000_on_tickets": 4.09
+          },
+          {
+            "day_of_month": 14,
+            "az_tickets": 264,
+            "on_tickets": 62777,
+            "az_per_1000_on_tickets": 4.21
+          },
+          {
+            "day_of_month": 15,
+            "az_tickets": 269,
+            "on_tickets": 67619,
+            "az_per_1000_on_tickets": 3.98
+          },
+          {
+            "day_of_month": 16,
+            "az_tickets": 342,
+            "on_tickets": 70816,
+            "az_per_1000_on_tickets": 4.83
+          },
+          {
+            "day_of_month": 17,
+            "az_tickets": 250,
+            "on_tickets": 64882,
+            "az_per_1000_on_tickets": 3.85
+          },
+          {
+            "day_of_month": 18,
+            "az_tickets": 280,
+            "on_tickets": 68359,
+            "az_per_1000_on_tickets": 4.1
+          },
+          {
+            "day_of_month": 19,
+            "az_tickets": 282,
+            "on_tickets": 68834,
+            "az_per_1000_on_tickets": 4.1
+          },
+          {
+            "day_of_month": 20,
+            "az_tickets": 219,
+            "on_tickets": 64970,
+            "az_per_1000_on_tickets": 3.37
+          },
+          {
+            "day_of_month": 21,
+            "az_tickets": 265,
+            "on_tickets": 64737,
+            "az_per_1000_on_tickets": 4.09
+          },
+          {
+            "day_of_month": 22,
+            "az_tickets": 291,
+            "on_tickets": 67463,
+            "az_per_1000_on_tickets": 4.31
+          },
+          {
+            "day_of_month": 23,
+            "az_tickets": 258,
+            "on_tickets": 66969,
+            "az_per_1000_on_tickets": 3.85
+          },
+          {
+            "day_of_month": 24,
+            "az_tickets": 287,
+            "on_tickets": 63295,
+            "az_per_1000_on_tickets": 4.53
+          },
+          {
+            "day_of_month": 25,
+            "az_tickets": 273,
+            "on_tickets": 65473,
+            "az_per_1000_on_tickets": 4.17
+          },
+          {
+            "day_of_month": 26,
+            "az_tickets": 242,
+            "on_tickets": 68060,
+            "az_per_1000_on_tickets": 3.56
+          },
+          {
+            "day_of_month": 27,
+            "az_tickets": 253,
+            "on_tickets": 69202,
+            "az_per_1000_on_tickets": 3.66
+          },
+          {
+            "day_of_month": 28,
+            "az_tickets": 236,
+            "on_tickets": 65681,
+            "az_per_1000_on_tickets": 3.59
+          },
+          {
+            "day_of_month": 29,
+            "az_tickets": 281,
+            "on_tickets": 65641,
+            "az_per_1000_on_tickets": 4.28
+          },
+          {
+            "day_of_month": 30,
+            "az_tickets": 254,
+            "on_tickets": 63298,
+            "az_per_1000_on_tickets": 4.01
+          },
+          {
+            "day_of_month": 31,
+            "az_tickets": 185,
+            "on_tickets": 37825,
+            "az_per_1000_on_tickets": 4.89
+          }
+        ]
+      },
+      "top_20_out_of_province_jurisdictions": [
+        {
+          "rank_out_of_province": 1,
+          "plate_code": "QC",
+          "jurisdiction_label": "Quebec (QC code)",
+          "region": "Canada (out-of-province)",
+          "tickets": 29716,
+          "share_of_all_tickets_pct": 1.384,
+          "share_of_out_of_province_pct": 34.78,
+          "total_fines_cad": 1933910.0,
+          "mean_fine_cad": 65.08
+        },
+        {
+          "rank_out_of_province": 2,
+          "plate_code": "AZ",
+          "jurisdiction_label": "Arizona",
+          "region": "United States",
+          "tickets": 9027,
+          "share_of_all_tickets_pct": 0.42,
+          "share_of_out_of_province_pct": 10.57,
+          "total_fines_cad": 507000.0,
+          "mean_fine_cad": 56.16
+        },
+        {
+          "rank_out_of_province": 3,
+          "plate_code": "AB",
+          "jurisdiction_label": "Alberta",
+          "region": "Canada (out-of-province)",
+          "tickets": 6647,
+          "share_of_all_tickets_pct": 0.31,
+          "share_of_out_of_province_pct": 7.78,
+          "total_fines_cad": 422810.0,
+          "mean_fine_cad": 63.61
+        },
+        {
+          "rank_out_of_province": 4,
+          "plate_code": "NY",
+          "jurisdiction_label": "New York",
+          "region": "United States",
+          "tickets": 6087,
+          "share_of_all_tickets_pct": 0.283,
+          "share_of_out_of_province_pct": 7.12,
+          "total_fines_cad": 423410.0,
+          "mean_fine_cad": 69.56
+        },
+        {
+          "rank_out_of_province": 5,
+          "plate_code": "BC",
+          "jurisdiction_label": "British Columbia",
+          "region": "Canada (out-of-province)",
+          "tickets": 3887,
+          "share_of_all_tickets_pct": 0.181,
+          "share_of_out_of_province_pct": 4.55,
+          "total_fines_cad": 237130.0,
+          "mean_fine_cad": 61.01
+        },
+        {
+          "rank_out_of_province": 6,
+          "plate_code": "NS",
+          "jurisdiction_label": "Nova Scotia",
+          "region": "Canada (out-of-province)",
+          "tickets": 3491,
+          "share_of_all_tickets_pct": 0.163,
+          "share_of_out_of_province_pct": 4.09,
+          "total_fines_cad": 217980.0,
+          "mean_fine_cad": 62.44
+        },
+        {
+          "rank_out_of_province": 7,
+          "plate_code": "MI",
+          "jurisdiction_label": "Michigan",
+          "region": "United States",
+          "tickets": 2341,
+          "share_of_all_tickets_pct": 0.109,
+          "share_of_out_of_province_pct": 2.74,
+          "total_fines_cad": 167675.0,
+          "mean_fine_cad": 71.63
+        },
+        {
+          "rank_out_of_province": 8,
+          "plate_code": "MB",
+          "jurisdiction_label": "Manitoba",
+          "region": "Canada (out-of-province)",
+          "tickets": 2251,
+          "share_of_all_tickets_pct": 0.105,
+          "share_of_out_of_province_pct": 2.63,
+          "total_fines_cad": 156420.0,
+          "mean_fine_cad": 69.49
+        },
+        {
+          "rank_out_of_province": 9,
+          "plate_code": "PQ",
+          "jurisdiction_label": "Quebec (legacy PQ code)",
+          "region": "Canada (out-of-province)",
+          "tickets": 1890,
+          "share_of_all_tickets_pct": 0.088,
+          "share_of_out_of_province_pct": 2.21,
+          "total_fines_cad": 152840.0,
+          "mean_fine_cad": 80.87
+        },
+        {
+          "rank_out_of_province": 10,
+          "plate_code": "NB",
+          "jurisdiction_label": "New Brunswick",
+          "region": "Canada (out-of-province)",
+          "tickets": 1636,
+          "share_of_all_tickets_pct": 0.076,
+          "share_of_out_of_province_pct": 1.91,
+          "total_fines_cad": 94880.0,
+          "mean_fine_cad": 58.0
+        },
+        {
+          "rank_out_of_province": 11,
+          "plate_code": "OH",
+          "jurisdiction_label": "Ohio",
+          "region": "United States",
+          "tickets": 1586,
+          "share_of_all_tickets_pct": 0.074,
+          "share_of_out_of_province_pct": 1.86,
+          "total_fines_cad": 104460.0,
+          "mean_fine_cad": 65.86
+        },
+        {
+          "rank_out_of_province": 12,
+          "plate_code": "PA",
+          "jurisdiction_label": "Pennsylvania",
+          "region": "United States",
+          "tickets": 1582,
+          "share_of_all_tickets_pct": 0.074,
+          "share_of_out_of_province_pct": 1.85,
+          "total_fines_cad": 106415.0,
+          "mean_fine_cad": 67.27
+        },
+        {
+          "rank_out_of_province": 13,
+          "plate_code": "FL",
+          "jurisdiction_label": "Florida",
+          "region": "United States",
+          "tickets": 1577,
+          "share_of_all_tickets_pct": 0.073,
+          "share_of_out_of_province_pct": 1.85,
+          "total_fines_cad": 109660.0,
+          "mean_fine_cad": 69.54
+        },
+        {
+          "rank_out_of_province": 14,
+          "plate_code": "SK",
+          "jurisdiction_label": "Saskatchewan",
+          "region": "Canada (out-of-province)",
+          "tickets": 1390,
+          "share_of_all_tickets_pct": 0.065,
+          "share_of_out_of_province_pct": 1.63,
+          "total_fines_cad": 84595.0,
+          "mean_fine_cad": 60.86
+        },
+        {
+          "rank_out_of_province": 15,
+          "plate_code": "NJ",
+          "jurisdiction_label": "New Jersey",
+          "region": "United States",
+          "tickets": 1308,
+          "share_of_all_tickets_pct": 0.061,
+          "share_of_out_of_province_pct": 1.53,
+          "total_fines_cad": 90280.0,
+          "mean_fine_cad": 69.02
+        },
+        {
+          "rank_out_of_province": 16,
+          "plate_code": "MA",
+          "jurisdiction_label": "Massachusetts",
+          "region": "United States",
+          "tickets": 1002,
+          "share_of_all_tickets_pct": 0.047,
+          "share_of_out_of_province_pct": 1.17,
+          "total_fines_cad": 63395.0,
+          "mean_fine_cad": 63.27
+        },
+        {
+          "rank_out_of_province": 17,
+          "plate_code": "IL",
+          "jurisdiction_label": "Illinois",
+          "region": "United States",
+          "tickets": 953,
+          "share_of_all_tickets_pct": 0.044,
+          "share_of_out_of_province_pct": 1.12,
+          "total_fines_cad": 67400.0,
+          "mean_fine_cad": 70.72
+        },
+        {
+          "rank_out_of_province": 18,
+          "plate_code": "CA",
+          "jurisdiction_label": "California",
+          "region": "United States",
+          "tickets": 796,
+          "share_of_all_tickets_pct": 0.037,
+          "share_of_out_of_province_pct": 0.93,
+          "total_fines_cad": 49385.0,
+          "mean_fine_cad": 62.04
+        },
+        {
+          "rank_out_of_province": 19,
+          "plate_code": "VA",
+          "jurisdiction_label": "Virginia",
+          "region": "United States",
+          "tickets": 780,
+          "share_of_all_tickets_pct": 0.036,
+          "share_of_out_of_province_pct": 0.91,
+          "total_fines_cad": 56245.0,
+          "mean_fine_cad": 72.11
+        },
+        {
+          "rank_out_of_province": 20,
+          "plate_code": "MD",
+          "jurisdiction_label": "Maryland",
+          "region": "United States",
+          "tickets": 717,
+          "share_of_all_tickets_pct": 0.033,
+          "share_of_out_of_province_pct": 0.84,
+          "total_fines_cad": 48500.0,
+          "mean_fine_cad": 67.64
+        }
+      ],
+      "top_15_us_states": [
+        {
+          "rank_us": 1,
+          "state_code": "AZ",
+          "state_name": "Arizona",
+          "tickets": 9027,
+          "share_of_us_tickets_pct": 27.2,
+          "total_fines_cad": 507000.0,
+          "mean_fine_cad": 56.16
+        },
+        {
+          "rank_us": 2,
+          "state_code": "NY",
+          "state_name": "New York",
+          "tickets": 6087,
+          "share_of_us_tickets_pct": 18.34,
+          "total_fines_cad": 423410.0,
+          "mean_fine_cad": 69.56
+        },
+        {
+          "rank_us": 3,
+          "state_code": "MI",
+          "state_name": "Michigan",
+          "tickets": 2341,
+          "share_of_us_tickets_pct": 7.05,
+          "total_fines_cad": 167675.0,
+          "mean_fine_cad": 71.63
+        },
+        {
+          "rank_us": 4,
+          "state_code": "OH",
+          "state_name": "Ohio",
+          "tickets": 1586,
+          "share_of_us_tickets_pct": 4.78,
+          "total_fines_cad": 104460.0,
+          "mean_fine_cad": 65.86
+        },
+        {
+          "rank_us": 5,
+          "state_code": "PA",
+          "state_name": "Pennsylvania",
+          "tickets": 1582,
+          "share_of_us_tickets_pct": 4.77,
+          "total_fines_cad": 106415.0,
+          "mean_fine_cad": 67.27
+        },
+        {
+          "rank_us": 6,
+          "state_code": "FL",
+          "state_name": "Florida",
+          "tickets": 1577,
+          "share_of_us_tickets_pct": 4.75,
+          "total_fines_cad": 109660.0,
+          "mean_fine_cad": 69.54
+        },
+        {
+          "rank_us": 7,
+          "state_code": "NJ",
+          "state_name": "New Jersey",
+          "tickets": 1308,
+          "share_of_us_tickets_pct": 3.94,
+          "total_fines_cad": 90280.0,
+          "mean_fine_cad": 69.02
+        },
+        {
+          "rank_us": 8,
+          "state_code": "MA",
+          "state_name": "Massachusetts",
+          "tickets": 1002,
+          "share_of_us_tickets_pct": 3.02,
+          "total_fines_cad": 63395.0,
+          "mean_fine_cad": 63.27
+        },
+        {
+          "rank_us": 9,
+          "state_code": "IL",
+          "state_name": "Illinois",
+          "tickets": 953,
+          "share_of_us_tickets_pct": 2.87,
+          "total_fines_cad": 67400.0,
+          "mean_fine_cad": 70.72
+        },
+        {
+          "rank_us": 10,
+          "state_code": "CA",
+          "state_name": "California",
+          "tickets": 796,
+          "share_of_us_tickets_pct": 2.4,
+          "total_fines_cad": 49385.0,
+          "mean_fine_cad": 62.04
+        },
+        {
+          "rank_us": 11,
+          "state_code": "VA",
+          "state_name": "Virginia",
+          "tickets": 780,
+          "share_of_us_tickets_pct": 2.35,
+          "total_fines_cad": 56245.0,
+          "mean_fine_cad": 72.11
+        },
+        {
+          "rank_us": 12,
+          "state_code": "MD",
+          "state_name": "Maryland",
+          "tickets": 717,
+          "share_of_us_tickets_pct": 2.16,
+          "total_fines_cad": 48500.0,
+          "mean_fine_cad": 67.64
+        },
+        {
+          "rank_us": 13,
+          "state_code": "TX",
+          "state_name": "Texas",
+          "tickets": 699,
+          "share_of_us_tickets_pct": 2.11,
+          "total_fines_cad": 46230.0,
+          "mean_fine_cad": 66.14
+        },
+        {
+          "rank_us": 14,
+          "state_code": "CT",
+          "state_name": "Connecticut",
+          "tickets": 425,
+          "share_of_us_tickets_pct": 1.28,
+          "total_fines_cad": 29220.0,
+          "mean_fine_cad": 68.75
+        },
+        {
+          "rank_us": 15,
+          "state_code": "GA",
+          "state_name": "Georgia",
+          "tickets": 391,
+          "share_of_us_tickets_pct": 1.18,
+          "total_fines_cad": 28145.0,
+          "mean_fine_cad": 71.98
+        }
+      ],
+      "arizona_top_12_infractions": [
+        {
+          "rank": 1,
+          "infraction_description": "PARK MACHINE-REQD FEE NOT PAID",
+          "az_tickets": 3659,
+          "az_share_pct": 40.53,
+          "on_share_pct": 15.19,
+          "az_vs_on_share_lift": 2.67,
+          "az_total_fines_cad": 124110.0,
+          "az_mean_fine_cad": 33.92
+        },
+        {
+          "rank": 2,
+          "infraction_description": "PARK PROHIBITED TIME NO PERMIT",
+          "az_tickets": 900,
+          "az_share_pct": 9.97,
+          "on_share_pct": 14.73,
+          "az_vs_on_share_lift": 0.68,
+          "az_total_fines_cad": 32130.0,
+          "az_mean_fine_cad": 35.7
+        },
+        {
+          "rank": 3,
+          "infraction_description": "PARK-SIGNED HWY-PROHIBIT DY/TM",
+          "az_tickets": 895,
+          "az_share_pct": 9.91,
+          "on_share_pct": 14.6,
+          "az_vs_on_share_lift": 0.68,
+          "az_total_fines_cad": 50855.0,
+          "az_mean_fine_cad": 56.82
+        },
+        {
+          "rank": 4,
+          "infraction_description": "PARK - LONGER THAN 3 HOURS",
+          "az_tickets": 815,
+          "az_share_pct": 9.03,
+          "on_share_pct": 6.02,
+          "az_vs_on_share_lift": 1.5,
+          "az_total_fines_cad": 26420.0,
+          "az_mean_fine_cad": 32.42
+        },
+        {
+          "rank": 5,
+          "infraction_description": "PARK ON PRIVATE PROPERTY",
+          "az_tickets": 658,
+          "az_share_pct": 7.29,
+          "on_share_pct": 17.03,
+          "az_vs_on_share_lift": 0.43,
+          "az_total_fines_cad": 49350.0,
+          "az_mean_fine_cad": 75.0
+        },
+        {
+          "rank": 6,
+          "infraction_description": "STOP-SIGNED HWY-PROHIBIT TM/DY",
+          "az_tickets": 360,
+          "az_share_pct": 3.99,
+          "on_share_pct": 6.3,
+          "az_vs_on_share_lift": 0.63,
+          "az_total_fines_cad": 39720.0,
+          "az_mean_fine_cad": 110.33
+        },
+        {
+          "rank": 7,
+          "infraction_description": "PARKING MACH-NOT USED/NO FEE",
+          "az_tickets": 259,
+          "az_share_pct": 2.87,
+          "on_share_pct": 2.62,
+          "az_vs_on_share_lift": 1.1,
+          "az_total_fines_cad": 19425.0,
+          "az_mean_fine_cad": 75.0
+        },
+        {
+          "rank": 8,
+          "infraction_description": "PARK-SIGNED HWY-EXC PERMT TIME",
+          "az_tickets": 229,
+          "az_share_pct": 2.54,
+          "on_share_pct": 2.34,
+          "az_vs_on_share_lift": 1.09,
+          "az_total_fines_cad": 9500.0,
+          "az_mean_fine_cad": 41.48
+        },
+        {
+          "rank": 9,
+          "infraction_description": "STOP-SIGNED HIGHWAY-RUSH HOUR",
+          "az_tickets": 169,
+          "az_share_pct": 1.87,
+          "on_share_pct": 3.07,
+          "az_vs_on_share_lift": 0.61,
+          "az_total_fines_cad": 27950.0,
+          "az_mean_fine_cad": 165.38
+        },
+        {
+          "rank": 10,
+          "infraction_description": "STOP-(ON/OVER) (SIDEWK/FTPATH)",
+          "az_tickets": 159,
+          "az_share_pct": 1.76,
+          "on_share_pct": 0.63,
+          "az_vs_on_share_lift": 2.79,
+          "az_total_fines_cad": 27050.0,
+          "az_mean_fine_cad": 170.13
+        },
+        {
+          "rank": 11,
+          "infraction_description": "STAND VEH.-PROHIBIT TIME/DAY",
+          "az_tickets": 155,
+          "az_share_pct": 1.72,
+          "on_share_pct": 3.26,
+          "az_vs_on_share_lift": 0.53,
+          "az_total_fines_cad": 16540.0,
+          "az_mean_fine_cad": 106.71
+        },
+        {
+          "rank": 12,
+          "infraction_description": "PARK-SIGNED HWY-PUBLIC LANE",
+          "az_tickets": 100,
+          "az_share_pct": 1.11,
+          "on_share_pct": 0.67,
+          "az_vs_on_share_lift": 1.66,
+          "az_total_fines_cad": 4270.0,
+          "az_mean_fine_cad": 42.7
+        }
+      ],
+      "citywide_top_10_infractions": [
+        {
+          "rank": 1,
+          "infraction_description": "PARK ON PRIVATE PROPERTY",
+          "tickets": 365042,
+          "share_pct": 17.0,
+          "total_fines_cad": 27378150.0
+        },
+        {
+          "rank": 2,
+          "infraction_description": "PARK MACHINE-REQD FEE NOT PAID",
+          "tickets": 329296,
+          "share_pct": 15.34,
+          "total_fines_cad": 12051560.0
+        },
+        {
+          "rank": 3,
+          "infraction_description": "PARK PROHIBITED TIME NO PERMIT",
+          "tickets": 319967,
+          "share_pct": 14.9,
+          "total_fines_cad": 11369355.0
+        },
+        {
+          "rank": 4,
+          "infraction_description": "PARK-SIGNED HWY-PROHIBIT DY/TM",
+          "tickets": 312787,
+          "share_pct": 14.57,
+          "total_fines_cad": 17415950.0
+        },
+        {
+          "rank": 5,
+          "infraction_description": "STOP-SIGNED HWY-PROHIBIT TM/DY",
+          "tickets": 134150,
+          "share_pct": 6.25,
+          "total_fines_cad": 14405120.0
+        },
+        {
+          "rank": 6,
+          "infraction_description": "PARK - LONGER THAN 3 HOURS",
+          "tickets": 128121,
+          "share_pct": 5.97,
+          "total_fines_cad": 4391210.0
+        },
+        {
+          "rank": 7,
+          "infraction_description": "STAND VEH.-PROHIBIT TIME/DAY",
+          "tickets": 69423,
+          "share_pct": 3.23,
+          "total_fines_cad": 7428960.0
+        },
+        {
+          "rank": 8,
+          "infraction_description": "STOP-SIGNED HIGHWAY-RUSH HOUR",
+          "tickets": 65846,
+          "share_pct": 3.07,
+          "total_fines_cad": 10823140.0
+        },
+        {
+          "rank": 9,
+          "infraction_description": "PARKING MACH-NOT USED/NO FEE",
+          "tickets": 55618,
+          "share_pct": 2.59,
+          "total_fines_cad": 4171350.0
+        },
+        {
+          "rank": 10,
+          "infraction_description": "PARK-SIGNED HWY-EXC PERMT TIME",
+          "tickets": 50163,
+          "share_pct": 2.34,
+          "total_fines_cad": 2178810.0
+        }
+      ]
+    }
+  },
+  "data_trap_audit": {
+    "schema_drift_note": "2025 ZIP ships 1 single CSV with a blank leading row before UPPERCASE headers (blank_leading_row_files=1), whereas 2024 ZIP ships 12 split CSVs with lowercase headers and no blank leading row.",
+    "quebec_split_note": "Quebec plates appear under both QC (30,784) and legacy code PQ (2,179) in 2025, totaling 32,963 combined.",
+    "set_fine_vs_collection_note": "SET_FINE_AMOUNT records face-value ticket amounts issued, not net revenue collected after disputes, cancellations, or out-of-province collection friction."
+  },
+  "caveats": [
+    "No fleet or vehicle identifiers: City of Toronto parking-ticket data masks tag numbers and omits license plate text, vehicle make, and owner. Attribution to commercial rental/moving fleets is an institutional mechanism explanation supported by Arizona IRP fleet registration and turn-of-month/metered-parking patterns, not a claim about any individual driver or vehicle.",
+    "Set fine amount is issued face value: Actual collected revenue differs due to early-resolution reductions, cancellations, court dismissals, and cross-border collection limitations.",
+    "Province/state coding anomalies: Officers occasionally enter legacy codes (such as PQ for Quebec or NF for Newfoundland) or leave PROVINCE blank."
+  ]
+}

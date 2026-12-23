@@ -421,11 +421,13 @@ def build_findings(refresh: bool = False) -> dict[str, Any]:
             "pct_of_city_strs": pct(reg_sum, total_rows, 2),
         }
 
+    top1 = condo_tower_records[0]
+    top1_apt = int(top1["non_condo_type_breakdown"].get("Apartment", top1["non_condo_rows_at_address"]))
     caveats = [
         "Legal registered floor only: only active, City-registered short-term rentals appear in this dataset. Unregistered or non-compliant listings on booking platforms are absent, so these counts give the legal registered floor of short-term rental supply.",
         "Active snapshot only: the registry publishes current active registrations without nightly prices, occupancy rates, nights booked, or host revenue. Registration timing is inferred only from the STR-YYMM prefix in operator_registration_number.",
         "Principal-residence host structure: multiple rows sharing a condominium tower street address are separate principal-residence unit registrations filed by different hosts, which does not imply a single commercial operator.",
-        "Self-reported property_type overlap at condo towers: some hosts inside high-rise condominium buildings select 'Apartment' instead of 'Condominium' (for example, 251 JARVIS ST has 270 rows tagged Condominium and 19 rows tagged Apartment, 289 total). Both strict Condominium counts and whole-building totals are reported for top condo towers.",
+        f"Self-reported property_type overlap at condo towers: some hosts inside high-rise condominium buildings select 'Apartment' instead of 'Condominium' (for example, {top1['address']} has {top1['condominium_registrations']} rows tagged Condominium and {top1_apt} rows tagged Apartment, {top1['all_registrations_at_address']} total). Both strict Condominium counts and whole-building totals are reported for top condo towers.",
     ]
 
     findings: dict[str, Any] = {

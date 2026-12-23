@@ -4,7 +4,7 @@
   "attribution": "Contains information licensed under the Open Government Licence - Toronto.",
   "provenance": {
     "pull_date": "2026-12-23",
-    "pull_timestamp_utc": "2026-12-23T13:25:14Z",
+    "pull_timestamp_utc": "2026-12-23T13:31:39Z",
     "ckan_portal": "https://ckan0.cf.opendata.inter.prod-toronto.ca",
     "datasets": {
       "short_term_rentals": {
@@ -885,6 +885,6 @@
     "Legal registered floor only: only active, City-registered short-term rentals appear in this dataset. Unregistered or non-compliant listings on booking platforms are absent, so these counts give the legal registered floor of short-term rental supply.",
     "Active snapshot only: the registry publishes current active registrations without nightly prices, occupancy rates, nights booked, or host revenue. Registration timing is inferred only from the STR-YYMM prefix in operator_registration_number.",
     "Principal-residence host structure: multiple rows sharing a condominium tower street address are separate principal-residence unit registrations filed by different hosts, which does not imply a single commercial operator.",
-    "Self-reported property_type overlap at condo towers: some hosts inside high-rise condominium buildings select 'Apartment' instead of 'Condominium' (for example, 251 JARVIS ST has 270 rows tagged Condominium and 19 rows tagged Apartment, 289 total). Both strict Condominium counts and whole-building totals are reported for top condo towers."
+    "Self-reported property_type overlap at condo towers: some hosts inside high-rise condominium buildings select 'Apartment' instead of 'Condominium' (for example, 251 JARVIS ST has 267 rows tagged Condominium and 19 rows tagged Apartment, 286 total). Both strict Condominium counts and whole-building totals are reported for top condo towers."
   ]
 }

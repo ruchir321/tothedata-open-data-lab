@@ -2,7 +2,7 @@
 
 ## Provenance and pull metadata
 
-- **Pull date:** `2026-12-23` (UTC timestamp `2026-12-23T13:25:14Z`)
+- **Pull date:** `2026-12-23` (UTC timestamp `2026-12-23T13:31:39Z`)
 - **Short-term rentals dataset:** `short-term-rentals-registration` (package `2ab20f80-3599-486a-8f8a-9cb59117977c`), resource `9c235257-b09f-441e-bcad-1495607f9a82` (`short-term-rental-registrations-data.csv`, CKAN `last_modified`: `2026-12-23T12:03:16.289394`, SHA-256 `087bc2ca22e8bb56e4f6a6026984eb4a4b30a79900163321b6bb318339ad019e`)
 - **Official 25-ward reference:** `ward-profiles-25-ward-model` (package `6678e1a6-d25f-4dff-b2b7-aa8f042bc2eb`), resource `ea4cc466-bd4d-40c6-a616-7abfa9d7398f` (`25-WardNames-Numbers`, CKAN `last_modified`: `2024-01-03T16:17:20.250793`, SHA-256 `607e50ce67532853e47c1ce793c7310dcd348c7d5fb013e963668994f03f2d5b`)
 - **Raw CSV path (gitignored):** `data/raw/ep03_short_term_rentals/short_term_rental_registrations.csv`
@@ -163,7 +163,7 @@ Filtered strictly to multi-unit Condominium towers (no private house street addr
 - Legal registered floor only: only active, City-registered short-term rentals appear in this dataset. Unregistered or non-compliant listings on booking platforms are absent, so these counts give the legal registered floor of short-term rental supply.
 - Active snapshot only: the registry publishes current active registrations without nightly prices, occupancy rates, nights booked, or host revenue. Registration timing is inferred only from the STR-YYMM prefix in operator_registration_number.
 - Principal-residence host structure: multiple rows sharing a condominium tower street address are separate principal-residence unit registrations filed by different hosts, which does not imply a single commercial operator.
-- Self-reported property_type overlap at condo towers: some hosts inside high-rise condominium buildings select 'Apartment' instead of 'Condominium' (for example, 251 JARVIS ST has 270 rows tagged Condominium and 19 rows tagged Apartment, 289 total). Both strict Condominium counts and whole-building totals are reported for top condo towers.
+- Self-reported property_type overlap at condo towers: some hosts inside high-rise condominium buildings select 'Apartment' instead of 'Condominium' (for example, 251 JARVIS ST has 267 rows tagged Condominium and 19 rows tagged Apartment, 286 total). Both strict Condominium counts and whole-building totals are reported for top condo towers.
 
 ## Attribution
 

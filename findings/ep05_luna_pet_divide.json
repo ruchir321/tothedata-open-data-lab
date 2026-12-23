@@ -1,0 +1,2653 @@
+{
+  "episode": {
+    "id": "EP05",
+    "slug": "ep05-luna-pet-divide",
+    "title": "The Luna Takeover and Toronto's Dog vs. Cat Postal Divide",
+    "pillar": "Civic Portrait",
+    "generated_at_utc": "2026-12-23T00:06:06Z",
+    "pull_date": "2026-12-23"
+  },
+  "attribution": {
+    "licence": "Contains information licensed under the Open Government Licence - Toronto.",
+    "licence_url": "https://open.toronto.ca/open-data-license/",
+    "non_affiliation": "Independent analysis, not affiliated with or endorsed by the City of Toronto."
+  },
+  "sources": {
+    "licensed_dogs_and_cats": {
+      "dataset_slug": "licensed-dogs-and-cats",
+      "package_id": "ce295a71-4c58-40e9-8cad-087f4b3d1321",
+      "package_last_refreshed": "2026-12-22 15:21:15.719494",
+      "resource_id": "1a273925-a7b3-4311-a8ed-6f67168a1393",
+      "resource_name": "Licensed Dogs and Cats.csv",
+      "resource_last_modified": "2026-12-22T15:21:13.636052",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/ce295a71-4c58-40e9-8cad-087f4b3d1321/resource/1a273925-a7b3-4311-a8ed-6f67168a1393/download/licensed-dogs-and-cats.csv",
+      "raw_filename": "data/raw/ep05_luna_pet_divide/licensed_dogs_and_cats.csv",
+      "sha256": "3c0fb63cc310b27a7d32375ae3879ab00c10076660ca4724e234e731e38a1acb",
+      "row_count": 262611,
+      "year_window": {
+        "min": 2023,
+        "max": 2026
+      }
+    },
+    "licensed_dog_and_cat_names": {
+      "dataset_slug": "licensed-dog-and-cat-names",
+      "package_id": "37b2915c-f291-4b0e-bdd4-d6ccb070119a",
+      "package_last_refreshed": "2026-12-01 15:18:04.487346",
+      "resource_id": "cad71142-964a-4b2d-a86c-d34b5d2a5369",
+      "resource_name": "Licensed Dog and Cat Names Since 2020.csv",
+      "resource_last_modified": "2026-12-01T15:17:58.266783",
+      "download_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/37b2915c-f291-4b0e-bdd4-d6ccb070119a/resource/cad71142-964a-4b2d-a86c-d34b5d2a5369/download/licensed-dog-and-cat-names-since-2020.csv",
+      "raw_filename": "data/raw/ep05_luna_pet_divide/licensed_dog_and_cat_names_since_2020.csv",
+      "sha256": "3c52f8aae6974bdbaf2b924a8f3008530c389d991af1b78312b0e1f15cc51ff9",
+      "row_count": 2800,
+      "year_window": {
+        "min": 2020,
+        "max": 2026
+      },
+      "scope_note": "Top 200 dog names and top 200 cat names per calendar year (400 rows per year)."
+    }
+  },
+  "headline_metrics": {
+    "latest_year": 2026,
+    "latest_year_total_licensed_pets": 70715,
+    "latest_year_licensed_dogs": 48501,
+    "latest_year_dog_share_pct": 68.59,
+    "latest_year_licensed_cats": 22214,
+    "latest_year_cat_share_pct": 31.41,
+    "latest_year_dog_to_cat_ratio": 2.18,
+    "all_years_total_rows": 262611,
+    "all_years_dogs": 184466,
+    "all_years_cats": 78145,
+    "yoy_prior_to_latest_total_pct": 4.43,
+    "yoy_prior_to_latest_dogs_pct": 2.67,
+    "yoy_prior_to_latest_cats_pct": 8.51,
+    "top_dog_name_latest": "LUNA",
+    "top_dog_name_latest_count": 546,
+    "top_cat_name_latest": "LUNA",
+    "top_cat_name_latest_count": 231,
+    "luna_combined_latest_count": 777,
+    "luna_years_num1_cat": 6,
+    "luna_years_num1_dog": 4,
+    "m4n_dog_share_pct": 84.08,
+    "m4n_total_pets": 666,
+    "m5g_cat_share_pct": 52.84,
+    "m5g_dog_share_pct": 47.16,
+    "m5g_total_pets": 229,
+    "m4n_vs_m5g_dog_share_gap_pp": 36.92,
+    "valid_toronto_fsas_latest": 99,
+    "valid_toronto_fsas_min100_latest": 94,
+    "cat_majority_fsas_min100_count": 2,
+    "airedale_latest_rank": 3,
+    "airedale_latest_count": 2646,
+    "airedale_latest_share_pct": 5.46,
+    "airedale_prior_count": 68,
+    "airedale_yoy_multiplier": 38.91,
+    "abyssinian_latest_rank": 4,
+    "abyssinian_latest_count": 1089,
+    "abyssinian_latest_share_pct": 4.9,
+    "abyssinian_prior_count": 33,
+    "abyssinian_yoy_multiplier": 33.0
+  },
+  "yearly_license_trends": [
+    {
+      "year": 2023,
+      "dogs": 44422,
+      "cats": 17534,
+      "total": 61956,
+      "dog_share_pct": 71.7,
+      "cat_share_pct": 28.3,
+      "dog_to_cat_ratio": 2.53,
+      "yoy_total_pct": null,
+      "yoy_dogs_pct": null,
+      "yoy_cats_pct": null
+    },
+    {
+      "year": 2024,
+      "dogs": 44303,
+      "cats": 17925,
+      "total": 62228,
+      "dog_share_pct": 71.19,
+      "cat_share_pct": 28.81,
+      "dog_to_cat_ratio": 2.47,
+      "yoy_total_pct": 0.44,
+      "yoy_dogs_pct": -0.27,
+      "yoy_cats_pct": 2.23
+    },
+    {
+      "year": 2025,
+      "dogs": 47240,
+      "cats": 20472,
+      "total": 67712,
+      "dog_share_pct": 69.77,
+      "cat_share_pct": 30.23,
+      "dog_to_cat_ratio": 2.31,
+      "yoy_total_pct": 8.81,
+      "yoy_dogs_pct": 6.63,
+      "yoy_cats_pct": 14.21
+    },
+    {
+      "year": 2026,
+      "dogs": 48501,
+      "cats": 22214,
+      "total": 70715,
+      "dog_share_pct": 68.59,
+      "cat_share_pct": 31.41,
+      "dog_to_cat_ratio": 2.18,
+      "yoy_total_pct": 4.43,
+      "yoy_dogs_pct": 2.67,
+      "yoy_cats_pct": 8.51
+    }
+  ],
+  "pet_names_analysis": {
+    "latest_year": 2026,
+    "latest_year_top20_dogs": [
+      {
+        "rank": 1,
+        "name": "LUNA",
+        "count": 546,
+        "share_of_licensed_dogs_pct": 1.13
+      },
+      {
+        "rank": 2,
+        "name": "CHARLIE",
+        "count": 462,
+        "share_of_licensed_dogs_pct": 0.95
+      },
+      {
+        "rank": 3,
+        "name": "BELLA",
+        "count": 386,
+        "share_of_licensed_dogs_pct": 0.8
+      },
+      {
+        "rank": 4,
+        "name": "MILO",
+        "count": 356,
+        "share_of_licensed_dogs_pct": 0.73
+      },
+      {
+        "rank": 5,
+        "name": "COCO",
+        "count": 322,
+        "share_of_licensed_dogs_pct": 0.66
+      },
+      {
+        "rank": 6,
+        "name": "DAISY",
+        "count": 300,
+        "share_of_licensed_dogs_pct": 0.62
+      },
+      {
+        "rank": 7,
+        "name": "MAX",
+        "count": 286,
+        "share_of_licensed_dogs_pct": 0.59
+      },
+      {
+        "rank": 8,
+        "name": "LUCY",
+        "count": 271,
+        "share_of_licensed_dogs_pct": 0.56
+      },
+      {
+        "rank": 9,
+        "name": "BAILEY",
+        "count": 250,
+        "share_of_licensed_dogs_pct": 0.52
+      },
+      {
+        "rank": 10,
+        "name": "TEDDY",
+        "count": 249,
+        "share_of_licensed_dogs_pct": 0.51
+      },
+      {
+        "rank": 11,
+        "name": "ROSIE",
+        "count": 245,
+        "share_of_licensed_dogs_pct": 0.51
+      },
+      {
+        "rank": 12,
+        "name": "MOLLY",
+        "count": 228,
+        "share_of_licensed_dogs_pct": 0.47
+      },
+      {
+        "rank": 13,
+        "name": "LEO",
+        "count": 222,
+        "share_of_licensed_dogs_pct": 0.46
+      },
+      {
+        "rank": 14,
+        "name": "ROCKY",
+        "count": 222,
+        "share_of_licensed_dogs_pct": 0.46
+      },
+      {
+        "rank": 15,
+        "name": "COOPER",
+        "count": 217,
+        "share_of_licensed_dogs_pct": 0.45
+      },
+      {
+        "rank": 16,
+        "name": "LOLA",
+        "count": 215,
+        "share_of_licensed_dogs_pct": 0.44
+      },
+      {
+        "rank": 17,
+        "name": "PENNY",
+        "count": 212,
+        "share_of_licensed_dogs_pct": 0.44
+      },
+      {
+        "rank": 18,
+        "name": "MAGGIE",
+        "count": 191,
+        "share_of_licensed_dogs_pct": 0.39
+      },
+      {
+        "rank": 19,
+        "name": "RUBY",
+        "count": 190,
+        "share_of_licensed_dogs_pct": 0.39
+      },
+      {
+        "rank": 20,
+        "name": "ARCHIE",
+        "count": 185,
+        "share_of_licensed_dogs_pct": 0.38
+      }
+    ],
+    "latest_year_top20_cats": [
+      {
+        "rank": 1,
+        "name": "LUNA",
+        "count": 231,
+        "share_of_licensed_cats_pct": 1.04
+      },
+      {
+        "rank": 2,
+        "name": "LEO",
+        "count": 117,
+        "share_of_licensed_cats_pct": 0.53
+      },
+      {
+        "rank": 3,
+        "name": "SIMBA",
+        "count": 98,
+        "share_of_licensed_cats_pct": 0.44
+      },
+      {
+        "rank": 4,
+        "name": "CHARLIE",
+        "count": 96,
+        "share_of_licensed_cats_pct": 0.43
+      },
+      {
+        "rank": 5,
+        "name": "MILO",
+        "count": 96,
+        "share_of_licensed_cats_pct": 0.43
+      },
+      {
+        "rank": 6,
+        "name": "LILY",
+        "count": 91,
+        "share_of_licensed_cats_pct": 0.41
+      },
+      {
+        "rank": 7,
+        "name": "SHADOW",
+        "count": 88,
+        "share_of_licensed_cats_pct": 0.4
+      },
+      {
+        "rank": 8,
+        "name": "OREO",
+        "count": 79,
+        "share_of_licensed_cats_pct": 0.36
+      },
+      {
+        "rank": 9,
+        "name": "LUCY",
+        "count": 78,
+        "share_of_licensed_cats_pct": 0.35
+      },
+      {
+        "rank": 10,
+        "name": "BELLA",
+        "count": 76,
+        "share_of_licensed_cats_pct": 0.34
+      },
+      {
+        "rank": 11,
+        "name": "MAX",
+        "count": 72,
+        "share_of_licensed_cats_pct": 0.32
+      },
+      {
+        "rank": 12,
+        "name": "DAISY",
+        "count": 67,
+        "share_of_licensed_cats_pct": 0.3
+      },
+      {
+        "rank": 13,
+        "name": "COCO",
+        "count": 62,
+        "share_of_licensed_cats_pct": 0.28
+      },
+      {
+        "rank": 14,
+        "name": "PEPPER",
+        "count": 62,
+        "share_of_licensed_cats_pct": 0.28
+      },
+      {
+        "rank": 15,
+        "name": "MIMI",
+        "count": 61,
+        "share_of_licensed_cats_pct": 0.27
+      },
+      {
+        "rank": 16,
+        "name": "JACK",
+        "count": 59,
+        "share_of_licensed_cats_pct": 0.27
+      },
+      {
+        "rank": 17,
+        "name": "LOKI",
+        "count": 59,
+        "share_of_licensed_cats_pct": 0.27
+      },
+      {
+        "rank": 18,
+        "name": "GINGER",
+        "count": 56,
+        "share_of_licensed_cats_pct": 0.25
+      },
+      {
+        "rank": 19,
+        "name": "PUMPKIN",
+        "count": 56,
+        "share_of_licensed_cats_pct": 0.25
+      },
+      {
+        "rank": 20,
+        "name": "MIA",
+        "count": 55,
+        "share_of_licensed_cats_pct": 0.25
+      }
+    ],
+    "latest_year_top15_combined": [
+      {
+        "name": "LUNA",
+        "dog_rank": 1,
+        "dog_count": 546,
+        "cat_rank": 1,
+        "cat_count": 231,
+        "combined_top200_count": 777
+      },
+      {
+        "name": "CHARLIE",
+        "dog_rank": 2,
+        "dog_count": 462,
+        "cat_rank": 4,
+        "cat_count": 96,
+        "combined_top200_count": 558
+      },
+      {
+        "name": "BELLA",
+        "dog_rank": 3,
+        "dog_count": 386,
+        "cat_rank": 10,
+        "cat_count": 76,
+        "combined_top200_count": 462
+      },
+      {
+        "name": "MILO",
+        "dog_rank": 4,
+        "dog_count": 356,
+        "cat_rank": 5,
+        "cat_count": 96,
+        "combined_top200_count": 452
+      },
+      {
+        "name": "COCO",
+        "dog_rank": 5,
+        "dog_count": 322,
+        "cat_rank": 13,
+        "cat_count": 62,
+        "combined_top200_count": 384
+      },
+      {
+        "name": "DAISY",
+        "dog_rank": 6,
+        "dog_count": 300,
+        "cat_rank": 12,
+        "cat_count": 67,
+        "combined_top200_count": 367
+      },
+      {
+        "name": "MAX",
+        "dog_rank": 7,
+        "dog_count": 286,
+        "cat_rank": 11,
+        "cat_count": 72,
+        "combined_top200_count": 358
+      },
+      {
+        "name": "LUCY",
+        "dog_rank": 8,
+        "dog_count": 271,
+        "cat_rank": 9,
+        "cat_count": 78,
+        "combined_top200_count": 349
+      },
+      {
+        "name": "LEO",
+        "dog_rank": 13,
+        "dog_count": 222,
+        "cat_rank": 2,
+        "cat_count": 117,
+        "combined_top200_count": 339
+      },
+      {
+        "name": "ROSIE",
+        "dog_rank": 11,
+        "dog_count": 245,
+        "cat_rank": 37,
+        "cat_count": 41,
+        "combined_top200_count": 286
+      },
+      {
+        "name": "TEDDY",
+        "dog_rank": 10,
+        "dog_count": 249,
+        "cat_rank": 76,
+        "cat_count": 27,
+        "combined_top200_count": 276
+      },
+      {
+        "name": "LILY",
+        "dog_rank": 23,
+        "dog_count": 177,
+        "cat_rank": 6,
+        "cat_count": 91,
+        "combined_top200_count": 268
+      },
+      {
+        "name": "MOLLY",
+        "dog_rank": 12,
+        "dog_count": 228,
+        "cat_rank": 40,
+        "cat_count": 39,
+        "combined_top200_count": 267
+      },
+      {
+        "name": "BAILEY",
+        "dog_rank": 9,
+        "dog_count": 250,
+        "cat_rank": 166,
+        "cat_count": 15,
+        "combined_top200_count": 265
+      },
+      {
+        "name": "LOLA",
+        "dog_rank": 16,
+        "dog_count": 215,
+        "cat_rank": 27,
+        "cat_count": 49,
+        "combined_top200_count": 264
+      }
+    ],
+    "crossover_names_in_both_top10": [
+      "BELLA",
+      "CHARLIE",
+      "LUCY",
+      "LUNA",
+      "MILO"
+    ],
+    "luna_num1_cat_years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "luna_num1_dog_years": [
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "tracked_name_trends_2020_to_latest": {
+      "LUNA": [
+        {
+          "year": 2020,
+          "dog_rank": 2,
+          "dog_count": 413,
+          "cat_rank": 2,
+          "cat_count": 122,
+          "combined_count": 535
+        },
+        {
+          "year": 2021,
+          "dog_rank": 2,
+          "dog_count": 479,
+          "cat_rank": 1,
+          "cat_count": 150,
+          "combined_count": 629
+        },
+        {
+          "year": 2022,
+          "dog_rank": 2,
+          "dog_count": 490,
+          "cat_rank": 1,
+          "cat_count": 144,
+          "combined_count": 634
+        },
+        {
+          "year": 2023,
+          "dog_rank": 1,
+          "dog_count": 508,
+          "cat_rank": 1,
+          "cat_count": 157,
+          "combined_count": 665
+        },
+        {
+          "year": 2024,
+          "dog_rank": 1,
+          "dog_count": 518,
+          "cat_rank": 1,
+          "cat_count": 157,
+          "combined_count": 675
+        },
+        {
+          "year": 2025,
+          "dog_rank": 1,
+          "dog_count": 549,
+          "cat_rank": 1,
+          "cat_count": 200,
+          "combined_count": 749
+        },
+        {
+          "year": 2026,
+          "dog_rank": 1,
+          "dog_count": 546,
+          "cat_rank": 1,
+          "cat_count": 231,
+          "combined_count": 777
+        }
+      ],
+      "CHARLIE": [
+        {
+          "year": 2020,
+          "dog_rank": 1,
+          "dog_count": 553,
+          "cat_rank": 1,
+          "cat_count": 123,
+          "combined_count": 676
+        },
+        {
+          "year": 2021,
+          "dog_rank": 1,
+          "dog_count": 595,
+          "cat_rank": 2,
+          "cat_count": 124,
+          "combined_count": 719
+        },
+        {
+          "year": 2022,
+          "dog_rank": 1,
+          "dog_count": 551,
+          "cat_rank": 2,
+          "cat_count": 114,
+          "combined_count": 665
+        },
+        {
+          "year": 2023,
+          "dog_rank": 2,
+          "dog_count": 494,
+          "cat_rank": 2,
+          "cat_count": 99,
+          "combined_count": 593
+        },
+        {
+          "year": 2024,
+          "dog_rank": 2,
+          "dog_count": 488,
+          "cat_rank": 2,
+          "cat_count": 91,
+          "combined_count": 579
+        },
+        {
+          "year": 2025,
+          "dog_rank": 2,
+          "dog_count": 491,
+          "cat_rank": 3,
+          "cat_count": 95,
+          "combined_count": 586
+        },
+        {
+          "year": 2026,
+          "dog_rank": 2,
+          "dog_count": 462,
+          "cat_rank": 4,
+          "cat_count": 96,
+          "combined_count": 558
+        }
+      ],
+      "LOKI": [
+        {
+          "year": 2020,
+          "dog_rank": 67,
+          "dog_count": 88,
+          "cat_rank": 65,
+          "cat_count": 27,
+          "combined_count": 115
+        },
+        {
+          "year": 2021,
+          "dog_rank": 47,
+          "dog_count": 119,
+          "cat_rank": 53,
+          "cat_count": 33,
+          "combined_count": 152
+        },
+        {
+          "year": 2022,
+          "dog_rank": 41,
+          "dog_count": 124,
+          "cat_rank": 37,
+          "cat_count": 38,
+          "combined_count": 162
+        },
+        {
+          "year": 2023,
+          "dog_rank": 36,
+          "dog_count": 130,
+          "cat_rank": 39,
+          "cat_count": 36,
+          "combined_count": 166
+        },
+        {
+          "year": 2024,
+          "dog_rank": 36,
+          "dog_count": 126,
+          "cat_rank": 23,
+          "cat_count": 45,
+          "combined_count": 171
+        },
+        {
+          "year": 2025,
+          "dog_rank": 36,
+          "dog_count": 130,
+          "cat_rank": 16,
+          "cat_count": 56,
+          "combined_count": 186
+        },
+        {
+          "year": 2026,
+          "dog_rank": 36,
+          "dog_count": 137,
+          "cat_rank": 17,
+          "cat_count": 59,
+          "combined_count": 196
+        }
+      ],
+      "BELLA": [
+        {
+          "year": 2020,
+          "dog_rank": 3,
+          "dog_count": 411,
+          "cat_rank": 3,
+          "cat_count": 96,
+          "combined_count": 507
+        },
+        {
+          "year": 2021,
+          "dog_rank": 3,
+          "dog_count": 462,
+          "cat_rank": 3,
+          "cat_count": 101,
+          "combined_count": 563
+        },
+        {
+          "year": 2022,
+          "dog_rank": 3,
+          "dog_count": 402,
+          "cat_rank": 3,
+          "cat_count": 83,
+          "combined_count": 485
+        },
+        {
+          "year": 2023,
+          "dog_rank": 3,
+          "dog_count": 377,
+          "cat_rank": 4,
+          "cat_count": 92,
+          "combined_count": 469
+        },
+        {
+          "year": 2024,
+          "dog_rank": 3,
+          "dog_count": 391,
+          "cat_rank": 9,
+          "cat_count": 65,
+          "combined_count": 456
+        },
+        {
+          "year": 2025,
+          "dog_rank": 3,
+          "dog_count": 386,
+          "cat_rank": 4,
+          "cat_count": 86,
+          "combined_count": 472
+        },
+        {
+          "year": 2026,
+          "dog_rank": 3,
+          "dog_count": 386,
+          "cat_rank": 10,
+          "cat_count": 76,
+          "combined_count": 462
+        }
+      ],
+      "MILO": [
+        {
+          "year": 2020,
+          "dog_rank": 14,
+          "dog_count": 219,
+          "cat_rank": 18,
+          "cat_count": 58,
+          "combined_count": 277
+        },
+        {
+          "year": 2021,
+          "dog_rank": 10,
+          "dog_count": 301,
+          "cat_rank": 23,
+          "cat_count": 55,
+          "combined_count": 356
+        },
+        {
+          "year": 2022,
+          "dog_rank": 9,
+          "dog_count": 287,
+          "cat_rank": 19,
+          "cat_count": 53,
+          "combined_count": 340
+        },
+        {
+          "year": 2023,
+          "dog_rank": 7,
+          "dog_count": 286,
+          "cat_rank": 13,
+          "cat_count": 57,
+          "combined_count": 343
+        },
+        {
+          "year": 2024,
+          "dog_rank": 6,
+          "dog_count": 299,
+          "cat_rank": 4,
+          "cat_count": 85,
+          "combined_count": 384
+        },
+        {
+          "year": 2025,
+          "dog_rank": 5,
+          "dog_count": 315,
+          "cat_rank": 7,
+          "cat_count": 83,
+          "combined_count": 398
+        },
+        {
+          "year": 2026,
+          "dog_rank": 4,
+          "dog_count": 356,
+          "cat_rank": 5,
+          "cat_count": 96,
+          "combined_count": 452
+        }
+      ],
+      "LEO": [
+        {
+          "year": 2020,
+          "dog_rank": 27,
+          "dog_count": 160,
+          "cat_rank": 7,
+          "cat_count": 76,
+          "combined_count": 236
+        },
+        {
+          "year": 2021,
+          "dog_rank": 23,
+          "dog_count": 193,
+          "cat_rank": 6,
+          "cat_count": 82,
+          "combined_count": 275
+        },
+        {
+          "year": 2022,
+          "dog_rank": 23,
+          "dog_count": 181,
+          "cat_rank": 6,
+          "cat_count": 71,
+          "combined_count": 252
+        },
+        {
+          "year": 2023,
+          "dog_rank": 20,
+          "dog_count": 200,
+          "cat_rank": 5,
+          "cat_count": 86,
+          "combined_count": 286
+        },
+        {
+          "year": 2024,
+          "dog_rank": 15,
+          "dog_count": 215,
+          "cat_rank": 3,
+          "cat_count": 87,
+          "combined_count": 302
+        },
+        {
+          "year": 2025,
+          "dog_rank": 16,
+          "dog_count": 211,
+          "cat_rank": 2,
+          "cat_count": 106,
+          "combined_count": 317
+        },
+        {
+          "year": 2026,
+          "dog_rank": 13,
+          "dog_count": 222,
+          "cat_rank": 2,
+          "cat_count": 117,
+          "combined_count": 339
+        }
+      ],
+      "SIMBA": [
+        {
+          "year": 2020,
+          "dog_rank": 60,
+          "dog_count": 96,
+          "cat_rank": 24,
+          "cat_count": 54,
+          "combined_count": 150
+        },
+        {
+          "year": 2021,
+          "dog_rank": 50,
+          "dog_count": 115,
+          "cat_rank": 26,
+          "cat_count": 55,
+          "combined_count": 170
+        },
+        {
+          "year": 2022,
+          "dog_rank": 69,
+          "dog_count": 91,
+          "cat_rank": 15,
+          "cat_count": 59,
+          "combined_count": 150
+        },
+        {
+          "year": 2023,
+          "dog_rank": 58,
+          "dog_count": 98,
+          "cat_rank": 7,
+          "cat_count": 71,
+          "combined_count": 169
+        },
+        {
+          "year": 2024,
+          "dog_rank": 62,
+          "dog_count": 94,
+          "cat_rank": 8,
+          "cat_count": 67,
+          "combined_count": 161
+        },
+        {
+          "year": 2025,
+          "dog_rank": 65,
+          "dog_count": 97,
+          "cat_rank": 6,
+          "cat_count": 84,
+          "combined_count": 181
+        },
+        {
+          "year": 2026,
+          "dog_rank": 64,
+          "dog_count": 98,
+          "cat_rank": 3,
+          "cat_count": 98,
+          "combined_count": 196
+        }
+      ],
+      "MAX": [
+        {
+          "year": 2020,
+          "dog_rank": 4,
+          "dog_count": 351,
+          "cat_rank": 4,
+          "cat_count": 84,
+          "combined_count": 435
+        },
+        {
+          "year": 2021,
+          "dog_rank": 4,
+          "dog_count": 385,
+          "cat_rank": 7,
+          "cat_count": 81,
+          "combined_count": 466
+        },
+        {
+          "year": 2022,
+          "dog_rank": 4,
+          "dog_count": 350,
+          "cat_rank": 14,
+          "cat_count": 59,
+          "combined_count": 409
+        },
+        {
+          "year": 2023,
+          "dog_rank": 5,
+          "dog_count": 309,
+          "cat_rank": 9,
+          "cat_count": 67,
+          "combined_count": 376
+        },
+        {
+          "year": 2024,
+          "dog_rank": 5,
+          "dog_count": 306,
+          "cat_rank": 14,
+          "cat_count": 57,
+          "combined_count": 363
+        },
+        {
+          "year": 2025,
+          "dog_rank": 7,
+          "dog_count": 286,
+          "cat_rank": 9,
+          "cat_count": 77,
+          "combined_count": 363
+        },
+        {
+          "year": 2026,
+          "dog_rank": 7,
+          "dog_count": 286,
+          "cat_rank": 11,
+          "cat_count": 72,
+          "combined_count": 358
+        }
+      ],
+      "COCO": [
+        {
+          "year": 2020,
+          "dog_rank": 5,
+          "dog_count": 303,
+          "cat_rank": 11,
+          "cat_count": 64,
+          "combined_count": 367
+        },
+        {
+          "year": 2021,
+          "dog_rank": 5,
+          "dog_count": 347,
+          "cat_rank": 28,
+          "cat_count": 52,
+          "combined_count": 399
+        },
+        {
+          "year": 2022,
+          "dog_rank": 5,
+          "dog_count": 328,
+          "cat_rank": 7,
+          "cat_count": 70,
+          "combined_count": 398
+        },
+        {
+          "year": 2023,
+          "dog_rank": 4,
+          "dog_count": 325,
+          "cat_rank": 10,
+          "cat_count": 61,
+          "combined_count": 386
+        },
+        {
+          "year": 2024,
+          "dog_rank": 4,
+          "dog_count": 332,
+          "cat_rank": 15,
+          "cat_count": 53,
+          "combined_count": 385
+        },
+        {
+          "year": 2025,
+          "dog_rank": 4,
+          "dog_count": 342,
+          "cat_rank": 14,
+          "cat_count": 63,
+          "combined_count": 405
+        },
+        {
+          "year": 2026,
+          "dog_rank": 5,
+          "dog_count": 322,
+          "cat_rank": 13,
+          "cat_count": 62,
+          "combined_count": 384
+        }
+      ],
+      "LUCY": [
+        {
+          "year": 2020,
+          "dog_rank": 8,
+          "dog_count": 277,
+          "cat_rank": 5,
+          "cat_count": 82,
+          "combined_count": 359
+        },
+        {
+          "year": 2021,
+          "dog_rank": 9,
+          "dog_count": 304,
+          "cat_rank": 5,
+          "cat_count": 87,
+          "combined_count": 391
+        },
+        {
+          "year": 2022,
+          "dog_rank": 6,
+          "dog_count": 298,
+          "cat_rank": 5,
+          "cat_count": 79,
+          "combined_count": 377
+        },
+        {
+          "year": 2023,
+          "dog_rank": 10,
+          "dog_count": 247,
+          "cat_rank": 6,
+          "cat_count": 81,
+          "combined_count": 328
+        },
+        {
+          "year": 2024,
+          "dog_rank": 9,
+          "dog_count": 258,
+          "cat_rank": 6,
+          "cat_count": 74,
+          "combined_count": 332
+        },
+        {
+          "year": 2025,
+          "dog_rank": 8,
+          "dog_count": 266,
+          "cat_rank": 10,
+          "cat_count": 72,
+          "combined_count": 338
+        },
+        {
+          "year": 2026,
+          "dog_rank": 8,
+          "dog_count": 271,
+          "cat_rank": 9,
+          "cat_count": 78,
+          "combined_count": 349
+        }
+      ]
+    }
+  },
+  "fsa_postal_divide": {
+    "latest_year": 2026,
+    "audit": {
+      "latest_year_total_rows": 70715,
+      "valid_toronto_m_fsa_rows": 70499,
+      "valid_toronto_m_fsa_share_pct": 99.69,
+      "blank_fsa_rows": 201,
+      "non_toronto_or_invalid_fsa_rows": 15,
+      "non_toronto_or_invalid_fsa_top10": [
+        {
+          "fsa": "L3R",
+          "count": 3
+        },
+        {
+          "fsa": "L9V",
+          "count": 2
+        },
+        {
+          "fsa": "L4B",
+          "count": 2
+        },
+        {
+          "fsa": "L1T",
+          "count": 2
+        },
+        {
+          "fsa": "L1V",
+          "count": 1
+        },
+        {
+          "fsa": "P1B",
+          "count": 1
+        },
+        {
+          "fsa": "L1N",
+          "count": 1
+        },
+        {
+          "fsa": "N6C",
+          "count": 1
+        },
+        {
+          "fsa": "L3T",
+          "count": 1
+        },
+        {
+          "fsa": "L6Z",
+          "count": 1
+        }
+      ],
+      "unique_valid_toronto_fsas": 99,
+      "fsas_with_min_100_pets": 94,
+      "fsas_with_min_200_pets": 90
+    },
+    "featured_comparison_m4n_vs_m5g": {
+      "m4n_latest": {
+        "fsa": "M4N",
+        "area_label": "Lawrence Park North / Bridle Path / York Mills",
+        "dogs": 560,
+        "cats": 106,
+        "total": 666,
+        "dog_share_pct": 84.08,
+        "cat_share_pct": 15.92,
+        "dog_to_cat_ratio": 5.28
+      },
+      "m5g_latest": {
+        "fsa": "M5G",
+        "area_label": "Central Bay Street / Discovery District",
+        "dogs": 108,
+        "cats": 121,
+        "total": 229,
+        "dog_share_pct": 47.16,
+        "cat_share_pct": 52.84,
+        "dog_to_cat_ratio": 0.89
+      },
+      "dog_share_gap_percentage_points": 36.92,
+      "multi_year_stability": {
+        "M4N": [
+          {
+            "fsa": "M4N",
+            "area_label": "Lawrence Park North / Bridle Path / York Mills",
+            "dogs": 578,
+            "cats": 95,
+            "total": 673,
+            "dog_share_pct": 85.88,
+            "cat_share_pct": 14.12,
+            "dog_to_cat_ratio": 6.08,
+            "year": 2023
+          },
+          {
+            "fsa": "M4N",
+            "area_label": "Lawrence Park North / Bridle Path / York Mills",
+            "dogs": 543,
+            "cats": 89,
+            "total": 632,
+            "dog_share_pct": 85.92,
+            "cat_share_pct": 14.08,
+            "dog_to_cat_ratio": 6.1,
+            "year": 2024
+          },
+          {
+            "fsa": "M4N",
+            "area_label": "Lawrence Park North / Bridle Path / York Mills",
+            "dogs": 571,
+            "cats": 108,
+            "total": 679,
+            "dog_share_pct": 84.09,
+            "cat_share_pct": 15.91,
+            "dog_to_cat_ratio": 5.29,
+            "year": 2025
+          },
+          {
+            "fsa": "M4N",
+            "area_label": "Lawrence Park North / Bridle Path / York Mills",
+            "dogs": 560,
+            "cats": 106,
+            "total": 666,
+            "dog_share_pct": 84.08,
+            "cat_share_pct": 15.92,
+            "dog_to_cat_ratio": 5.28,
+            "year": 2026
+          }
+        ],
+        "M5G": [
+          {
+            "fsa": "M5G",
+            "area_label": "Central Bay Street / Discovery District",
+            "dogs": 83,
+            "cats": 75,
+            "total": 158,
+            "dog_share_pct": 52.53,
+            "cat_share_pct": 47.47,
+            "dog_to_cat_ratio": 1.11,
+            "year": 2023
+          },
+          {
+            "fsa": "M5G",
+            "area_label": "Central Bay Street / Discovery District",
+            "dogs": 87,
+            "cats": 78,
+            "total": 165,
+            "dog_share_pct": 52.73,
+            "cat_share_pct": 47.27,
+            "dog_to_cat_ratio": 1.12,
+            "year": 2024
+          },
+          {
+            "fsa": "M5G",
+            "area_label": "Central Bay Street / Discovery District",
+            "dogs": 87,
+            "cats": 93,
+            "total": 180,
+            "dog_share_pct": 48.33,
+            "cat_share_pct": 51.67,
+            "dog_to_cat_ratio": 0.94,
+            "year": 2025
+          },
+          {
+            "fsa": "M5G",
+            "area_label": "Central Bay Street / Discovery District",
+            "dogs": 108,
+            "cats": 121,
+            "total": 229,
+            "dog_share_pct": 47.16,
+            "cat_share_pct": 52.84,
+            "dog_to_cat_ratio": 0.89,
+            "year": 2026
+          }
+        ]
+      }
+    },
+    "cat_majority_fsas_min100": [
+      {
+        "fsa": "M5G",
+        "area_label": "Central Bay Street / Discovery District",
+        "dogs": 108,
+        "cats": 121,
+        "total": 229,
+        "dog_share_pct": 47.16,
+        "cat_share_pct": 52.84,
+        "dog_to_cat_ratio": 0.89
+      },
+      {
+        "fsa": "M3N",
+        "area_label": "Downsview Northwest / Jane and Finch",
+        "dogs": 237,
+        "cats": 247,
+        "total": 484,
+        "dog_share_pct": 48.97,
+        "cat_share_pct": 51.03,
+        "dog_to_cat_ratio": 0.96
+      }
+    ],
+    "top15_dog_heavy_fsas_min100": [
+      {
+        "fsa": "M4N",
+        "area_label": "Lawrence Park North / Bridle Path / York Mills",
+        "dogs": 560,
+        "cats": 106,
+        "total": 666,
+        "dog_share_pct": 84.08,
+        "cat_share_pct": 15.92,
+        "dog_to_cat_ratio": 5.28
+      },
+      {
+        "fsa": "M2L",
+        "area_label": "York Mills / Silver Hills",
+        "dogs": 265,
+        "cats": 53,
+        "total": 318,
+        "dog_share_pct": 83.33,
+        "cat_share_pct": 16.67,
+        "dog_to_cat_ratio": 5.0
+      },
+      {
+        "fsa": "M5M",
+        "area_label": "Bedford Park / Lawrence Manor East",
+        "dogs": 837,
+        "cats": 179,
+        "total": 1016,
+        "dog_share_pct": 82.38,
+        "cat_share_pct": 17.62,
+        "dog_to_cat_ratio": 4.68
+      },
+      {
+        "fsa": "M3B",
+        "area_label": "Don Mills North",
+        "dogs": 258,
+        "cats": 58,
+        "total": 316,
+        "dog_share_pct": 81.65,
+        "cat_share_pct": 18.35,
+        "dog_to_cat_ratio": 4.45
+      },
+      {
+        "fsa": "M5N",
+        "area_label": "Roselawn / Forest Hill North",
+        "dogs": 436,
+        "cats": 100,
+        "total": 536,
+        "dog_share_pct": 81.34,
+        "cat_share_pct": 18.66,
+        "dog_to_cat_ratio": 4.36
+      },
+      {
+        "fsa": "M2P",
+        "area_label": "York Mills West",
+        "dogs": 194,
+        "cats": 46,
+        "total": 240,
+        "dog_share_pct": 80.83,
+        "cat_share_pct": 19.17,
+        "dog_to_cat_ratio": 4.22
+      },
+      {
+        "fsa": "M8X",
+        "area_label": "The Kingsway / Montgomery Road",
+        "dogs": 330,
+        "cats": 79,
+        "total": 409,
+        "dog_share_pct": 80.68,
+        "cat_share_pct": 19.32,
+        "dog_to_cat_ratio": 4.18
+      },
+      {
+        "fsa": "M4W",
+        "area_label": "Rosedale",
+        "dogs": 507,
+        "cats": 134,
+        "total": 641,
+        "dog_share_pct": 79.1,
+        "cat_share_pct": 20.9,
+        "dog_to_cat_ratio": 3.78
+      },
+      {
+        "fsa": "M4V",
+        "area_label": "Summerhill West / Rathnelly / South Hill / Forest Hill SE",
+        "dogs": 635,
+        "cats": 168,
+        "total": 803,
+        "dog_share_pct": 79.08,
+        "cat_share_pct": 20.92,
+        "dog_to_cat_ratio": 3.78
+      },
+      {
+        "fsa": "M4T",
+        "area_label": "Moore Park / Summerhill East",
+        "dogs": 372,
+        "cats": 104,
+        "total": 476,
+        "dog_share_pct": 78.15,
+        "cat_share_pct": 21.85,
+        "dog_to_cat_ratio": 3.58
+      },
+      {
+        "fsa": "M4G",
+        "area_label": "",
+        "dogs": 645,
+        "cats": 181,
+        "total": 826,
+        "dog_share_pct": 78.09,
+        "cat_share_pct": 21.91,
+        "dog_to_cat_ratio": 3.56
+      },
+      {
+        "fsa": "M4L",
+        "area_label": "India Bazaar / The Beaches West",
+        "dogs": 1272,
+        "cats": 357,
+        "total": 1629,
+        "dog_share_pct": 78.08,
+        "cat_share_pct": 21.92,
+        "dog_to_cat_ratio": 3.56
+      },
+      {
+        "fsa": "M4R",
+        "area_label": "",
+        "dogs": 414,
+        "cats": 122,
+        "total": 536,
+        "dog_share_pct": 77.24,
+        "cat_share_pct": 22.76,
+        "dog_to_cat_ratio": 3.39
+      },
+      {
+        "fsa": "M8Y",
+        "area_label": "",
+        "dogs": 537,
+        "cats": 162,
+        "total": 699,
+        "dog_share_pct": 76.82,
+        "cat_share_pct": 23.18,
+        "dog_to_cat_ratio": 3.31
+      },
+      {
+        "fsa": "M4E",
+        "area_label": "",
+        "dogs": 1032,
+        "cats": 312,
+        "total": 1344,
+        "dog_share_pct": 76.79,
+        "cat_share_pct": 23.21,
+        "dog_to_cat_ratio": 3.31
+      }
+    ],
+    "top15_cat_heavy_fsas_min100": [
+      {
+        "fsa": "M5G",
+        "area_label": "Central Bay Street / Discovery District",
+        "dogs": 108,
+        "cats": 121,
+        "total": 229,
+        "dog_share_pct": 47.16,
+        "cat_share_pct": 52.84,
+        "dog_to_cat_ratio": 0.89
+      },
+      {
+        "fsa": "M3N",
+        "area_label": "Downsview Northwest / Jane and Finch",
+        "dogs": 237,
+        "cats": 247,
+        "total": 484,
+        "dog_share_pct": 48.97,
+        "cat_share_pct": 51.03,
+        "dog_to_cat_ratio": 0.96
+      },
+      {
+        "fsa": "M5B",
+        "area_label": "Garden District / Ryerson",
+        "dogs": 256,
+        "cats": 218,
+        "total": 474,
+        "dog_share_pct": 54.01,
+        "cat_share_pct": 45.99,
+        "dog_to_cat_ratio": 1.17
+      },
+      {
+        "fsa": "M1J",
+        "area_label": "Scarborough Village",
+        "dogs": 308,
+        "cats": 261,
+        "total": 569,
+        "dog_share_pct": 54.13,
+        "cat_share_pct": 45.87,
+        "dog_to_cat_ratio": 1.18
+      },
+      {
+        "fsa": "M3J",
+        "area_label": "Northwood Park / York University",
+        "dogs": 223,
+        "cats": 187,
+        "total": 410,
+        "dog_share_pct": 54.39,
+        "cat_share_pct": 45.61,
+        "dog_to_cat_ratio": 1.19
+      },
+      {
+        "fsa": "M1K",
+        "area_label": "Kennedy Park / Ionview / East Birchmount Park",
+        "dogs": 403,
+        "cats": 318,
+        "total": 721,
+        "dog_share_pct": 55.89,
+        "cat_share_pct": 44.11,
+        "dog_to_cat_ratio": 1.27
+      },
+      {
+        "fsa": "M1P",
+        "area_label": "Dorset Park / Wexford Heights / Scarborough Town Centre",
+        "dogs": 393,
+        "cats": 309,
+        "total": 702,
+        "dog_share_pct": 55.98,
+        "cat_share_pct": 44.02,
+        "dog_to_cat_ratio": 1.27
+      },
+      {
+        "fsa": "M3C",
+        "area_label": "Flemingdon Park / Don Mills South",
+        "dogs": 342,
+        "cats": 244,
+        "total": 586,
+        "dog_share_pct": 58.36,
+        "cat_share_pct": 41.64,
+        "dog_to_cat_ratio": 1.4
+      },
+      {
+        "fsa": "M1G",
+        "area_label": "Woburn",
+        "dogs": 282,
+        "cats": 200,
+        "total": 482,
+        "dog_share_pct": 58.51,
+        "cat_share_pct": 41.49,
+        "dog_to_cat_ratio": 1.41
+      },
+      {
+        "fsa": "M4Y",
+        "area_label": "Church and Wellesley",
+        "dogs": 584,
+        "cats": 411,
+        "total": 995,
+        "dog_share_pct": 58.69,
+        "cat_share_pct": 41.31,
+        "dog_to_cat_ratio": 1.42
+      },
+      {
+        "fsa": "M5T",
+        "area_label": "",
+        "dogs": 244,
+        "cats": 171,
+        "total": 415,
+        "dog_share_pct": 58.8,
+        "cat_share_pct": 41.2,
+        "dog_to_cat_ratio": 1.43
+      },
+      {
+        "fsa": "M1L",
+        "area_label": "",
+        "dogs": 393,
+        "cats": 269,
+        "total": 662,
+        "dog_share_pct": 59.37,
+        "cat_share_pct": 40.63,
+        "dog_to_cat_ratio": 1.46
+      },
+      {
+        "fsa": "M1H",
+        "area_label": "",
+        "dogs": 215,
+        "cats": 147,
+        "total": 362,
+        "dog_share_pct": 59.39,
+        "cat_share_pct": 40.61,
+        "dog_to_cat_ratio": 1.46
+      },
+      {
+        "fsa": "M6K",
+        "area_label": "",
+        "dogs": 917,
+        "cats": 601,
+        "total": 1518,
+        "dog_share_pct": 60.41,
+        "cat_share_pct": 39.59,
+        "dog_to_cat_ratio": 1.53
+      },
+      {
+        "fsa": "M3M",
+        "area_label": "",
+        "dogs": 243,
+        "cats": 157,
+        "total": 400,
+        "dog_share_pct": 60.75,
+        "cat_share_pct": 39.25,
+        "dog_to_cat_ratio": 1.55
+      }
+    ],
+    "top10_dog_heavy_fsas_min200": [
+      {
+        "fsa": "M4N",
+        "area_label": "Lawrence Park North / Bridle Path / York Mills",
+        "dogs": 560,
+        "cats": 106,
+        "total": 666,
+        "dog_share_pct": 84.08,
+        "cat_share_pct": 15.92,
+        "dog_to_cat_ratio": 5.28
+      },
+      {
+        "fsa": "M2L",
+        "area_label": "York Mills / Silver Hills",
+        "dogs": 265,
+        "cats": 53,
+        "total": 318,
+        "dog_share_pct": 83.33,
+        "cat_share_pct": 16.67,
+        "dog_to_cat_ratio": 5.0
+      },
+      {
+        "fsa": "M5M",
+        "area_label": "Bedford Park / Lawrence Manor East",
+        "dogs": 837,
+        "cats": 179,
+        "total": 1016,
+        "dog_share_pct": 82.38,
+        "cat_share_pct": 17.62,
+        "dog_to_cat_ratio": 4.68
+      },
+      {
+        "fsa": "M3B",
+        "area_label": "Don Mills North",
+        "dogs": 258,
+        "cats": 58,
+        "total": 316,
+        "dog_share_pct": 81.65,
+        "cat_share_pct": 18.35,
+        "dog_to_cat_ratio": 4.45
+      },
+      {
+        "fsa": "M5N",
+        "area_label": "Roselawn / Forest Hill North",
+        "dogs": 436,
+        "cats": 100,
+        "total": 536,
+        "dog_share_pct": 81.34,
+        "cat_share_pct": 18.66,
+        "dog_to_cat_ratio": 4.36
+      },
+      {
+        "fsa": "M2P",
+        "area_label": "York Mills West",
+        "dogs": 194,
+        "cats": 46,
+        "total": 240,
+        "dog_share_pct": 80.83,
+        "cat_share_pct": 19.17,
+        "dog_to_cat_ratio": 4.22
+      },
+      {
+        "fsa": "M8X",
+        "area_label": "The Kingsway / Montgomery Road",
+        "dogs": 330,
+        "cats": 79,
+        "total": 409,
+        "dog_share_pct": 80.68,
+        "cat_share_pct": 19.32,
+        "dog_to_cat_ratio": 4.18
+      },
+      {
+        "fsa": "M4W",
+        "area_label": "Rosedale",
+        "dogs": 507,
+        "cats": 134,
+        "total": 641,
+        "dog_share_pct": 79.1,
+        "cat_share_pct": 20.9,
+        "dog_to_cat_ratio": 3.78
+      },
+      {
+        "fsa": "M4V",
+        "area_label": "Summerhill West / Rathnelly / South Hill / Forest Hill SE",
+        "dogs": 635,
+        "cats": 168,
+        "total": 803,
+        "dog_share_pct": 79.08,
+        "cat_share_pct": 20.92,
+        "dog_to_cat_ratio": 3.78
+      },
+      {
+        "fsa": "M4T",
+        "area_label": "Moore Park / Summerhill East",
+        "dogs": 372,
+        "cats": 104,
+        "total": 476,
+        "dog_share_pct": 78.15,
+        "cat_share_pct": 21.85,
+        "dog_to_cat_ratio": 3.58
+      }
+    ],
+    "top10_cat_heavy_fsas_min200": [
+      {
+        "fsa": "M5G",
+        "area_label": "Central Bay Street / Discovery District",
+        "dogs": 108,
+        "cats": 121,
+        "total": 229,
+        "dog_share_pct": 47.16,
+        "cat_share_pct": 52.84,
+        "dog_to_cat_ratio": 0.89
+      },
+      {
+        "fsa": "M3N",
+        "area_label": "Downsview Northwest / Jane and Finch",
+        "dogs": 237,
+        "cats": 247,
+        "total": 484,
+        "dog_share_pct": 48.97,
+        "cat_share_pct": 51.03,
+        "dog_to_cat_ratio": 0.96
+      },
+      {
+        "fsa": "M5B",
+        "area_label": "Garden District / Ryerson",
+        "dogs": 256,
+        "cats": 218,
+        "total": 474,
+        "dog_share_pct": 54.01,
+        "cat_share_pct": 45.99,
+        "dog_to_cat_ratio": 1.17
+      },
+      {
+        "fsa": "M1J",
+        "area_label": "Scarborough Village",
+        "dogs": 308,
+        "cats": 261,
+        "total": 569,
+        "dog_share_pct": 54.13,
+        "cat_share_pct": 45.87,
+        "dog_to_cat_ratio": 1.18
+      },
+      {
+        "fsa": "M3J",
+        "area_label": "Northwood Park / York University",
+        "dogs": 223,
+        "cats": 187,
+        "total": 410,
+        "dog_share_pct": 54.39,
+        "cat_share_pct": 45.61,
+        "dog_to_cat_ratio": 1.19
+      },
+      {
+        "fsa": "M1K",
+        "area_label": "Kennedy Park / Ionview / East Birchmount Park",
+        "dogs": 403,
+        "cats": 318,
+        "total": 721,
+        "dog_share_pct": 55.89,
+        "cat_share_pct": 44.11,
+        "dog_to_cat_ratio": 1.27
+      },
+      {
+        "fsa": "M1P",
+        "area_label": "Dorset Park / Wexford Heights / Scarborough Town Centre",
+        "dogs": 393,
+        "cats": 309,
+        "total": 702,
+        "dog_share_pct": 55.98,
+        "cat_share_pct": 44.02,
+        "dog_to_cat_ratio": 1.27
+      },
+      {
+        "fsa": "M3C",
+        "area_label": "Flemingdon Park / Don Mills South",
+        "dogs": 342,
+        "cats": 244,
+        "total": 586,
+        "dog_share_pct": 58.36,
+        "cat_share_pct": 41.64,
+        "dog_to_cat_ratio": 1.4
+      },
+      {
+        "fsa": "M1G",
+        "area_label": "Woburn",
+        "dogs": 282,
+        "cats": 200,
+        "total": 482,
+        "dog_share_pct": 58.51,
+        "cat_share_pct": 41.49,
+        "dog_to_cat_ratio": 1.41
+      },
+      {
+        "fsa": "M4Y",
+        "area_label": "Church and Wellesley",
+        "dogs": 584,
+        "cats": 411,
+        "total": 995,
+        "dog_share_pct": 58.69,
+        "cat_share_pct": 41.31,
+        "dog_to_cat_ratio": 1.42
+      }
+    ],
+    "top10_highest_volume_fsas": [
+      {
+        "fsa": "M5V",
+        "area_label": "CN Tower / King and Spadina / Harbourfront West",
+        "dogs": 1279,
+        "cats": 594,
+        "total": 1873,
+        "dog_share_pct": 68.29,
+        "cat_share_pct": 31.71,
+        "dog_to_cat_ratio": 2.15
+      },
+      {
+        "fsa": "M5A",
+        "area_label": "Regent Park / Harbourfront",
+        "dogs": 1219,
+        "cats": 566,
+        "total": 1785,
+        "dog_share_pct": 68.29,
+        "cat_share_pct": 31.71,
+        "dog_to_cat_ratio": 2.15
+      },
+      {
+        "fsa": "M6P",
+        "area_label": "High Park / The Junction South",
+        "dogs": 1109,
+        "cats": 568,
+        "total": 1677,
+        "dog_share_pct": 66.13,
+        "cat_share_pct": 33.87,
+        "dog_to_cat_ratio": 1.95
+      },
+      {
+        "fsa": "M4L",
+        "area_label": "India Bazaar / The Beaches West",
+        "dogs": 1272,
+        "cats": 357,
+        "total": 1629,
+        "dog_share_pct": 78.08,
+        "cat_share_pct": 21.92,
+        "dog_to_cat_ratio": 3.56
+      },
+      {
+        "fsa": "M4C",
+        "area_label": "Woodbine Heights",
+        "dogs": 1043,
+        "cats": 548,
+        "total": 1591,
+        "dog_share_pct": 65.56,
+        "cat_share_pct": 34.44,
+        "dog_to_cat_ratio": 1.9
+      },
+      {
+        "fsa": "M6H",
+        "area_label": "",
+        "dogs": 968,
+        "cats": 603,
+        "total": 1571,
+        "dog_share_pct": 61.62,
+        "cat_share_pct": 38.38,
+        "dog_to_cat_ratio": 1.61
+      },
+      {
+        "fsa": "M2N",
+        "area_label": "",
+        "dogs": 991,
+        "cats": 550,
+        "total": 1541,
+        "dog_share_pct": 64.31,
+        "cat_share_pct": 35.69,
+        "dog_to_cat_ratio": 1.8
+      },
+      {
+        "fsa": "M6K",
+        "area_label": "",
+        "dogs": 917,
+        "cats": 601,
+        "total": 1518,
+        "dog_share_pct": 60.41,
+        "cat_share_pct": 39.59,
+        "dog_to_cat_ratio": 1.53
+      },
+      {
+        "fsa": "M4J",
+        "area_label": "",
+        "dogs": 1017,
+        "cats": 413,
+        "total": 1430,
+        "dog_share_pct": 71.12,
+        "cat_share_pct": 28.88,
+        "dog_to_cat_ratio": 2.46
+      },
+      {
+        "fsa": "M6S",
+        "area_label": "",
+        "dogs": 1006,
+        "cats": 390,
+        "total": 1396,
+        "dog_share_pct": 72.06,
+        "cat_share_pct": 27.94,
+        "dog_to_cat_ratio": 2.58
+      }
+    ]
+  },
+  "breed_data_trap_audit": {
+    "summary": "Do NOT report 2026 breed rankings without auditing dropdown defaults. In 2026, AIREDALE TERR jumped from rank #87 (68 dogs, 0.14%) in 2025 to rank #3 (2,646 dogs, 5.46%) in 2026 (38.91x). In the same year, ABYSSINIAN jumped from rank #17 (33 cats, 0.16%) to rank #4 (1,089 cats, 4.9%) (33.0x). Both are consistent with alphabetical-first default selections in an online pet-licensing form dropdown (a licensing-form UI artifact that distorts reported breed popularity).",
+    "airedale_terrier_by_year": [
+      {
+        "year": 2023,
+        "rank": 81,
+        "count": 71,
+        "species_total": 44422,
+        "share_pct": 0.16,
+        "yoy_multiplier": null
+      },
+      {
+        "year": 2024,
+        "rank": 90,
+        "count": 61,
+        "species_total": 44303,
+        "share_pct": 0.14,
+        "yoy_multiplier": 0.86
+      },
+      {
+        "year": 2025,
+        "rank": 87,
+        "count": 68,
+        "species_total": 47240,
+        "share_pct": 0.14,
+        "yoy_multiplier": 1.11
+      },
+      {
+        "year": 2026,
+        "rank": 3,
+        "count": 2646,
+        "species_total": 48501,
+        "share_pct": 5.46,
+        "yoy_multiplier": 38.91
+      }
+    ],
+    "abyssinian_by_year": [
+      {
+        "year": 2023,
+        "rank": 18,
+        "count": 22,
+        "species_total": 17534,
+        "share_pct": 0.13,
+        "yoy_multiplier": null
+      },
+      {
+        "year": 2024,
+        "rank": 18,
+        "count": 26,
+        "species_total": 17925,
+        "share_pct": 0.15,
+        "yoy_multiplier": 1.18
+      },
+      {
+        "year": 2025,
+        "rank": 17,
+        "count": 33,
+        "species_total": 20472,
+        "share_pct": 0.16,
+        "yoy_multiplier": 1.27
+      },
+      {
+        "year": 2026,
+        "rank": 4,
+        "count": 1089,
+        "species_total": 22214,
+        "share_pct": 4.9,
+        "yoy_multiplier": 33.0
+      }
+    ],
+    "net_growth_distortion_prior_to_latest": {
+      "dogs_total_change": 1261,
+      "airedale_change": 2578,
+      "non_airedale_dogs_prior": 47172,
+      "non_airedale_dogs_latest": 45855,
+      "non_airedale_dogs_change": -1317,
+      "non_airedale_dogs_change_pct": -2.79,
+      "cats_total_change": 1742,
+      "abyssinian_change": 1056,
+      "abyssinian_share_of_net_cat_growth_pct": 60.62,
+      "non_abyssinian_cats_prior": 20439,
+      "non_abyssinian_cats_latest": 21125,
+      "non_abyssinian_cats_change": 686,
+      "non_abyssinian_cats_change_pct": 3.36
+    },
+    "alphabetical_first_dog_breeds_latest": [
+      {
+        "primary_breed": "AFFENPINSCHER",
+        "count": 5,
+        "share_pct": 0.01,
+        "popularity_rank": 211
+      },
+      {
+        "primary_breed": "AFGHAN HOUND",
+        "count": 1,
+        "share_pct": 0.0,
+        "popularity_rank": 356
+      },
+      {
+        "primary_breed": "AFRICANIS",
+        "count": 1,
+        "share_pct": 0.0,
+        "popularity_rank": 359
+      },
+      {
+        "primary_breed": "AIREDALE TERR",
+        "count": 2646,
+        "share_pct": 5.46,
+        "popularity_rank": 3
+      },
+      {
+        "primary_breed": "AKBASH",
+        "count": 7,
+        "share_pct": 0.01,
+        "popularity_rank": 192
+      },
+      {
+        "primary_breed": "AKITA",
+        "count": 84,
+        "share_pct": 0.17,
+        "popularity_rank": 71
+      },
+      {
+        "primary_breed": "ALASK KLEE KAI",
+        "count": 17,
+        "share_pct": 0.04,
+        "popularity_rank": 149
+      },
+      {
+        "primary_breed": "ALASK MALAMUT",
+        "count": 1,
+        "share_pct": 0.0,
+        "popularity_rank": 442
+      }
+    ],
+    "alphabetical_first_cat_breeds_latest": [
+      {
+        "primary_breed": "ABYSSINIAN",
+        "count": 1089,
+        "share_pct": 4.9,
+        "popularity_rank": 4
+      },
+      {
+        "primary_breed": "AMER CURL LH",
+        "count": 1,
+        "share_pct": 0.0,
+        "popularity_rank": 56
+      },
+      {
+        "primary_breed": "AMER CURL SH",
+        "count": 6,
+        "share_pct": 0.03,
+        "popularity_rank": 33
+      },
+      {
+        "primary_breed": "AMER SH",
+        "count": 181,
+        "share_pct": 0.81,
+        "popularity_rank": 11
+      },
+      {
+        "primary_breed": "AMER WIREHAIR",
+        "count": 2,
+        "share_pct": 0.01,
+        "popularity_rank": 47
+      },
+      {
+        "primary_breed": "ANGORA",
+        "count": 3,
+        "share_pct": 0.01,
+        "popularity_rank": 38
+      },
+      {
+        "primary_breed": "ASH",
+        "count": 1,
+        "share_pct": 0.0,
+        "popularity_rank": 57
+      },
+      {
+        "primary_breed": "BALINESE",
+        "count": 11,
+        "share_pct": 0.05,
+        "popularity_rank": 27
+      }
+    ],
+    "biggest_dog_breed_surges_prior_to_latest": [
+      {
+        "primary_breed": "AIREDALE TERR",
+        "prior_year_count": 68,
+        "latest_year_count": 2646,
+        "yoy_diff": 2578,
+        "yoy_multiplier": 38.91
+      },
+      {
+        "primary_breed": "CHIHUAHUA SH",
+        "prior_year_count": 1451,
+        "latest_year_count": 1514,
+        "yoy_diff": 63,
+        "yoy_multiplier": 1.04
+      },
+      {
+        "primary_breed": "SHORT HAIRED CH",
+        "prior_year_count": 3,
+        "latest_year_count": 54,
+        "yoy_diff": 51,
+        "yoy_multiplier": 18.0
+      },
+      {
+        "primary_breed": "AMER BULLDOG",
+        "prior_year_count": 929,
+        "latest_year_count": 978,
+        "yoy_diff": 49,
+        "yoy_multiplier": 1.05
+      },
+      {
+        "primary_breed": "MALTESE",
+        "prior_year_count": 1304,
+        "latest_year_count": 1338,
+        "yoy_diff": 34,
+        "yoy_multiplier": 1.03
+      },
+      {
+        "primary_breed": "POODLE TOY",
+        "prior_year_count": 579,
+        "latest_year_count": 613,
+        "yoy_diff": 34,
+        "yoy_multiplier": 1.06
+      },
+      {
+        "primary_breed": "POMERANIAN",
+        "prior_year_count": 733,
+        "latest_year_count": 760,
+        "yoy_diff": 27,
+        "yoy_multiplier": 1.04
+      },
+      {
+        "primary_breed": "GERM SHEPHERD",
+        "prior_year_count": 2177,
+        "latest_year_count": 2204,
+        "yoy_diff": 27,
+        "yoy_multiplier": 1.01
+      },
+      {
+        "primary_breed": "MINIATURE POODL",
+        "prior_year_count": 11,
+        "latest_year_count": 36,
+        "yoy_diff": 25,
+        "yoy_multiplier": 3.27
+      },
+      {
+        "primary_breed": "BORDER COLLIE",
+        "prior_year_count": 965,
+        "latest_year_count": 989,
+        "yoy_diff": 24,
+        "yoy_multiplier": 1.02
+      }
+    ],
+    "biggest_cat_breed_surges_prior_to_latest": [
+      {
+        "primary_breed": "ABYSSINIAN",
+        "prior_year_count": 33,
+        "latest_year_count": 1089,
+        "yoy_diff": 1056,
+        "yoy_multiplier": 33.0
+      },
+      {
+        "primary_breed": "DOMESTIC SH",
+        "prior_year_count": 15122,
+        "latest_year_count": 15893,
+        "yoy_diff": 771,
+        "yoy_multiplier": 1.05
+      },
+      {
+        "primary_breed": "DOMESTIC MH",
+        "prior_year_count": 1411,
+        "latest_year_count": 1485,
+        "yoy_diff": 74,
+        "yoy_multiplier": 1.05
+      },
+      {
+        "primary_breed": "SIAMESE",
+        "prior_year_count": 330,
+        "latest_year_count": 404,
+        "yoy_diff": 74,
+        "yoy_multiplier": 1.22
+      },
+      {
+        "primary_breed": "PERSIAN",
+        "prior_year_count": 174,
+        "latest_year_count": 213,
+        "yoy_diff": 39,
+        "yoy_multiplier": 1.22
+      },
+      {
+        "primary_breed": "MAINE COON",
+        "prior_year_count": 209,
+        "latest_year_count": 234,
+        "yoy_diff": 25,
+        "yoy_multiplier": 1.12
+      },
+      {
+        "primary_breed": "BREED UNKNOWN",
+        "prior_year_count": 7,
+        "latest_year_count": 11,
+        "yoy_diff": 4,
+        "yoy_multiplier": 1.57
+      },
+      {
+        "primary_breed": "ORIENTAL SH",
+        "prior_year_count": 10,
+        "latest_year_count": 13,
+        "yoy_diff": 3,
+        "yoy_multiplier": 1.3
+      },
+      {
+        "primary_breed": "MUNCHKIN SH",
+        "prior_year_count": 10,
+        "latest_year_count": 13,
+        "yoy_diff": 3,
+        "yoy_multiplier": 1.3
+      },
+      {
+        "primary_breed": "MANX",
+        "prior_year_count": 8,
+        "latest_year_count": 10,
+        "yoy_diff": 2,
+        "yoy_multiplier": 1.25
+      }
+    ],
+    "top15_dog_breeds_latest_raw": [
+      {
+        "rank": 1,
+        "primary_breed": "LABRADOR RETR",
+        "count": 4358,
+        "share_pct": 8.99,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 2,
+        "primary_breed": "GOLDEN RETR",
+        "count": 3728,
+        "share_pct": 7.69,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 3,
+        "primary_breed": "AIREDALE TERR",
+        "count": 2646,
+        "share_pct": 5.46,
+        "is_suspected_dropdown_default": true
+      },
+      {
+        "rank": 4,
+        "primary_breed": "GERM SHEPHERD",
+        "count": 2204,
+        "share_pct": 4.54,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 5,
+        "primary_breed": "SHIH TZU",
+        "count": 1881,
+        "share_pct": 3.88,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 6,
+        "primary_breed": "POODLE MIN",
+        "count": 1678,
+        "share_pct": 3.46,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 7,
+        "primary_breed": "COCKER SPAN",
+        "count": 1668,
+        "share_pct": 3.44,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 8,
+        "primary_breed": "CHIHUAHUA SH",
+        "count": 1514,
+        "share_pct": 3.12,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 9,
+        "primary_breed": "MALTESE",
+        "count": 1338,
+        "share_pct": 2.76,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 10,
+        "primary_breed": "SIBERIAN HUSKY",
+        "count": 1301,
+        "share_pct": 2.68,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 11,
+        "primary_breed": "AUST SHEPHERD",
+        "count": 1243,
+        "share_pct": 2.56,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 12,
+        "primary_breed": "YORKSHIRE TERR",
+        "count": 1057,
+        "share_pct": 2.18,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 13,
+        "primary_breed": "POODLE STND",
+        "count": 1057,
+        "share_pct": 2.18,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 14,
+        "primary_breed": "UNKNOWN",
+        "count": 1040,
+        "share_pct": 2.14,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 15,
+        "primary_breed": "BORDER COLLIE",
+        "count": 989,
+        "share_pct": 2.04,
+        "is_suspected_dropdown_default": false
+      }
+    ],
+    "top15_dog_breeds_prior_baseline": [
+      {
+        "rank": 1,
+        "primary_breed": "LABRADOR RETR",
+        "count": 4489,
+        "share_pct": 9.5
+      },
+      {
+        "rank": 2,
+        "primary_breed": "GOLDEN RETR",
+        "count": 3807,
+        "share_pct": 8.06
+      },
+      {
+        "rank": 3,
+        "primary_breed": "GERM SHEPHERD",
+        "count": 2177,
+        "share_pct": 4.61
+      },
+      {
+        "rank": 4,
+        "primary_breed": "SHIH TZU",
+        "count": 1900,
+        "share_pct": 4.02
+      },
+      {
+        "rank": 5,
+        "primary_breed": "COCKER SPAN",
+        "count": 1809,
+        "share_pct": 3.83
+      },
+      {
+        "rank": 6,
+        "primary_breed": "POODLE MIN",
+        "count": 1724,
+        "share_pct": 3.65
+      },
+      {
+        "rank": 7,
+        "primary_breed": "CHIHUAHUA SH",
+        "count": 1451,
+        "share_pct": 3.07
+      },
+      {
+        "rank": 8,
+        "primary_breed": "MALTESE",
+        "count": 1304,
+        "share_pct": 2.76
+      },
+      {
+        "rank": 9,
+        "primary_breed": "SIBERIAN HUSKY",
+        "count": 1298,
+        "share_pct": 2.75
+      },
+      {
+        "rank": 10,
+        "primary_breed": "AUST SHEPHERD",
+        "count": 1262,
+        "share_pct": 2.67
+      },
+      {
+        "rank": 11,
+        "primary_breed": "POODLE STND",
+        "count": 1113,
+        "share_pct": 2.36
+      },
+      {
+        "rank": 12,
+        "primary_breed": "YORKSHIRE TERR",
+        "count": 1088,
+        "share_pct": 2.3
+      },
+      {
+        "rank": 13,
+        "primary_breed": "UNKNOWN",
+        "count": 1055,
+        "share_pct": 2.23
+      },
+      {
+        "rank": 14,
+        "primary_breed": "BORDER COLLIE",
+        "count": 965,
+        "share_pct": 2.04
+      },
+      {
+        "rank": 15,
+        "primary_breed": "AMER BULLDOG",
+        "count": 929,
+        "share_pct": 1.97
+      }
+    ],
+    "top15_cat_breeds_latest_raw": [
+      {
+        "rank": 1,
+        "primary_breed": "DOMESTIC SH",
+        "count": 15893,
+        "share_pct": 71.54,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 2,
+        "primary_breed": "DOMESTIC MH",
+        "count": 1485,
+        "share_pct": 6.68,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 3,
+        "primary_breed": "DOMESTIC LH",
+        "count": 1393,
+        "share_pct": 6.27,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 4,
+        "primary_breed": "ABYSSINIAN",
+        "count": 1089,
+        "share_pct": 4.9,
+        "is_suspected_dropdown_default": true
+      },
+      {
+        "rank": 5,
+        "primary_breed": "SIAMESE",
+        "count": 404,
+        "share_pct": 1.82,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 6,
+        "primary_breed": "MAINE COON",
+        "count": 234,
+        "share_pct": 1.05,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 7,
+        "primary_breed": "RAGDOLL",
+        "count": 227,
+        "share_pct": 1.02,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 8,
+        "primary_breed": "PERSIAN",
+        "count": 213,
+        "share_pct": 0.96,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 9,
+        "primary_breed": "BRITISH SH",
+        "count": 191,
+        "share_pct": 0.86,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 10,
+        "primary_breed": "BENGAL",
+        "count": 190,
+        "share_pct": 0.86,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 11,
+        "primary_breed": "AMER SH",
+        "count": 181,
+        "share_pct": 0.81,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 12,
+        "primary_breed": "RUSSIAN BLUE",
+        "count": 124,
+        "share_pct": 0.56,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 13,
+        "primary_breed": "SCOTTISH FOLD",
+        "count": 116,
+        "share_pct": 0.52,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 14,
+        "primary_breed": "HIMALAYAN",
+        "count": 84,
+        "share_pct": 0.38,
+        "is_suspected_dropdown_default": false
+      },
+      {
+        "rank": 15,
+        "primary_breed": "BOMBAY",
+        "count": 47,
+        "share_pct": 0.21,
+        "is_suspected_dropdown_default": false
+      }
+    ],
+    "top15_cat_breeds_prior_baseline": [
+      {
+        "rank": 1,
+        "primary_breed": "DOMESTIC SH",
+        "count": 15122,
+        "share_pct": 73.87
+      },
+      {
+        "rank": 2,
+        "primary_breed": "DOMESTIC LH",
+        "count": 1456,
+        "share_pct": 7.11
+      },
+      {
+        "rank": 3,
+        "primary_breed": "DOMESTIC MH",
+        "count": 1411,
+        "share_pct": 6.89
+      },
+      {
+        "rank": 4,
+        "primary_breed": "SIAMESE",
+        "count": 330,
+        "share_pct": 1.61
+      },
+      {
+        "rank": 5,
+        "primary_breed": "RAGDOLL",
+        "count": 239,
+        "share_pct": 1.17
+      },
+      {
+        "rank": 6,
+        "primary_breed": "BENGAL",
+        "count": 224,
+        "share_pct": 1.09
+      },
+      {
+        "rank": 7,
+        "primary_breed": "AMER SH",
+        "count": 218,
+        "share_pct": 1.06
+      },
+      {
+        "rank": 8,
+        "primary_breed": "BRITISH SH",
+        "count": 213,
+        "share_pct": 1.04
+      },
+      {
+        "rank": 9,
+        "primary_breed": "MAINE COON",
+        "count": 209,
+        "share_pct": 1.02
+      },
+      {
+        "rank": 10,
+        "primary_breed": "PERSIAN",
+        "count": 174,
+        "share_pct": 0.85
+      },
+      {
+        "rank": 11,
+        "primary_breed": "SCOTTISH FOLD",
+        "count": 144,
+        "share_pct": 0.7
+      },
+      {
+        "rank": 12,
+        "primary_breed": "RUSSIAN BLUE",
+        "count": 142,
+        "share_pct": 0.69
+      },
+      {
+        "rank": 13,
+        "primary_breed": "HIMALAYAN",
+        "count": 86,
+        "share_pct": 0.42
+      },
+      {
+        "rank": 14,
+        "primary_breed": "BOMBAY",
+        "count": 70,
+        "share_pct": 0.34
+      },
+      {
+        "rank": 15,
+        "primary_breed": "DEVON REX",
+        "count": 43,
+        "share_pct": 0.21
+      }
+    ],
+    "secondary_label_fragmentation_note": "Minor breed-code fragmentation also appears in 2026: SHORT HAIRED CH rose from 3 to 54 alongside CHIHUAHUA SH (1,514), and MINIATURE POODL rose from 11 to 36 alongside POODLE MIN (1,678)."
+  },
+  "caveats": [
+    "Licensed pets only: City of Toronto pet licensing data captures legally licensed dogs and cats only. Indoor cats and unlicensed pets are substantially underrepresented, so the citywide 68.59% dog vs. 31.41% cat split reflects licensing compliance alongside ownership.",
+    "Breed dropdown-default trap (2026): AIREDALE TERR jumped 38.91x from 68 dogs (rank #87, 0.14%) in 2025 to 2,646 dogs (rank #3, 5.46%) in 2026, and ABYSSINIAN jumped 33.00x from 33 cats (rank #17, 0.16%) to 1,089 cats (rank #4, 4.90%). Never report these as genuine breed popularity trends; use 2025 as the clean breed baseline or flag them explicitly as alphabetical form-dropdown artifacts.",
+    "Top-200 name truncation: licensed-dog-and-cat-names publishes only the top 200 dog names and top 200 cat names per year. Combined name counts sum only counts appearing inside each species' top-200 table.",
+    "Postal FSA geography: 3-character Forward Sortation Areas (FSAs) are Canada Post delivery zones with boundaries that differ from official City of Toronto neighbourhood and ward boundaries. Non-Toronto and blank FSAs are excluded from FSA rankings.",
+    "Privacy guardrail: Both City datasets contain only aggregate or anonymized licensing records with no owner names or street addresses."
+  ]
+}

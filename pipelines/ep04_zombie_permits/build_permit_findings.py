@@ -24,7 +24,7 @@ import hashlib
 import json
 import re
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -56,6 +56,12 @@ WARD_NAMES_RAW_FILENAME = "25_ward_names_numbers.xlsx"
 
 PROJ_STEM_RE = re.compile(r"^(\d{2}\s+\d{6})")
 WARD_GRID_RE = re.compile(r"^([A-Z])(\d{2})(\d{2})$")
+ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+FSA_RE = re.compile(r"^[A-Z]\d[A-Z]$")
+
+OLDEST_PERMIT_MIN_YEAR = 1970
+OLDEST_PERMIT_MIN_AGE_YEARS = 15.0
+OLDEST_PERMIT_MAX_AGE_YEARS = 75.0
 
 
 def sha256_file(path: Path) -> str:
@@ -162,6 +168,79 @@ def build_anonymized_descriptor(
         loc_parts.append(f"FSA {postal_fsa}")
     loc_text = ", ".join(loc_parts) if loc_parts else "Toronto (location redacted)"
     return f"{struct_label} - {work_label} in {loc_text} (street address anonymized)"
+
+
+def _build_dynamic_caveats(
+    *,
+    pre20_df: pd.DataFrame,
+    pre_2020: int,
+    iss_act_stats: dict[str, Any],
+    iss_comb_stats: dict[str, Any],
+    units_created_raw: int,
+    units_created_proj_dedup: int,
+    units_created_pre2020_proj: int,
+    units_created_addr_floor: int,
+    units_created_geoid_floor: int,
+    oldest_active_permit: dict[str, Any],
+    act: pd.DataFrame,
+    legacy_ward_rows: int,
+) -> list[str]:
+    inspection_pct = pct(int((pre20_df["STATUS"] == "Inspection").sum()), pre_2020)
+    pre20_unit_share = pct(units_created_pre2020_proj, units_created_proj_dedup)
+
+    oldest_year = oldest_active_permit["application_date"][:4]
+    loc_parts: list[str] = []
+    if oldest_active_permit.get("ward_number") is not None and oldest_active_permit.get("ward_name"):
+        loc_parts.append(f"Ward {oldest_active_permit['ward_number']} ({oldest_active_permit['ward_name']})")
+    if oldest_active_permit.get("postal_fsa"):
+        loc_parts.append(f"3-character postal FSA ({oldest_active_permit['postal_fsa']})")
+    if len(loc_parts) == 2:
+        oldest_loc_desc = f"{loc_parts[0]}, and {loc_parts[1]}"
+    elif len(loc_parts) == 1:
+        oldest_loc_desc = loc_parts[0]
+    else:
+        oldest_loc_desc = "anonymized location metadata"
+
+    dec25_mask = (act["app_year"] < 2000) & (act["iss_dt"].dt.month == 12) & (act["iss_dt"].dt.day == 25)
+    dec25_dates = sorted({str(ts.date()) for ts in act.loc[dec25_mask, "iss_dt"].dropna()})
+    if dec25_dates:
+        sample_dates = ", ".join(dec25_dates[:3])
+        legacy_caveat = (
+            f"Legacy dates and codes: pre-amalgamation Dec 25 issued dates in active legacy rows "
+            f"({sample_dates}) likely reflect database migration placeholders; "
+            f"{legacy_ward_rows:,} active rows retain legacy WARD_GRID ward numbers above 25."
+        )
+    else:
+        legacy_caveat = (
+            f"Legacy dates and codes: {legacy_ward_rows:,} active rows retain legacy WARD_GRID ward numbers above 25."
+        )
+
+    return [
+        (
+            f"Open permits are unclosed administrative files, not necessarily active construction sites. "
+            f"{inspection_pct:.2f}% of pre-2020 active permits sit in Inspection status, where construction "
+            f"may have finished years ago without a final closure sign-off."
+        ),
+        (
+            f"Survivorship bias: measuring 2025-2026 issuance wait times from active permits alone gives a "
+            f"{iss_act_stats['median_days']:.1f}-day median ({iss_act_stats['p90_days']:.1f}-day p90), "
+            f"whereas combining active and cleared permits lowers the true median to "
+            f"{iss_comb_stats['median_days']:.1f} days ({iss_comb_stats['p90_days']:.1f}-day p90)."
+        ),
+        (
+            f"Residential unit deduplication: summing raw active permit rows yields {units_created_raw:,} "
+            f"dwelling units created; project-stem deduplication yields {units_created_proj_dedup:,} "
+            f"(of which {pre20_unit_share:.2f}% belong to pre-2020 applications). Address-level and "
+            f"GEO_ID-level floors are lower ({units_created_addr_floor:,} and {units_created_geoid_floor:,}) "
+            f"because some master-planned multi-tower sites share one GEO_ID while some revised "
+            f"re-applications also reuse a GEO_ID."
+        ),
+        (
+            f"Privacy guardrail: private residential street addresses are stripped from all outputs. "
+            f"The {oldest_year} oldest active permit is reported only by permit metadata, {oldest_loc_desc}."
+        ),
+        legacy_caveat,
+    ]
 
 
 def build_findings(refresh: bool = False) -> tuple[dict[str, Any], list[dict[str, str]]]:
@@ -345,8 +424,10 @@ def build_findings(refresh: bool = False) -> tuple[dict[str, Any], list[dict[str
     pre_2015 = int((act["app_year"] < 2015).sum())
     pre_2010 = int((act["app_year"] < 2010).sum())
 
+    min_app_year = int(act["app_dt"].min().year) if act["app_dt"].notna().any() else 1999
+    pre_2000_label = f"Pre-2000 ({min_app_year}-1999)" if min_app_year < 2000 else "Pre-2000"
     age_cohorts = [
-        {"cohort": "Pre-2000 (1987-1999)", "active_permits": pre_2000, "share_pct": pct(pre_2000, act_rows)},
+        {"cohort": pre_2000_label, "active_permits": pre_2000, "share_pct": pct(pre_2000, act_rows)},
         {"cohort": "2000-2009", "active_permits": y2000_2009, "share_pct": pct(y2000_2009, act_rows)},
         {"cohort": "2010-2014", "active_permits": y2010_2014, "share_pct": pct(y2010_2014, act_rows)},
         {"cohort": "2015-2019", "active_permits": y2015_2019, "share_pct": pct(y2015_2019, act_rows)},
@@ -431,7 +512,9 @@ def build_findings(refresh: bool = False) -> tuple[dict[str, Any], list[dict[str
             }
         )
 
-    oldest_1987 = oldest_anonymized[0]
+    if not oldest_anonymized:
+        raise RuntimeError("No active permits with valid APPLICATION_DATE found")
+    oldest_active_permit = oldest_anonymized[0]
 
     # Survivorship bias analysis: wait time (app -> issued) for permits ISSUED in 2025-2026
     act_iss_2526 = act[
@@ -649,7 +732,7 @@ def build_findings(refresh: bool = False) -> tuple[dict[str, Any], list[dict[str
             "active_dwelling_units_created_pre_2020_pct": pct(units_created_pre2020_proj, units_created_proj_dedup),
             "active_dwelling_units_lost_project_dedup": units_lost_proj_dedup,
         },
-        "oldest_active_permit_anonymized": oldest_1987,
+        "oldest_active_permit_anonymized": oldest_active_permit,
         "oldest_10_active_permits_anonymized": oldest_anonymized,
         "survivorship_bias_audit": {
             "explanation": (
@@ -742,13 +825,20 @@ def build_findings(refresh: bool = False) -> tuple[dict[str, Any], list[dict[str
             "non_numeric_est_const_cost_rows": non_numeric_cost_rows,
             "active_est_const_cost_valid_sum_billions": active_cost_sum_billions,
         },
-        "caveats": [
-            "Open permits are unclosed administrative files, not necessarily active construction sites. 72.46% of pre-2020 active permits sit in Inspection status, where construction may have finished years ago without a final closure sign-off.",
-            "Survivorship bias: measuring 2025-2026 issuance wait times from active permits alone gives a 32.0-day median (210.0-day p90), whereas combining active and cleared permits lowers the true median to 28.0 days (164.0-day p90).",
-            "Residential unit deduplication: summing raw active permit rows yields 282,356 dwelling units created; project-stem deduplication yields 278,358 (of which 55.71% belong to pre-2020 applications). Address-level and GEO_ID-level floors are lower (243,843 and 235,760) because some master-planned multi-tower sites share one GEO_ID while some revised re-applications also reuse a GEO_ID.",
-            "Privacy guardrail: private residential street addresses are stripped from all outputs. The 1987 oldest active permit is reported only by permit metadata, Ward 16 (Don Valley East), and 3-character postal FSA (M3A).",
-            "Legacy dates and codes: the 1987-12-25 issued date on the oldest active permit (and 1989-12-25 on another legacy North York permit) likely reflects a pre-amalgamation database migration placeholder; 293 active rows retain legacy WARD_GRID ward numbers above 25.",
-        ],
+        "caveats": _build_dynamic_caveats(
+            pre20_df=pre20_df,
+            pre_2020=pre_2020,
+            iss_act_stats=iss_act_stats,
+            iss_comb_stats=iss_comb_stats,
+            units_created_raw=units_created_raw,
+            units_created_proj_dedup=units_created_proj_dedup,
+            units_created_pre2020_proj=units_created_pre2020_proj,
+            units_created_addr_floor=units_created_addr_floor,
+            units_created_geoid_floor=units_created_geoid_floor,
+            oldest_active_permit=oldest_active_permit,
+            act=act,
+            legacy_ward_rows=legacy_ward_rows,
+        ),
     }
 
     return findings, pii_blocklist
@@ -947,12 +1037,114 @@ def render_markdown(f: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def parse_iso_date(value: Any, field_name: str) -> date:
+    if not isinstance(value, str) or not ISO_DATE_RE.match(value):
+        raise AssertionError(f"Invalid ISO date format for {field_name}: {value!r}")
+    try:
+        return datetime.strptime(value, "%Y-%m-%d").date()
+    except ValueError as exc:
+        raise AssertionError(f"Invalid calendar date for {field_name}: {value!r}") from exc
+
+
+def load_archival_receipt(path: Path) -> dict[str, Any] | None:
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def compare_with_archival_receipt(
+    findings: dict[str, Any],
+    archival_receipt: dict[str, Any] | None,
+) -> dict[str, Any]:
+    curr_pull_date = findings.get("episode", {}).get("pull_date")
+    if archival_receipt is None:
+        return {
+            "has_archival_receipt": False,
+            "archival_pull_date": None,
+            "current_pull_date": curr_pull_date,
+            "drifted": False,
+            "oldest_permit_changed": False,
+            "oldest_permit_drift": None,
+            "metric_deltas": {},
+            "notes": [],
+        }
+
+    prev_pull_date = archival_receipt.get("episode", {}).get("pull_date")
+    prev_old = archival_receipt.get("oldest_active_permit_anonymized") or {}
+    curr_old = findings["oldest_active_permit_anonymized"]
+
+    oldest_permit_changed = any(
+        prev_old.get(k) != curr_old.get(k)
+        for k in ("permit_num", "application_date", "ward_number", "ward_name")
+    )
+
+    oldest_permit_drift: dict[str, Any] | None = None
+    notes: list[str] = []
+    if oldest_permit_changed:
+        shift_days: int | None = None
+        prev_date_str = prev_old.get("application_date")
+        curr_date_str = curr_old.get("application_date")
+        if isinstance(prev_date_str, str) and ISO_DATE_RE.match(prev_date_str):
+            try:
+                prev_dt = datetime.strptime(prev_date_str, "%Y-%m-%d").date()
+                curr_dt = datetime.strptime(curr_date_str, "%Y-%m-%d").date()
+                shift_days = (curr_dt - prev_dt).days
+            except ValueError:
+                shift_days = None
+        oldest_permit_drift = {
+            "previous_permit_num": prev_old.get("permit_num"),
+            "current_permit_num": curr_old.get("permit_num"),
+            "previous_application_date": prev_date_str,
+            "current_application_date": curr_date_str,
+            "previous_ward_number": prev_old.get("ward_number"),
+            "current_ward_number": curr_old.get("ward_number"),
+            "previous_ward_name": prev_old.get("ward_name"),
+            "current_ward_name": curr_old.get("ward_name"),
+            "application_date_shift_days": shift_days,
+        }
+        shift_label = f" ({shift_days:+d} days)" if shift_days is not None else ""
+        notes.append(
+            f"Oldest active permit shifted from {prev_old.get('permit_num')} "
+            f"({prev_date_str}) to {curr_old.get('permit_num')} ({curr_date_str}){shift_label}."
+        )
+
+    prev_hm = archival_receipt.get("headline_metrics") or {}
+    curr_hm = findings["headline_metrics"]
+    metric_deltas: dict[str, int] = {}
+    for key in (
+        "active_permits_total",
+        "cleared_permits_combined_dedup",
+        "active_pre_2020_count",
+        "active_pre_2000_count",
+    ):
+        prev_val = prev_hm.get(key)
+        curr_val = curr_hm.get(key)
+        if isinstance(prev_val, int) and isinstance(curr_val, int):
+            metric_deltas[key] = curr_val - prev_val
+
+    if any(delta != 0 for delta in metric_deltas.values()):
+        delta_parts = [f"{k}={v:+d}" for k, v in metric_deltas.items() if v != 0]
+        notes.append("Headline metric deltas vs archival receipt: " + ", ".join(delta_parts) + ".")
+
+    return {
+        "has_archival_receipt": True,
+        "archival_pull_date": prev_pull_date,
+        "current_pull_date": curr_pull_date,
+        "drifted": oldest_permit_changed or any(v != 0 for v in metric_deltas.values()),
+        "oldest_permit_changed": oldest_permit_changed,
+        "oldest_permit_drift": oldest_permit_drift,
+        "metric_deltas": metric_deltas,
+        "notes": notes,
+    }
+
+
 def verify_findings(
     findings: dict[str, Any],
     json_text: str,
     md_text: str,
     pii_blocklist: list[dict[str, str]],
-) -> None:
+    archival_receipt: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     hm = findings["headline_metrics"]
     sb = findings["survivorship_bias_audit"]
     ud = findings["dwelling_unit_deduplication"]["active_permits"]
@@ -979,42 +1171,150 @@ def verify_findings(
         == ud["project_stem_dedup_units_created"]
     ), "Pre-2020 + 2020+ unit split does not sum to project-deduplicated total"
 
-    # 4. Oldest 1987 permit verification
+    # 4. Oldest active permit live-drift validation and structural invariants
+    pull_date = parse_iso_date(findings["episode"]["pull_date"], "episode.pull_date")
+    oldest_list = findings["oldest_10_active_permits_anonymized"]
+    assert isinstance(oldest_list, list) and 1 <= len(oldest_list) <= 10, (
+        f"Expected 1 to 10 oldest active permits, got {type(oldest_list).__name__} len={len(oldest_list) if isinstance(oldest_list, list) else 'N/A'}"
+    )
     old = findings["oldest_active_permit_anonymized"]
-    assert old["application_date"].startswith("1987-"), f"Unexpected oldest permit date: {old['application_date']}"
-    assert old["ward_number"] == 16 and old["ward_name"] == "Don Valley East"
+    assert old == oldest_list[0], "oldest_active_permit_anonymized must equal oldest_10_active_permits_anonymized[0]"
+
+    old_app_date = parse_iso_date(old.get("application_date"), "oldest_active_permit_anonymized.application_date")
+    assert OLDEST_PERMIT_MIN_YEAR <= old_app_date.year, (
+        f"Oldest active permit date predates Toronto archive floor ({OLDEST_PERMIT_MIN_YEAR}): {old['application_date']}"
+    )
+    assert old_app_date <= pull_date, (
+        f"Oldest active permit date {old['application_date']} is after pull_date {pull_date.isoformat()}"
+    )
+
+    active_min_date = findings["sources"]["active_permits"]["application_date_window"]["min"]
+    assert old["application_date"] == active_min_date, (
+        f"Oldest active permit date {old['application_date']} != active_permits min {active_min_date}"
+    )
+
+    expected_age_days = (pull_date - old_app_date).days
+    assert isinstance(old.get("age_days"), int) and old["age_days"] == expected_age_days, (
+        f"Oldest active permit age_days mismatch: {old.get('age_days')} != {expected_age_days}"
+    )
+    assert isinstance(old.get("age_years"), (int, float)), f"Invalid oldest permit age_years: {old.get('age_years')!r}"
+    assert OLDEST_PERMIT_MIN_AGE_YEARS <= float(old["age_years"]) <= OLDEST_PERMIT_MAX_AGE_YEARS, (
+        f"Oldest active permit age_years out of expected multi-decade zombie bounds "
+        f"[{OLDEST_PERMIT_MIN_AGE_YEARS}, {OLDEST_PERMIT_MAX_AGE_YEARS}]: {old['age_years']}"
+    )
+    assert abs(float(old["age_years"]) - round(expected_age_days / 365.25, 2)) <= 0.01, (
+        f"Oldest active permit age_years inconsistent with age_days: {old['age_years']} vs {expected_age_days}"
+    )
+
+    prev_sort_key: tuple[str, str] | None = None
+    for idx, item in enumerate(oldest_list):
+        item_app_date = parse_iso_date(
+            item.get("application_date"),
+            f"oldest_10_active_permits_anonymized[{idx}].application_date",
+        )
+        assert OLDEST_PERMIT_MIN_YEAR <= item_app_date.year and item_app_date <= pull_date, (
+            f"Oldest list item {idx} application_date out of bounds: {item['application_date']}"
+        )
+        if item.get("issued_date") is not None:
+            item_iss_date = parse_iso_date(
+                item["issued_date"],
+                f"oldest_10_active_permits_anonymized[{idx}].issued_date",
+            )
+            assert OLDEST_PERMIT_MIN_YEAR <= item_iss_date.year and item_iss_date <= pull_date, (
+                f"Oldest list item {idx} issued_date out of bounds: {item['issued_date']}"
+            )
+        assert isinstance(item.get("permit_num"), str) and item["permit_num"].strip(), (
+            f"Oldest list item {idx} missing permit_num"
+        )
+        assert isinstance(item.get("status"), str) and item["status"].strip(), (
+            f"Oldest list item {idx} missing status"
+        )
+        assert isinstance(item.get("anonymized_descriptor"), str) and item["anonymized_descriptor"].strip(), (
+            f"Oldest list item {idx} missing anonymized_descriptor"
+        )
+        wn = item.get("ward_number")
+        wname = item.get("ward_name")
+        if wn is None:
+            assert wname is None, f"Oldest list item {idx} has ward_name without ward_number: {wname!r}"
+        else:
+            assert isinstance(wn, int) and 1 <= wn <= 25, f"Oldest list item {idx} invalid ward_number: {wn!r}"
+            assert isinstance(wname, str) and wname.strip(), f"Oldest list item {idx} missing ward_name for ward {wn}"
+        fsa = item.get("postal_fsa")
+        if fsa:
+            assert isinstance(fsa, str) and FSA_RE.match(fsa), f"Oldest list item {idx} invalid postal_fsa: {fsa!r}"
+        sort_key = (item["application_date"], item["permit_num"])
+        if prev_sort_key is not None:
+            assert prev_sort_key <= sort_key, (
+                f"oldest_10_active_permits_anonymized not sorted at index {idx}: {prev_sort_key} > {sort_key}"
+            )
+        prev_sort_key = sort_key
 
     # 5. Strict zero-PII leakage check across BOTH JSON and Markdown outputs
     upper_json = json_text.upper()
     upper_md = md_text.upper()
+    ward_names_upper = [
+        str(w.get("ward_name", "")).upper()
+        for w in findings.get("active_backlog_breakdown", {}).get("by_ward_25_model", [])
+    ]
+    # Check street names against non-ward fields of oldest permits even if a street shares a ward name.
+    sanitized_oldest = []
+    for item in oldest_list:
+        cleaned = {k: v for k, v in item.items() if k != "ward_name"}
+        wname = item.get("ward_name")
+        if wname and isinstance(cleaned.get("anonymized_descriptor"), str):
+            cleaned["anonymized_descriptor"] = cleaned["anonymized_descriptor"].replace(wname, "")
+        sanitized_oldest.append(cleaned)
+    oldest_non_ward_upper = json.dumps(sanitized_oldest).upper()
     for entry in pii_blocklist:
         addr = entry["street_address"]
         sname = entry["street_name"]
         assert addr not in upper_json, f"PII leak detected in JSON: {addr}"
         assert addr not in upper_md, f"PII leak detected in Markdown: {addr}"
         if len(sname) >= 5:
-            assert sname not in upper_json, f"Street name leak detected in JSON: {sname}"
-            assert sname not in upper_md, f"Street name leak detected in Markdown: {sname}"
+            collides_with_ward = any(sname in wn for wn in ward_names_upper)
+            if collides_with_ward:
+                assert sname not in oldest_non_ward_upper, f"Street name leak detected in permit fields: {sname}"
+            else:
+                assert sname not in upper_json, f"Street name leak detected in JSON: {sname}"
+                assert sname not in upper_md, f"Street name leak detected in Markdown: {sname}"
 
     # 6. Attribution check
     assert ATTRIBUTION in json_text and ATTRIBUTION in md_text
+
+    # 7. Structured archival receipt comparison (reports live drift without failing on closed legacy permits)
+    return compare_with_archival_receipt(findings, archival_receipt)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build EP04 Toronto Building Permits findings.")
     parser.add_argument("--refresh", action="store_true", help="Re-download raw CKAN files.")
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=FINDINGS_DIR,
+        help="Directory to write ep04_zombie_permits.{json,md} (defaults to findings/).",
+    )
     args = parser.parse_args()
+
+    archival_path = FINDINGS_DIR / "ep04_zombie_permits.json"
+    archival_receipt = load_archival_receipt(archival_path)
 
     findings, pii_blocklist = build_findings(refresh=args.refresh)
 
-    FINDINGS_DIR.mkdir(parents=True, exist_ok=True)
-    json_path = FINDINGS_DIR / "ep04_zombie_permits.json"
-    md_path = FINDINGS_DIR / "ep04_zombie_permits.md"
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    json_path = args.output_dir / "ep04_zombie_permits.json"
+    md_path = args.output_dir / "ep04_zombie_permits.md"
 
     json_text = json.dumps(findings, indent=2) + "\n"
     md_text = render_markdown(findings)
 
-    verify_findings(findings, json_text, md_text, pii_blocklist)
+    drift_report = verify_findings(
+        findings,
+        json_text,
+        md_text,
+        pii_blocklist,
+        archival_receipt=archival_receipt,
+    )
 
     json_path.write_text(json_text, encoding="utf-8")
     md_path.write_text(md_text, encoding="utf-8")
@@ -1022,6 +1322,9 @@ def main() -> None:
     hm = findings["headline_metrics"]
     print(f"Wrote {json_path} ({len(json_text):,} bytes)")
     print(f"Wrote {md_path} ({len(md_text):,} bytes)")
+    if drift_report["has_archival_receipt"] and drift_report["drifted"]:
+        for note in drift_report["notes"]:
+            print(f"Archival drift: {note}")
     print(
         f"Verified: active={hm['active_permits_total']:,}, cleared={hm['cleared_permits_combined_dedup']:,}, "
         f"pre2020={hm['active_pre_2020_count']:,} ({hm['active_pre_2020_pct']}%), "
